@@ -1,0 +1,211 @@
+/**************************************** VARIABLES ****************************************/
+:root{
+    /*** Couleurs ***/
+    --Raisin: #51278C;
+        --Raisin100: #DCD4E8;
+        --Raisin200: #B9A9D1;
+        --Raisin300: #977DBA;
+        --Raisin400: #7452A3;
+        --Raisin600: #411F70;
+        --Raisin700: #311754;
+        --Raisin800: #201038;
+        --Raisin900: #10081C;
+
+    --VioletPastel: #7070C2;
+        --VioletPastel100: #E2E2F3;
+        --VioletPastel200: #C6C6E7;
+        --VioletPastel300: #A9A9DA;
+        --VioletPastel400: #8D8DCE;
+        --VioletPastel600: #5A5A9B;
+        --VioletPastel700: #434374;
+        --VioletPastel800: #2D2D4E;
+        --VioletPastel900: #161627;
+
+    --Aubergine: #261F40;
+        --Aubergine100: #D4D2D9;
+        --Aubergine200: #A8A5B3;
+        --Aubergine300: #7D798C;
+        --Aubergine400: #514C66;
+        --Aubergine600: #1E1933;
+        --Aubergine700: #171326;
+        --Aubergine800: #0F0C1A;
+        --Aubergine900: #08060D;
+
+    --Ciel: #5DBAF2;
+        --Ciel100: #DFF1FC;
+        --Ciel200: #BFE3FA;
+        --Ciel300: #9ED6F7;
+        --Ciel400: #7EC8F5;
+        --Ciel600: #4B95C2;
+        --Ciel700: #387091;
+        --Ciel800: #264A61;
+        --Ciel900: #132530;
+
+    --Lime: #98D959;
+        --Lime100: #EBF7DE;
+        --Lime200: #D6F0BD;
+        --Lime300: #C2E89B;
+        --Lime400: #ADE17A;
+        --Lime600: #7AAE47;
+        --Lime700: #5C8235;
+        --Lime800: #3D5724;
+        --Lime900: #1F2B12;
+
+    --Orange: #F29F05;
+        --Orange100: #FCECCD;
+        --Orange200: #FAD99B;
+        --Orange300: #F7C569;
+        --Orange400: #F5B237;
+        --Orange600: #C27F04;
+        --Orange700: #915F03;
+        --Orange800: #614002;
+        --Orange900: #302001;
+
+    --Rouge: #E13336;
+        --Rouge100: #F9D6D7;
+        --Rouge200: #F3ADAF;
+        --Rouge300: #ED8586;
+        --Rouge400: #E75C5E;
+        --Rouge600: #B4292B;
+        --Rouge700: #871F20;
+        --Rouge800: #5A1416;
+        --Rouge900: #2D0A0B;
+
+    --Rose: #BE5D72;
+        --Rose100: #F2DFE3;
+        --Rose200: #E5BEC7;
+        --Rose300: #D89EAA;
+        --Rose400: #CB7D8E;
+        --Rose600: #984A5B;
+        --Rose700: #723844;
+        --Rose800: #4C252E;
+        --Rose900: #261317;
+
+    --Neutre: #737373;
+        --Neutre50: #FAFAFA;
+        --Neutre100: #F6F6F6;
+        --Neutre200: #E5E5E5;
+        --Neutre300: #D4D4D4;
+        --Neutre400: #A1A1A1;
+        --Neutre600: #525152;
+        --Neutre700: #404040;
+        --Neutre800: #262626;
+        --Neutre900: #171717;
+        --Neutre950: #0A0A0A;
+
+    /*** Thème CLAIR ***/
+    --surfacePrimaire: var(--Raisin100);
+    --surfaceSecondaire: var(--Raisin);
+    --surfaceGrandeSectionCarte: var(--Neutre100);
+    --surfaceCarteLime: var(--Lime200);
+    --surfaceCarteOrange: var(--Orange200);
+    --surfaceCarteCiel: var(--Ciel200);
+    --textePrimaire:var(--Aubergine);
+    --texteSecondaireNeutre:var(--Neutre700);
+    --texteSecondaireLime:var(--Lime900);
+    --texteSecondaireOrange:var(--Orange900);
+    --texteSecondaireCiel:var(--Ciel900);
+    --texteInversion:var(--Neutre50);
+}
+
+/*** Thème SOMBRE ***/
+.theme-toggle:checked ~ .site{
+    --surfacePrimaire: var(--Raisin900);
+    --surfaceSecondaire: var(--Raisin100);
+    --surfaceGrandeSectionCarte: var(--Aubergine400);
+    --surfaceCarteLime: var(--Lime800);
+    --surfaceCarteOrange: var(--Orange800);
+    --surfaceCarteCiel: var(--Ciel800);
+    --textePrimaire:var(--Neutre50);
+    --texteSecondaireNeutre:var(--Neutre200);
+    --texteSecondaireLime:var(--Lime200);
+    --texteSecondaireOrange:var(--Orange200);
+    --texteSecondaireCiel:var(--Ciel200);
+    --texteInversion:var(--Aubergine);
+}
+
+/**************************************** GLOBAL ****************************************/
+html{
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 0;
+    font-family: "Poppins", sans-serif !important; 
+}
+
+body{
+    background-color: var(--surfacePrimaire);
+    color: var(--textePrimaire);
+    
+}
+
+/**************************************** Version MOBILE ****************************************/
+@media (max-width:575px){
+    h1{
+        font-weight: 700; /*Bold*/
+        font-size: 24px;
+    }
+    h2{
+        font-weight: 600; /*Semi-Bold*/
+        font-size: 20px;
+    }
+    h3{
+        font-weight: 500; /*Medium*/
+        font-size: 18px;
+    }
+    p{
+        font-weight: 400; /*Regular*/
+        font-size: 14px;
+    }
+    button{
+        font-weight: 400;
+        font-size: 14px;
+    }
+    .barreMenu{
+        font-weight: 300; /*Light*/
+        font-size: 10px;
+    }
+    .legende{
+        font-weight: 300;
+        font-size: 12px;
+    }
+}
+
+/**************************************** Version ÉCRAN ****************************************/
+@media (min-width:576px){
+    h1{
+        font-weight: 700;
+        font-size: 28px;
+    }
+    h2{
+        font-weight: 600;
+        font-size: 24px;
+    }
+    h3{
+        font-weight: 500;
+        font-size: 20px;
+    }
+    p{
+        font-weight: 400;
+        font-size: 16px;
+    }
+    button{
+        font-weight: 400;
+        font-size: 16px;
+    }
+    .barreMenu{
+        font-weight: 300;
+        font-size: 12px;
+    }
+    .legende{
+        font-weight: 300;
+        font-size: 14px;
+    }
+}
+
+
+

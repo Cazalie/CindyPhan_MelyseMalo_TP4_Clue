@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+    <head>
+        <!--META-->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="author" content="Cindy Phan & Melyse Malo">
+
+        <!--CSS-->        
+        <link rel="stylesheet" href="css/normalize.css" type="text/css" media="all">
+        <link rel="stylesheet" href="css/style.css" type="text/css" media="all">
+        <link rel="stylesheet" href="css/melyse_parametre.css" type="text/css" media="all">
+        
+        <!--FONT-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+        <!--TTITRE-->
+        <title>Paramètre</title>
+        <link rel="icon" type="image/x-icon" href="images/icones/icones.png">
+    </head>
+
+    <body>
+        <h1>Paramètre</h1>
+        <div class="menu"></div>
+    </body>
+
+    <script>
+        fetch("menu.html")
+        .then(response => response.text())
+        .then(html => {
+            document.getElementsByClassName("menu").innerHTML = html;
+        });
+    </script>
+</html>
