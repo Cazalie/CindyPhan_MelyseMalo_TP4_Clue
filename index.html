@@ -23,14 +23,14 @@
 
     <body>
         <h1>Accueil</h1>
-        <div class="menu"></div>
+        <div id="menu"></div>
     </body>
 
     <script>
         fetch("menu.html")
         .then(response => response.text())
         .then(html => {
-            document.getElementsByClassName("menu").innerHTML = html;
+            document.getElementById("menu").innerHTML = html;
         });
     </script>
 </html>

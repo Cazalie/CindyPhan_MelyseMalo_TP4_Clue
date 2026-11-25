@@ -95,27 +95,35 @@
 
     /*** Thème CLAIR ***/
     --surfacePrimaire: var(--Raisin100);
-    --surfaceSecondaire: var(--Raisin);
+    --surfaceSecondaire: var(--Raisin200);
     --surfaceGrandeSectionCarte: var(--Neutre100);
     --surfaceCarteLime: var(--Lime200);
     --surfaceCarteOrange: var(--Orange200);
     --surfaceCarteCiel: var(--Ciel200);
+    --surfaceEvidence: var(--Raisin);
+    --SurfaceDegradeSombre: linear-gradient(215deg, var(--VioletPastel) 15%, var(--Aubergine) 85%);
+    --SurfaceDegradeClaire: linear-gradient(35deg,  var(--VioletPastel200) 15%, var(--Aubergine200) 85%);
     --textePrimaire:var(--Aubergine);
     --texteSecondaireNeutre:var(--Neutre700);
     --texteSecondaireLime:var(--Lime900);
     --texteSecondaireOrange:var(--Orange900);
     --texteSecondaireCiel:var(--Ciel900);
     --texteInversion:var(--Neutre50);
+    
+
 }
 
 /*** Thème SOMBRE ***/
 .theme-toggle:checked ~ .site{
     --surfacePrimaire: var(--Raisin900);
-    --surfaceSecondaire: var(--Raisin100);
+    --surfaceSecondaire: var(--Raisin);
     --surfaceGrandeSectionCarte: var(--Aubergine400);
     --surfaceCarteLime: var(--Lime800);
     --surfaceCarteOrange: var(--Orange800);
     --surfaceCarteCiel: var(--Ciel800);
+    --surfaceEvidence: var(--Raisin100);
+    --SurfaceDegradeSombre: linear-gradient(215deg, var(--VioletPastel200) 15%, var(--Aubergine200) 85%);
+    --SurfaceDegradeClaire: linear-gradient(35deg, var(--VioletPastel) 15%, var(--Aubergine) 85%);
     --textePrimaire:var(--Neutre50);
     --texteSecondaireNeutre:var(--Neutre200);
     --texteSecondaireLime:var(--Lime200);
@@ -129,81 +137,264 @@ html{
     scroll-behavior: smooth;
     overflow-x: hidden;
 }
-
 *{
     box-sizing: border-box;
     margin: 0 auto;
     padding: 0;
-    font-family: "Poppins", sans-serif !important; 
 }
-
 body{
     background-color: var(--surfacePrimaire);
     color: var(--textePrimaire);
-    
+    font-family: "Poppins", sans-serif;
+}
+h1{
+    font-weight: 700; /*Bold*/
+}
+h2{
+    font-weight: 600; /*Semi-Bold*/
+}
+h3{
+    font-weight: 500; /*Medium*/
+}
+p, button{
+    font-weight: 400; /*Regular*/
+}
+/*div id="menu" >> Parent de .barre-menu >> Dans toutes les pages HTML*/
+#menu{
+    /*
+    width: ;
+    height: ;
+    padding: ;
+    margin: ;
+    */
+}
+/*nav class="barre-menu" >> Enfant de #menu >> Se trouve uniquement dans menu.html*/
+/*.legende c'est pour les sous-titre*/
+.barre-menu, .legende{
+    font-weight: 300; /*Light*/
+    /*
+    width: ;
+    height: ;
+    padding: ;
+    margin: ;
+    */
+}
+/*div pour les items des listes
+Pour les tailles, les paddings et les margins voir plus bas.*/
+.item-liste{
+    border-radius: 32px;
+    /*
+    width: ;
+    height: ;
+    padding: ;
+    margin: ;
+    */
+}
+/*div pour les items des symptômes
+Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
+car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
+.item-symptome{
+    background-color: var(--surfaceEvidence);
+    border-radius: 32px;
+    /*
+    width: ;
+    height: ;
+    padding: ;
+    margin: ;
+    */
+}
+/* div pour les cadres avec background de couleur et les 2 boules.
+Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
+car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
+.cadre-evidence{
+    background-color: var(--surfaceEvidence);
+    border-radius: 32px;
+    /*
+    width: ;
+    height: ;
+    padding: ;
+    margin: ;
+    */
+}
+/*div de la boule à fixer en haut à droite.
+Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
+car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
+.cadre-evidence .boule-haut{
+    background: var(--SurfaceDegradeSombre);
+    border-radius: 50%;
+    /*
+    width: ;
+    height: ;
+    padding: ;
+    margin: ;
+    */
+}
+/*div de la boule à fixer en bas à gauche.
+Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
+car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
+.cadre-evidence .boule-bas{
+    background: var(--SurfaceDegradeSombre);
+    border-radius: 50%;
+    /*
+    width: ;
+    height: ;
+    padding: ;
+    margin: ;
+    */
+}
+/*div pour les cadre avec effet de verre >> Pourrais-tu faire l'effet de verre svp?
+Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
+car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
+.cadre-verre{
+    border-radius: 32px;
+    /*
+    width: ;
+    height: ;
+    padding: ;
+    margin: ;
+    */
+}
+/* div pour les cadres regulier
+Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
+car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
+.cadre-regulier{
+    background-color: var(--surfaceSecondaire);
+    border-radius: 20px;
+    /*
+    width: ;
+    height: ;
+    padding: ;
+    margin: ;
+    */
+}
+/* class toggle > curseur on/off
+Pour les tailles, les paddings et les margins voir plus bas.*/
+.toggle {
+    position: relative;
+    display: inline-block;
+}
+.toggle input { 
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.curseur {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--SurfaceDegradeClaire);
+    -webkit-transition: .4s;
+    transition: .4s;
+}
+.curseur:before {
+    position: absolute;
+    content: "";
+    background-color: var(--Neutre50);
+    -webkit-transition: .4s;
+    transition: .4s;
+    border-radius: 50%;
+}
+input:checked + .curseur {
+    background: var(--SurfaceDegradeSombre);
+}
+input:focus + .curseur {
+    box-shadow: 0 0 5px var(--SurfaceDegradeSombre);
 }
 
 /**************************************** Version MOBILE ****************************************/
 @media (max-width:575px){
     h1{
-        font-weight: 700; /*Bold*/
         font-size: 24px;
     }
     h2{
-        font-weight: 600; /*Semi-Bold*/
         font-size: 20px;
     }
     h3{
-        font-weight: 500; /*Medium*/
         font-size: 18px;
     }
     p{
-        font-weight: 400; /*Regular*/
         font-size: 14px;
     }
     button{
-        font-weight: 400;
         font-size: 14px;
     }
-    .barreMenu{
-        font-weight: 300; /*Light*/
+    /*nav class="barre-menu" >> Enfant de #menu >> Se trouve uniquement dans menu.html*/
+    .barre-menu{
         font-size: 10px;
     }
     .legende{
-        font-weight: 300;
         font-size: 12px;
     }
+    /* class toggle > curseur on/off*/
+    .toggle {
+        width: 3.1rem;
+        height: 1.3rem;
+    }
+    .curseur {
+        border-radius: 1.3rem;
+    }
+    .curseur:before {
+        height: 1.1rem;
+        width: 1.1rem;
+        left: 0.1rem;
+        bottom: 0.1rem;
+    }
+    input:checked + .curseur:before {
+        -webkit-transform: translateX(1.75rem);
+        -ms-transform: translateX(1.75rem);
+        transform: translateX(1.75rem);
+    }
+
 }
 
 /**************************************** Version ÉCRAN ****************************************/
 @media (min-width:576px){
     h1{
-        font-weight: 700;
         font-size: 28px;
     }
     h2{
-        font-weight: 600;
         font-size: 24px;
     }
     h3{
-        font-weight: 500;
         font-size: 20px;
     }
     p{
-        font-weight: 400;
         font-size: 16px;
     }
     button{
-        font-weight: 400;
         font-size: 16px;
     }
-    .barreMenu{
-        font-weight: 300;
+    /*div id="menu" >> Parent de .barre-menu >> Dans toutes les pages HTML*/
+    #menu{
+        
+    }
+    /*nav class="barre-menu" >> Enfant de #menu >> Se trouve uniquement dans menu.html*/
+    .barre-menu{
         font-size: 12px;
     }
     .legende{
-        font-weight: 300;
         font-size: 14px;
+    }
+    .toggle {
+        width: 3.7rem;
+        height: 1.6rem;
+    }
+    .curseur {
+        border-radius: 1.6rem;
+    }
+    .curseur:before {
+        height: 1.2rem;
+        width: 1.2rem;
+        left: 0.2rem;
+        bottom: 0.2rem;
+    }
+    input:checked + .curseur:before {
+        -webkit-transform: translateX(2rem);
+        -ms-transform: translateX(2rem);
+        transform: translateX(2rem);
     }
 }
 

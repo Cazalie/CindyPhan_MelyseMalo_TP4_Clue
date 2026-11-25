@@ -17,20 +17,20 @@
 
         <!--TTITRE-->
         <title>Analyse</title>
-        <link rel="icon" type="image/x-icon" href="images/icones/icones.png">
+        <link rel="icon" type="image/x-icon" href="images/logo.webp">
     </head>
 
     <body>
         <h1>Analyse</h1>
         <h3>Page à venir...</h3>
-        <div class="menu"></div>
+        <div id="menu"></div>
     </body>
 
     <script>
         fetch("menu.html")
         .then(response => response.text())
         .then(html => {
-            document.getElementsByClassName("menu").innerHTML = html;
+            document.getElementById("menu").innerHTML = html;
         });
     </script>
 </html>

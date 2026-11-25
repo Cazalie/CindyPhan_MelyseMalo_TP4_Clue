@@ -17,20 +17,24 @@
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
         <!--TTITRE-->
-        <title>Paramètre</title>
-        <link rel="icon" type="image/x-icon" href="images/icones/icones.png">
+        <title>Compte</title>
+        <link rel="icon" type="image/x-icon" href="images/logo.webp">
     </head>
 
     <body>
-        <h1>Paramètre</h1>
-        <div class="menu"></div>
+        <h1>Compte</h1>
+        <label class="toggle">
+            <input type="checkbox" checked>
+            <span class="curseur"></span>
+        </label>
+        <div id="menu"></div>
     </body>
 
     <script>
         fetch("menu.html")
         .then(response => response.text())
         .then(html => {
-            document.getElementsByClassName("menu").innerHTML = html;
+            document.getElementById("menu").innerHTML = html;
         });
     </script>
 </html>
