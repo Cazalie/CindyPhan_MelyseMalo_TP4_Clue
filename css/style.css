@@ -147,6 +147,9 @@ body{
     color: var(--textePrimaire);
     font-family: "Poppins", sans-serif;
 }
+header, main, footer{
+    width: 90vw;
+}
 h1{
     font-weight: 700; /*Bold*/
 }
@@ -159,25 +162,14 @@ h3{
 p, button{
     font-weight: 400; /*Regular*/
 }
-/*div id="menu" >> Parent de .barre-menu >> Dans toutes les pages HTML*/
-#menu{
-    /*
-    width: ;
-    height: ;
-    padding: ;
-    margin: ;
-    */
-}
 /*nav class="barre-menu" >> Enfant de #menu >> Se trouve uniquement dans menu.html*/
 /*.legende c'est pour les sous-titre*/
 .barre-menu, .legende{
     font-weight: 300; /*Light*/
-    /*
-    width: ;
-    height: ;
-    padding: ;
-    margin: ;
-    */
+}
+/*Barre menu*/
+#menu .barre-menu{
+    /* background-color: ; */
 }
 /*div pour les items des listes
 Pour les tailles, les paddings et les margins voir plus bas.*/
@@ -321,9 +313,15 @@ input:focus + .curseur {
     button{
         font-size: 14px;
     }
-    /*nav class="barre-menu" >> Enfant de #menu >> Se trouve uniquement dans menu.html*/
-    .barre-menu{
+    /*Barre menu*/
+    #menu .barre-menu{
         font-size: 10px;
+        /*
+        width: ;
+        height: ;
+        padding: ;
+        margin: ;
+        */
     }
     .legende{
         font-size: 12px;
@@ -347,7 +345,6 @@ input:focus + .curseur {
         -ms-transform: translateX(1.75rem);
         transform: translateX(1.75rem);
     }
-
 }
 
 /**************************************** Version ÉCRAN ****************************************/
@@ -367,13 +364,15 @@ input:focus + .curseur {
     button{
         font-size: 16px;
     }
-    /*div id="menu" >> Parent de .barre-menu >> Dans toutes les pages HTML*/
-    #menu{
-        
-    }
-    /*nav class="barre-menu" >> Enfant de #menu >> Se trouve uniquement dans menu.html*/
-    .barre-menu{
+    /*Barre menu*/
+    #menu .barre-menu{
         font-size: 12px;
+        /*
+        width: ;
+        height: ;
+        padding: ;
+        margin: ;
+        */
     }
     .legende{
         font-size: 14px;
