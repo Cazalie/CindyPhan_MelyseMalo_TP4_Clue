@@ -94,42 +94,56 @@
         --Neutre950: #0A0A0A;
 
     /*** Thème CLAIR ***/
-    --surfacePrimaire: var(--Raisin100);
-    --surfaceSecondaire: var(--Raisin200);
-    --surfaceGrandeSectionCarte: var(--Neutre100);
-    --surfaceCarteLime: var(--Lime200);
-    --surfaceCarteOrange: var(--Orange200);
-    --surfaceCarteCiel: var(--Ciel200);
-    --surfaceEvidence: var(--Raisin);
-    --SurfaceDegradeSombre: linear-gradient(215deg, var(--VioletPastel) 15%, var(--Aubergine) 85%);
-    --SurfaceDegradeClaire: linear-gradient(35deg,  var(--VioletPastel200) 15%, var(--Aubergine200) 85%);
-    --textePrimaire:var(--Aubergine);
-    --texteSecondaireNeutre:var(--Neutre700);
-    --texteSecondaireLime:var(--Lime900);
-    --texteSecondaireOrange:var(--Orange900);
-    --texteSecondaireCiel:var(--Ciel900);
-    --texteInversion:var(--Neutre50);
+    --surface-primaire: var(--Raisin100);
+    --surface-secondaire: var(--Raisin200);
+    --surface-grande-section: var(--Neutre100);
+    --surface-boutton:var(--Raisin);
+    --surface-violet-pastel: var(--VioletPastel200);
+    --surface-ciel: var(--Ciel200);
+    --surface-lime: var(--Lime200);
+    --surface-orange: var(--Orange200);    
+    --surface-rouge: var(--Rouge200);
+    --surface-rose: var(--Rose200);
+    --surface-evidence: var(--Raisin);
+    --surface-degrade-sombre: linear-gradient(215deg, var(--VioletPastel) 15%, var(--Aubergine) 85%);
+    --surface-degrade-clair: linear-gradient(35deg,  var(--VioletPastel200) 15%, var(--Aubergine200) 85%);
+    --texte-primaire:var(--Aubergine);
+    --texte-secondaire-neutre:var(--Neutre700);
+    --texte-secondaire-violet-pastel:var(--VioletPastel900);
+    --texte-secondaire-ciel:var(--Ciel900);
+    --texte-secondaire-lime:var(--Lime900);
+    --texte-secondaire-orange:var(--Orange900);
+    --texte-secondaire-rouge:var(--Rouge900);
+    --texte-secondaire-rose:var(--Rose900);
+    --texte-inversion:var(--Neutre50);
     
 
 }
 
 /*** Thème SOMBRE ***/
 .theme-toggle:checked ~ .site{
-    --surfacePrimaire: var(--Raisin900);
-    --surfaceSecondaire: var(--Raisin);
-    --surfaceGrandeSectionCarte: var(--Aubergine400);
-    --surfaceCarteLime: var(--Lime800);
-    --surfaceCarteOrange: var(--Orange800);
-    --surfaceCarteCiel: var(--Ciel800);
-    --surfaceEvidence: var(--Raisin100);
-    --SurfaceDegradeSombre: linear-gradient(215deg, var(--VioletPastel200) 15%, var(--Aubergine200) 85%);
-    --SurfaceDegradeClaire: linear-gradient(35deg, var(--VioletPastel) 15%, var(--Aubergine) 85%);
-    --textePrimaire:var(--Neutre50);
-    --texteSecondaireNeutre:var(--Neutre200);
-    --texteSecondaireLime:var(--Lime200);
-    --texteSecondaireOrange:var(--Orange200);
-    --texteSecondaireCiel:var(--Ciel200);
-    --texteInversion:var(--Aubergine);
+    --surface-primaire: var(--Raisin900);
+    --surface-secondaire: var(--Raisin);
+    --surface-boutton:var(--Raisin200);
+    --surface-grande-section: var(--Aubergine400);
+    --surface-violet-pastel: var(--VioletPastel800);
+    --surface-ciel: var(--Ciel800);
+    --surface-lime: var(--Lime800);
+    --surface-orange: var(--Orange800);
+    --surface-rouge: var(--Rouge800);
+    --surface-rose: var(--Rose800);
+    --surface-evidence: var(--Raisin100);
+    --surface-degrade-sombre: linear-gradient(215deg, var(--VioletPastel200) 15%, var(--Aubergine200) 85%);
+    --surface-degrade-clair: linear-gradient(35deg, var(--VioletPastel) 15%, var(--Aubergine) 85%);
+    --texte-primaire:var(--Neutre50);
+    --texte-secondaire-neutre:var(--Neutre200);
+    --texte-secondaire-violet-pastel:var(--VioletPastel100);
+    --texte-secondaire-ciel:var(--Ciel100);
+    --texte-secondaire-lime:var(--Lime100);
+    --texte-secondaire-orange:var(--Orange100);
+    --texte-secondaire-rouge:var(--Rouge100);
+    --texte-secondaire-rose:var(--Rose100);
+    --texte-inversion:var(--Aubergine);
 }
 
 /**************************************** GLOBAL ****************************************/
@@ -143,8 +157,8 @@ html{
     padding: 0;
 }
 body{
-    background-color: var(--surfacePrimaire);
-    color: var(--textePrimaire);
+    background-color: var(--surface-primaire);
+    color: var(--texte-primaire);
     font-family: "Poppins", sans-serif;
 }
 header, main, footer{
@@ -159,47 +173,89 @@ h2{
 h3{
     font-weight: 500; /*Medium*/
 }
-p, button{
+p{
     font-weight: 400; /*Regular*/
 }
 /*nav class="barre-menu" >> Enfant de #menu >> Se trouve uniquement dans menu.html*/
-/*.legende c'est pour les sous-titre*/
-.barre-menu, .legende{
-    font-weight: 300; /*Light*/
-}
-/*Barre menu*/
 #menu .barre-menu{
+    font-weight: 300; /*Light*/
     /* background-color: ; */
 }
-/*div pour les items des listes
+/*button sauvegarder
 Pour les tailles, les paddings et les margins voir plus bas.*/
-.item-liste{
-    border-radius: 32px;
-    /*
-    width: ;
-    height: ;
-    padding: ;
-    margin: ;
-    */
+.bouton-sauvegarder{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface-boutton);
+    color: var(--texte-inversion);
+    border: solid 1.5px var(--texte-primaire);
+    border-radius: 20px;
+    width: 200px;
+    height: 40px;
+    /* padding: ;
+    margin: ; */
+    font-weight: 700;
 }
-/*div pour les items des symptômes
+/*button pour les items des listes
 Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
 car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
-.item-symptome{
-    background-color: var(--surfaceEvidence);
+.item{
+    display: flex;
+    align-items: center;
     border-radius: 32px;
-    /*
-    width: ;
-    height: ;
-    padding: ;
-    margin: ;
-    */
+    width: 70vw;
+    height: 3rem;
+    img{
+        width: 2rem;
+        height: 2rem;
+    }
+    span{
+        display: flex;
+        flex-direction: column;
+        :first-child{
+            font-weight: 500;
+        }
+        :last-child{
+            font-weight: 300;
+        }
+    }
+}
+/*button des listes violet pastel*/
+.item-violet-pastel{
+    background-color: var(--surface-violet-pastel);
+    color: var(--texte-secondaire-rouge);
+}
+/*button des listes ciel*/
+.item-ciel{
+    background-color: var(--surface-ciel);
+    color: var(--texte-secondaire-ciel);
+}
+/*button des listes lime*/
+.item-lime{
+    background-color: var(--surface-lime);
+    color: var(--texte-secondaire-lime);
+}
+/*button des listes orange*/
+.item-orange{
+    background-color: var(--surface-orange);
+    color: var(--texte-secondaire-orange);
+}
+/*button des listes rouge*/
+.item-rouge{
+    background-color: var(--surface-rouge);
+    color: var(--texte-secondaire-rouge);
+}
+/*button des listes rose*/
+.item-rouge{
+    background-color: var(--surface-rose);
+    color: var(--texte-secondaire-rose);
 }
 /* div pour les cadres avec background de couleur et les 2 boules.
 Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
 car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
 .cadre-evidence{
-    background-color: var(--surfaceEvidence);
+    background-color: var(--surface-evidence);
     border-radius: 32px;
     /*
     width: ;
@@ -212,7 +268,7 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
 Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
 car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
 .cadre-evidence .boule-haut{
-    background: var(--SurfaceDegradeSombre);
+    background: var(--surface-degrade-sombre);
     border-radius: 50%;
     /*
     width: ;
@@ -225,7 +281,7 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
 Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
 car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
 .cadre-evidence .boule-bas{
-    background: var(--SurfaceDegradeSombre);
+    background: var(--surface-degrade-sombre);
     border-radius: 50%;
     /*
     width: ;
@@ -250,7 +306,7 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
 Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
 car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
 .cadre-regulier{
-    background-color: var(--surfaceSecondaire);
+    background-color: var(--surface-secondaire);
     border-radius: 20px;
     /*
     width: ;
@@ -277,7 +333,7 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
     left: 0;
     right: 0;
     bottom: 0;
-    background: var(--SurfaceDegradeClaire);
+    background: var(--surface-degrade-clair);
     -webkit-transition: .4s;
     transition: .4s;
 }
@@ -290,10 +346,10 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
     border-radius: 50%;
 }
 input:checked + .curseur {
-    background: var(--SurfaceDegradeSombre);
+    background: var(--surface-degrade-sombre);
 }
 input:focus + .curseur {
-    box-shadow: 0 0 5px var(--SurfaceDegradeSombre);
+    box-shadow: 0 0 5px var(--surface-degrade-sombre);
 }
 
 /**************************************** Version MOBILE ****************************************/
@@ -311,7 +367,7 @@ input:focus + .curseur {
         font-size: 14px;
     }
     button{
-        font-size: 14px;
+        font-size: 12px;
     }
     /*Barre menu*/
     #menu .barre-menu{
@@ -322,9 +378,6 @@ input:focus + .curseur {
         padding: ;
         margin: ;
         */
-    }
-    .legende{
-        font-size: 12px;
     }
     /* class toggle > curseur on/off*/
     .toggle {
@@ -362,7 +415,7 @@ input:focus + .curseur {
         font-size: 16px;
     }
     button{
-        font-size: 16px;
+        font-size: 14px;
     }
     /*Barre menu*/
     #menu .barre-menu{
@@ -373,9 +426,6 @@ input:focus + .curseur {
         padding: ;
         margin: ;
         */
-    }
-    .legende{
-        font-size: 14px;
     }
     .toggle {
         width: 3.7rem;
