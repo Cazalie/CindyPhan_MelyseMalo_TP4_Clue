@@ -10,7 +10,6 @@
         --Raisin700: #311754;
         --Raisin800: #201038;
         --Raisin900: #10081C;
-
     --VioletPastel: #7070C2;
         --VioletPastel100: #E2E2F3;
         --VioletPastel200: #C6C6E7;
@@ -20,7 +19,6 @@
         --VioletPastel700: #434374;
         --VioletPastel800: #2D2D4E;
         --VioletPastel900: #161627;
-
     --Aubergine: #261F40;
         --Aubergine100: #D4D2D9;
         --Aubergine200: #A8A5B3;
@@ -30,7 +28,6 @@
         --Aubergine700: #171326;
         --Aubergine800: #0F0C1A;
         --Aubergine900: #08060D;
-
     --Ciel: #5DBAF2;
         --Ciel100: #DFF1FC;
         --Ciel200: #BFE3FA;
@@ -40,7 +37,6 @@
         --Ciel700: #387091;
         --Ciel800: #264A61;
         --Ciel900: #132530;
-
     --Lime: #98D959;
         --Lime100: #EBF7DE;
         --Lime200: #D6F0BD;
@@ -50,7 +46,6 @@
         --Lime700: #5C8235;
         --Lime800: #3D5724;
         --Lime900: #1F2B12;
-
     --Orange: #F29F05;
         --Orange100: #FCECCD;
         --Orange200: #FAD99B;
@@ -60,7 +55,6 @@
         --Orange700: #915F03;
         --Orange800: #614002;
         --Orange900: #302001;
-
     --Rouge: #E13336;
         --Rouge100: #F9D6D7;
         --Rouge200: #F3ADAF;
@@ -70,7 +64,6 @@
         --Rouge700: #871F20;
         --Rouge800: #5A1416;
         --Rouge900: #2D0A0B;
-
     --Rose: #BE5D72;
         --Rose100: #F2DFE3;
         --Rose200: #E5BEC7;
@@ -80,7 +73,6 @@
         --Rose700: #723844;
         --Rose800: #4C252E;
         --Rose900: #261317;
-
     --Neutre: #737373;
         --Neutre50: #FAFAFA;
         --Neutre100: #F6F6F6;
@@ -116,8 +108,6 @@
     --texte-secondaire-rouge:var(--Rouge900);
     --texte-secondaire-rose:var(--Rose900);
     --texte-inversion:var(--Neutre50);
-    
-
 }
 
 /*** Thème SOMBRE ***/
@@ -182,8 +172,11 @@ a{
 header{
     display: flex;
     flex-direction: row;
-    justify-content: flex-start;
-    align-items: flex-start;
+    justify-content: space-between;
+    align-items: center;
+    a{
+        margin: 0;
+    }
 }
 footer #menu{
     position: sticky;
@@ -216,7 +209,7 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
 .cadre-verre{
     border-radius: 32px;
 
-    /* Effet 1 avec https://youtu.be/n77yqF5fdBE?si=cidWIkEHcLrY6Cb6&t=116 */
+    /* Effet de verre avec https://youtu.be/n77yqF5fdBE?si=cidWIkEHcLrY6Cb6&t=116 */
     background-color: rgba(255, 255, 255, 0.027);
     backdrop-filter: blur(8px);
     border-top: 1px solid rgba(255, 255, 255, 0.4);
@@ -458,7 +451,7 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
                 bottom: 0.2rem;
             }
         }
-        &:checked + .curseur:before {
+        input:checked + .curseur:before {
             -webkit-transform: translateX(2rem);
             -ms-transform: translateX(2rem);
             transform: translateX(2rem);
