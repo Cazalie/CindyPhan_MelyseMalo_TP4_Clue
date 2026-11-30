@@ -1,3 +1,15 @@
+.mes-rappels .top-rappel{
+    a {
+        display: none
+    }
+}
+.ajout-rappel{
+    div{
+        display: flex;
+        justify-content: space-between;
+        margin: 0.5rem 0;
+    }
+}
 /**************************************** Version MOBILE ****************************************/
 @media (max-width:575px){
 }

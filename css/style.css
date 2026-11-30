@@ -195,13 +195,11 @@ footer #menu{
         /* background-color: ; */
     }
 }
-.mes-rappels{
-    .top-rappel{
-        justify-content: space-between;
-        a span{
-            display: inline-block;
-            line-height: 1;
-        }
+.mes-rappels .top-rappel{
+    justify-content: space-between;
+    a span{
+        display: inline-block;
+        line-height: 1;
     }
 }
 /*Bouton sauvegarder
@@ -235,7 +233,7 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
     width: 85vw;
     margin: auto;
     height: auto;
-    padding: 1rem;
+    padding: 1rem 1.5rem;
     /* width: ;
     height: ;
     padding: ;
@@ -251,7 +249,7 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
         border-radius: 32px;
         width: 75vw;
         height: auto;
-        margin: 0.5rem auto;
+        margin: 0.5rem 0;
         padding: 0.5rem 2rem;
         img{
             width: 2rem;
