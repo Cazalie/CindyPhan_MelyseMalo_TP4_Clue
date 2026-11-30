@@ -29,29 +29,26 @@
             <section>
 
             </section>
-            <!--À caché quand on est en mode mobile-->
-            <section>
-                <h2>Mes rappels</h2>
-                <div class="cadre-verre">
-                    <a href="rappel.html">Ajouter un rappel</a>
-                    <a href="rappel.html" class="item item-rouge">
-                        <img src="images/icones/icones.png" alt="">
-                        <span>
-                            <span class="item-titre">À faire</span>
-                            <span class="item-sous-titre">À remplir</span>
-                        </span>
-                    </a>
-                </div>
-            </section>
+            <section id="rappels"></section>
         </main>
         <footer id="menu"></footer>
     </body>
 
+    <!--Script pour la barre menu-->
     <script>
         fetch("menu.html")
         .then(response => response.text())
         .then(html => {
             document.getElementById("menu").innerHTML = html;
+        });
+    </script>
+
+    <!--Script pour la liste des rappels-->
+    <script>
+        fetch("liste-rappels.html")
+        .then(response => response.text())
+        .then(html => {
+            document.getElementById("rappels").innerHTML = html;
         });
     </script>
 </html>

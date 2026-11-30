@@ -143,15 +143,17 @@ html{
 }
 *{
     box-sizing: border-box;
-    margin: 0 auto;
+    margin: 0;
     padding: 0;
 }
 body{
     background-color: var(--surface-primaire);
     color: var(--texte-primaire);
     font-family: "Poppins", sans-serif;
+    
 }
 header, main, footer{
+    margin: 0 auto;
     width: 90vw;
 }
 h1{
@@ -159,6 +161,8 @@ h1{
 }
 h2{
     font-weight: 600; /*Semi-Bold*/
+    margin-top: 2rem;
+    margin-bottom: 0.5rem;
 }
 h3{
     font-weight: 500; /*Medium*/
@@ -169,13 +173,17 @@ p{
 a{
     text-decoration: none;
 }
-header{
+.top{
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     a{
-        margin: 0;
+        font-size: 10px;
+    }
+    img{
+        width: 1.5rem;
+        height: 1.5rem;
     }
 }
 footer #menu{
@@ -185,6 +193,15 @@ footer #menu{
     .barre-menu{
         font-weight: 300; /*Light*/
         /* background-color: ; */
+    }
+}
+.mes-rappels{
+    .top-rappel{
+        justify-content: space-between;
+        a span{
+            display: inline-block;
+            line-height: 1;
+        }
     }
 }
 /*Bouton sauvegarder
@@ -207,15 +224,18 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
 Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
 car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
 .cadre-verre{
+    display: grid;
     border-radius: 32px;
-
     /* Effet de verre avec https://youtu.be/n77yqF5fdBE?si=cidWIkEHcLrY6Cb6&t=116 */
     background-color: rgba(255, 255, 255, 0.027);
     backdrop-filter: blur(8px);
     border-top: 1px solid rgba(255, 255, 255, 0.4);
     border-left: 1px solid rgba(255, 255, 255, 0.3);
     box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.089);
-
+    width: 85vw;
+    margin: auto;
+    height: auto;
+    padding: 1rem;
     /* width: ;
     height: ;
     padding: ;
@@ -224,18 +244,23 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
     Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
     car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
     .item{
-        display: flex;
+        display: grid;
+        grid-template-columns: 1fr 2fr;
         align-items: center;
+        gap: 1rem;
         border-radius: 32px;
-        width: 70vw;
-        height: 3rem;
+        width: 75vw;
+        height: auto;
+        margin: 0.5rem auto;
+        padding: 0.5rem 2rem;
         img{
             width: 2rem;
             height: 2rem;
         }
         span{
-            display: flex;
-            flex-direction: column;
+            display: grid;
+            grid-auto-flow: row;
+            text-align: left;
             :first-child{
                 font-weight: 500;
             }
@@ -428,6 +453,15 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
     }
     a{
         font-size: 14px;
+    }
+    .top{
+        a{
+            font-size: 12px;
+        }
+        img{
+            width: 2rem;
+            height: 2rem;
+        }
     }
     /*Barre menu*/
     #menu .barre-menu{
