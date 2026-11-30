@@ -295,12 +295,19 @@ Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la 
 car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
 .cadre-verre{
     border-radius: 32px;
-    /*
-    width: ;
+
+    /* Effet 1 avec https://youtu.be/n77yqF5fdBE?si=cidWIkEHcLrY6Cb6&t=116 */
+    background-color: rgba(255, 255, 255, 0.027);
+    backdrop-filter: blur(8px);
+    border-top: 1px solid rgba(255, 255, 255, 0.4);
+    border-left: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.089);
+
+    /* width: ;
     height: ;
     padding: ;
-    margin: ;
-    */
+    margin: ; */
+   
 }
 /* div pour les cadres regulier
 Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
