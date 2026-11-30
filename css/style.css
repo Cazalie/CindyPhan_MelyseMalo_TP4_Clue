@@ -176,12 +176,25 @@ h3{
 p{
     font-weight: 400; /*Regular*/
 }
-/*nav class="barre-menu" >> Enfant de #menu >> Se trouve uniquement dans menu.html*/
-#menu .barre-menu{
-    font-weight: 300; /*Light*/
-    /* background-color: ; */
+a{
+    text-decoration: none;
 }
-/*button sauvegarder
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+footer #menu{
+    position: sticky;
+    bottom: 0;
+    /*nav class="barre-menu" Se trouve uniquement dans menu.html*/
+    .barre-menu{
+        font-weight: 300; /*Light*/
+        /* background-color: ; */
+    }
+}
+/*Bouton sauvegarder
 Pour les tailles, les paddings et les margins voir plus bas.*/
 .bouton-sauvegarder{
     display: flex;
@@ -196,99 +209,6 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
     /* padding: ;
     margin: ; */
     font-weight: 700;
-}
-/*button pour les items des listes
-Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
-car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
-.item{
-    display: flex;
-    align-items: center;
-    border-radius: 32px;
-    width: 70vw;
-    height: 3rem;
-    img{
-        width: 2rem;
-        height: 2rem;
-    }
-    span{
-        display: flex;
-        flex-direction: column;
-        :first-child{
-            font-weight: 500;
-        }
-        :last-child{
-            font-weight: 300;
-        }
-    }
-}
-/*button des listes violet pastel*/
-.item-violet-pastel{
-    background-color: var(--surface-violet-pastel);
-    color: var(--texte-secondaire-rouge);
-}
-/*button des listes ciel*/
-.item-ciel{
-    background-color: var(--surface-ciel);
-    color: var(--texte-secondaire-ciel);
-}
-/*button des listes lime*/
-.item-lime{
-    background-color: var(--surface-lime);
-    color: var(--texte-secondaire-lime);
-}
-/*button des listes orange*/
-.item-orange{
-    background-color: var(--surface-orange);
-    color: var(--texte-secondaire-orange);
-}
-/*button des listes rouge*/
-.item-rouge{
-    background-color: var(--surface-rouge);
-    color: var(--texte-secondaire-rouge);
-}
-/*button des listes rose*/
-.item-rouge{
-    background-color: var(--surface-rose);
-    color: var(--texte-secondaire-rose);
-}
-/* div pour les cadres avec background de couleur et les 2 boules.
-Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
-car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
-.cadre-evidence{
-    background-color: var(--surface-evidence);
-    border-radius: 32px;
-    /*
-    width: ;
-    height: ;
-    padding: ;
-    margin: ;
-    */
-}
-/*div de la boule à fixer en haut à droite.
-Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
-car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
-.cadre-evidence .boule-haut{
-    background: var(--surface-degrade-sombre);
-    border-radius: 50%;
-    /*
-    width: ;
-    height: ;
-    padding: ;
-    margin: ;
-    */
-}
-/*div de la boule à fixer en bas à gauche.
-Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
-car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
-.cadre-evidence .boule-bas{
-    background: var(--surface-degrade-sombre);
-    border-radius: 50%;
-    /*
-    width: ;
-    height: ;
-    padding: ;
-    margin: ;
-    */
 }
 /*div pour les cadre avec effet de verre >> Pourrais-tu faire l'effet de verre svp?
 Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
@@ -307,7 +227,99 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
     height: ;
     padding: ;
     margin: ; */
-   
+    /*a pour les items des listes
+    Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
+    car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
+    .item{
+        display: flex;
+        align-items: center;
+        border-radius: 32px;
+        width: 70vw;
+        height: 3rem;
+        img{
+            width: 2rem;
+            height: 2rem;
+        }
+        span{
+            display: flex;
+            flex-direction: column;
+            :first-child{
+                font-weight: 500;
+            }
+            :last-child{
+                font-weight: 300;
+            }
+        }
+    }
+    /*a des listes violet pastel*/
+    .item-violet-pastel{
+        background-color: var(--surface-violet-pastel);
+        color: var(--texte-secondaire-rouge);
+    }
+    /*a des listes ciel*/
+    .item-ciel{
+        background-color: var(--surface-ciel);
+        color: var(--texte-secondaire-ciel);
+    }
+    /*a des listes lime*/
+    .item-lime{
+        background-color: var(--surface-lime);
+        color: var(--texte-secondaire-lime);
+    }
+    /*a des listes orange*/
+    .item-orange{
+        background-color: var(--surface-orange);
+        color: var(--texte-secondaire-orange);
+    }
+    /*a des listes rouge*/
+    .item-rouge{
+        background-color: var(--surface-rouge);
+        color: var(--texte-secondaire-rouge);
+    }
+    /*a des listes rose*/
+    .item-rouge{
+        background-color: var(--surface-rose);
+        color: var(--texte-secondaire-rose);
+    }
+}
+/* div pour les cadres avec background de couleur et les 2 boules.
+Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
+car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
+.cadre-evidence{
+    background-color: var(--surface-evidence);
+    border-radius: 32px;
+    /*
+    width: ;
+    height: ;
+    padding: ;
+    margin: ;
+    */
+    /*div de la boule à fixer en haut à droite.
+    Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
+    car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
+    .boule-haut{
+        background: var(--surface-degrade-sombre);
+        border-radius: 50%;
+        /*
+        width: ;
+        height: ;
+        padding: ;
+        margin: ;
+        */
+    }
+    /*div de la boule à fixer en bas à gauche.
+    Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
+    car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
+    .boule-bas{
+        background: var(--surface-degrade-sombre);
+        border-radius: 50%;
+        /*
+        width: ;
+        height: ;
+        padding: ;
+        margin: ;
+        */
+    }
 }
 /* div pour les cadres regulier
 Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
@@ -327,36 +339,36 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
 .toggle {
     position: relative;
     display: inline-block;
-}
-.toggle input { 
-    opacity: 0;
-    width: 0;
-    height: 0;
-}
-.curseur {
-    position: absolute;
-    cursor: pointer;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: var(--surface-degrade-clair);
-    -webkit-transition: .4s;
-    transition: .4s;
-}
-.curseur:before {
-    position: absolute;
-    content: "";
-    background-color: var(--Neutre50);
-    -webkit-transition: .4s;
-    transition: .4s;
-    border-radius: 50%;
-}
-input:checked + .curseur {
-    background: var(--surface-degrade-sombre);
-}
-input:focus + .curseur {
-    box-shadow: 0 0 5px var(--surface-degrade-sombre);
+    input { 
+        opacity: 0;
+        width: 0;
+        height: 0;
+        &:checked + .curseur {
+            background: var(--surface-degrade-sombre);
+        }
+        &:focus + .curseur {
+            box-shadow: 0 0 5px var(--surface-degrade-sombre);
+        }
+    }
+    .curseur {
+        position: absolute;
+        cursor: pointer;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: var(--surface-degrade-clair);
+        -webkit-transition: .4s;
+        transition: .4s;
+        &:before {
+            position: absolute;
+            content: "";
+            background-color: var(--Neutre50);
+            -webkit-transition: .4s;
+            transition: .4s;
+            border-radius: 50%;
+        }
+    }
 }
 
 /**************************************** Version MOBILE ****************************************/
@@ -373,7 +385,7 @@ input:focus + .curseur {
     p{
         font-size: 14px;
     }
-    button{
+    a{
         font-size: 12px;
     }
     /*Barre menu*/
@@ -390,21 +402,21 @@ input:focus + .curseur {
     .toggle {
         width: 3.1rem;
         height: 1.3rem;
-    }
-    .curseur {
-        border-radius: 1.3rem;
-    }
-    .curseur:before {
-        height: 1.1rem;
-        width: 1.1rem;
-        left: 0.1rem;
-        bottom: 0.1rem;
-    }
-    input:checked + .curseur:before {
-        -webkit-transform: translateX(1.75rem);
-        -ms-transform: translateX(1.75rem);
-        transform: translateX(1.75rem);
-    }
+        .curseur {
+            border-radius: 1.3rem;
+            &:before {
+                height: 1.1rem;
+                width: 1.1rem;
+                left: 0.1rem;
+                bottom: 0.1rem;
+            }
+        }
+        input:checked + .curseur:before {
+            -webkit-transform: translateX(1.75rem);
+            -ms-transform: translateX(1.75rem);
+            transform: translateX(1.75rem);
+        }
+    }    
 }
 
 /**************************************** Version ÉCRAN ****************************************/
@@ -421,7 +433,7 @@ input:focus + .curseur {
     p{
         font-size: 16px;
     }
-    button{
+    a{
         font-size: 14px;
     }
     /*Barre menu*/
@@ -437,22 +449,19 @@ input:focus + .curseur {
     .toggle {
         width: 3.7rem;
         height: 1.6rem;
-    }
-    .curseur {
-        border-radius: 1.6rem;
-    }
-    .curseur:before {
-        height: 1.2rem;
-        width: 1.2rem;
-        left: 0.2rem;
-        bottom: 0.2rem;
-    }
-    input:checked + .curseur:before {
-        -webkit-transform: translateX(2rem);
-        -ms-transform: translateX(2rem);
-        transform: translateX(2rem);
-    }
+        .curseur {
+            border-radius: 1.6rem;
+            &:before {
+                height: 1.2rem;
+                width: 1.2rem;
+                left: 0.2rem;
+                bottom: 0.2rem;
+            }
+        }
+        &:checked + .curseur:before {
+            -webkit-transform: translateX(2rem);
+            -ms-transform: translateX(2rem);
+            transform: translateX(2rem);
+        }
+    }    
 }
-
-
-
