@@ -141,7 +141,7 @@ html{
     scroll-behavior: smooth;
     overflow-x: hidden;
 }
-*{
+*, ::after, ::before {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -248,17 +248,19 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
         gap: 1rem;
         border-radius: 32px;
         width: 70vw;
-        height: auto;
+        height: 3.5rem;
         margin: 0.5rem 0;
         padding: 0.5rem 2rem;
-        img{
+        span{
             width: 2rem;
             height: 2rem;
         }
-        span{
+        div{
             display: grid;
             grid-auto-flow: row;
             text-align: left;
+            width: 50vw;
+            font-size: 12px;
             :first-child{
                 font-weight: 500;
             }
@@ -298,44 +300,43 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
         color: var(--texte-secondaire-rose);
     }
 }
-/* div pour les cadres avec background de couleur et les 2 boules.
-Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
-car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
+/* div pour les cadres avec background de couleur et les 2 boules.*/
 .cadre-evidence{
     background-color: var(--surface-evidence);
     color: var(--texte-inversion);
     border-radius: 32px;
-    /*
-    width: ;
-    height: ;
-    padding: ;
-    margin: ;
-    */
-    /*div de la boule à fixer en haut à droite.
-    Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
-    car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
-    .boule-haut{
+    width: 80vw;
+    margin: auto;
+    height: auto;
+    padding: 1rem 1.5rem;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    /*boule fixer en haut à droite.*/
+    &::before {
         background: var(--surface-degrade-sombre);
+        content: "";
+        position: absolute;
+        width: 7.5rem;
+        height: 7.5rem;
         border-radius: 50%;
-        /*
-        width: ;
-        height: ;
-        padding: ;
-        margin: ;
-        */
+        top: -1.5rem;
+        right: -1.5rem;
+        z-index: -1;
+        opacity: 50%;
     }
-    /*div de la boule à fixer en bas à gauche.
-    Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
-    car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
-    .boule-bas{
+    /*boule fixer en bas à gauche.*/
+    &::after {
         background: var(--surface-degrade-sombre);
+        content: "";
+        position: absolute;
+        width: 5rem;
+        height: 5rem;
         border-radius: 50%;
-        /*
-        width: ;
-        height: ;
-        padding: ;
-        margin: ;
-        */
+        bottom: -2rem;
+        left: -2rem;
+        z-index: -1;
+        opacity: 50%;
     }
 }
 /* div pour les cadres regulier
@@ -344,6 +345,7 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
 .cadre-regulier{
     background-color: var(--surface-secondaire);
     border-radius: 20px;
+    padding: 1rem 1.5rem;
     /*
     width: ;
     height: ;
@@ -409,6 +411,9 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
         display: flex;
         flex-direction: column;
         align-items: center;
+        section{
+            margin: 2rem auto;
+        }
     }
     /*Barre menu*/
     #menu .barre-menu{

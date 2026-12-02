@@ -1,39 +1,75 @@
 table{
     background-color: var(--surface-secondaire);
     border-radius: 20px;
-    /* width: 80vw; */
+    padding: 0.25rem;
     border-spacing: 0;
     border-collapse: separate;
+    tr, th, td{
+        padding: 0.5rem;
+    }
+    .cadre-evidence{
+        clip-path: inset(0);
+        &::before {
+            width: 5rem;
+            height: 5rem;
+            top: -1.5rem;
+            right: -1.5rem;
+        }
+        &::after {
+            width: 3.5rem;
+            height: 3.5rem;
+            bottom: -1rem;
+            left: -1rem;
+        }
+    }
     thead{
-        th{
-            padding: 0.5rem;
+        border-radius: 20px;
+        tr:first-child th{
+            border-radius: 20px 20px 0 0;
+            font-size: 20px;
+        }
+        tr th{
             font-weight: 600;
             font-size: 12px;
             text-align: center;
             width: 11.5vw;
         }
-        #mois{
-            border-radius: 20px 20px 0 0;
-            font-size: 20px;
-        }
     }
-    tbody{        
+    tbody{
         tr{
             height: 2rem;
-            padding: 0.5rem;
             td{
                 width: 11.5vw;
-                padding: 0.5rem;
                 font-weight: 500;
                 font-size: 14px;
                 text-align: center;
             }
         }
     }
+    tfoot{
+        border-radius: 20px;
+        tr:first-child td{
+            border-radius: 20px 20px 0 0;
+            font-weight: 500;
+            font-size: 18px;
+        }
+        tr:nth-child(2) td{
+            font-weight: 500;
+            font-size: 14px;
+        }
+        tr:last-child td{
+            border-radius: 0 0 20px 20px;
+            font-weight: 300;
+            font-size: 10px;
+        }
+    }
 }
 
 /**************************************** Version MOBILE ****************************************/
 @media (max-width:575px){
+    #rappels{
+        display: none;
+    }
 }
 
 /**************************************** Version ÉCRAN ****************************************/
