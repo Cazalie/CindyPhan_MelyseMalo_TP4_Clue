@@ -10,6 +10,9 @@
         <link rel="stylesheet" href="css/normalize.css" type="text/css" media="all">
         <link rel="stylesheet" href="css/style.css" type="text/css" media="all">
         <link rel="stylesheet" href="css/melyse_rappel.css" type="text/css" media="all">
+        
+        <!--JS-->        
+        <script src="js/script.js"></script>
 
         <!--FONT-->
         <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,10 +23,9 @@
         <title>Rappels</title>
         <link rel="icon" type="image/x-icon" href="images/logo.webp">
     </head>
-
     <body>
         <header class="top">
-            <a href="calendrier.html"><img src="images/icones/bouton-retour.svg" alt="Retour"></a>
+            <a href="calendrier.html"><img src="images/icones/bouton-retour.svg" alt="Retour" class="filtre-raisin"></a>
             <h1>Rappels</h1>
         </header>
         <main>
@@ -57,21 +59,4 @@
         </main>
         <footer id="menu"></footer>
     </body>
-
-    <script>
-        fetch("menu.html")
-        .then(response => response.text())
-        .then(html => {
-            document.getElementById("menu").innerHTML = html;
-        });
-    </script>
-
-    <!--Script pour la liste des rappels-->
-    <script>
-        fetch("liste-rappels.html")
-        .then(response => response.text())
-        .then(html => {
-            document.getElementById("rappels").innerHTML = html;
-        });
-    </script>
 </html>

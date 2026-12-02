@@ -10,6 +10,9 @@
         <link rel="stylesheet" href="css/normalize.css" type="text/css" media="all">
         <link rel="stylesheet" href="css/style.css" type="text/css" media="all">
         <link rel="stylesheet" href="css/cindy_index.css" type="text/css" media="all">
+        
+        <!--JS-->        
+        <script src="js/script.js"></script>
 
         <!--FONT-->
         <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,8 +23,7 @@
         <title>Accueil</title>
         <link rel="icon" type="image/x-icon" href="images/logo.webp">
     </head>
-
-    <body>
+    <body>     
         <header>
             <h1>Mon cycle</h1>
         </header>
@@ -39,41 +41,23 @@
                 <h2>Prévisions</h2>
                 <div class="cadre-verre">
                     <a href="analyse.html" class="item item-ciel">
-                        <span id="#icone-fertilite"></span>
-                        <div>
+                        <img id="#icone-fertilite" src="images/icones/icones.png" class="filtre-ciel">
+                        <span>
                             <p class="item-titre">Fenêtre fertile</p>
                             <p class="item-sous-titre">Dans 5 jours</p>
-                        </div>
+                        </span>
                     </a>
                     <a href="analyse.html" class="item item-lime">
-                        <span id="icone-ovulation"></span>
-                        <div>
+                        <img id="icone-ovulation" src="images/icones/icones.png" class="filtre-lime">
+                        <span>
                             <p class="item-titre">Ovulation</p>
                             <p class="item-sous-titre">Dans 9 jours</p>
-                        </div>
+                        </span>
                     </a>
                 </div>
             </section>
             <section id="rappels"></section>
         </main>
         <footer id="menu"></footer>
-    </body>
-
-    <!--Script pour la barre menu-->
-    <script>
-        fetch("menu.html")
-        .then(response => response.text())
-        .then(html => {
-            document.getElementById("menu").innerHTML = html;
-        });
-    </script>
-
-    <!--Script pour la liste des rappels-->
-    <script>
-        fetch("liste-rappels.html")
-        .then(response => response.text())
-        .then(html => {
-            document.getElementById("rappels").innerHTML = html;
-        });
-    </script>
+    </body>    
 </html>
