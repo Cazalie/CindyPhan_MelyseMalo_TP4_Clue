@@ -111,7 +111,8 @@
 }
 
 /*** Thème SOMBRE ***/
-.theme-toggle:checked ~ .site{
+html.theme-sombre,
+html:has(#theme-toggle:checked) {
     --surface-primaire: var(--Raisin900);
     --surface-secondaire: var(--Raisin);
     --surface-bouton:var(--Raisin200);
@@ -123,8 +124,8 @@
     --surface-rouge: var(--Rouge800);
     --surface-rose: var(--Rose800);
     --surface-evidence: var(--Raisin100);
-    --surface-degrade-sombre: linear-gradient(215deg, var(--VioletPastel200) 15%, var(--Aubergine200) 85%);
-    --surface-degrade-clair: linear-gradient(35deg, var(--VioletPastel) 15%, var(--Aubergine) 85%);
+    --surface-degrade-sombre: linear-gradient(215deg, var(--VioletPastel400) 15%, var(--Aubergine400) 85%);
+    --surface-degrade-clair: linear-gradient(35deg, var(--VioletPastel200) 15%, var(--Aubergine200) 85%);
     --texte-primaire:var(--Neutre50);
     --texte-secondaire-neutre:var(--Neutre200);
     --texte-secondaire-violet-pastel:var(--VioletPastel100);
@@ -134,6 +135,53 @@
     --texte-secondaire-rouge:var(--Rouge100);
     --texte-secondaire-rose:var(--Rose100);
     --texte-inversion:var(--Aubergine);
+
+    /*********************************** FILTRES SUR LES IMAGES ***********************************
+    Source : 
+    https://stackoverflow.com/questions/22252472/how-can-i-change-the-color-of-an-svg-element
+
+    .filter-green{
+        filter: invert(48%) sepia(79%) saturate(2476%) hue-rotate(86deg) brightness(118%) contrast(119%);
+    }
+
+    En me basant sur ce que j'ai trouvé sur Stackoverflow, je me suis aidée de Gemini pour trouver
+    les filtres parfaits correspondant à la teinte 200 de chaque couleur.
+    ***********************************************************************************************/
+    .filtre-raisin {
+        filter: brightness(0) saturate(100%)
+                invert(69%) sepia(14%) saturate(487%) hue-rotate(223deg)
+                brightness(103%) contrast(84%);
+    }
+    .filtre-violet-pastel {
+        filter: brightness(0) saturate(100%)
+                invert(84%) sepia(9%) saturate(535%) hue-rotate(194deg)
+                brightness(96%) contrast(93%);
+    }
+    .filtre-ciel {
+        filter: brightness(0) saturate(100%)
+                invert(82%) sepia(22%) saturate(894%) hue-rotate(184deg)
+                brightness(107%) contrast(96%);
+    }
+    .filtre-lime {
+        filter: brightness(0) saturate(100%)
+                invert(91%) sepia(7%) saturate(929%) hue-rotate(41deg)
+                brightness(100%) contrast(96%);
+    }
+    .filtre-orange {
+        filter: brightness(0) saturate(100%)
+                invert(100%) sepia(60%) saturate(1642%) hue-rotate(313deg)
+                brightness(100%) contrast(97%);
+    }
+    .filtre-rouge {
+        filter: brightness(0) saturate(100%)
+                invert(88%) sepia(100%) saturate(852%) hue-rotate(290deg)
+                brightness(99%) contrast(95%);
+    }
+    .filtre-rose {
+        filter: brightness(0) saturate(100%)
+                invert(82%) sepia(8%) saturate(671%) hue-rotate(292deg)
+                brightness(93%) contrast(95%);
+    }
 }
 
 /**************************************** GLOBAL ****************************************/
@@ -172,6 +220,37 @@ p{
 }
 a{
     text-decoration: none;
+}
+.cache{
+    display: none;
+}
+#boutonTheme{
+    background-image: url(../images/icones/bouton-claire.svg);
+    margin-top: 5vh;
+    height: 2.5rem;
+    width: 2.5rem;
+    cursor: pointer;
+    display: inline-block;
+    background-size: cover;
+    transition: transform 0.6s ease-out;
+    &:hover{
+        transform: scale(1.25);
+    }
+    &:active{
+        transform: rotate(180deg);
+    }
+}
+html.theme-sombre #boutonTheme,
+html:has(#theme-toggle:checked) #boutonTheme {
+    background-image: url(../images/icones/bouton-sombre.svg);
+    transition: transform 0.6s ease-out;
+    transform: rotate(-360deg);
+    &:hover{
+        transform: scale(1.25);
+    }
+    &:active{
+        transform: rotate(180deg);
+    }
 }
 .top{
     display: flex;
@@ -253,11 +332,11 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
         height: 3.5rem;
         margin: 0.5rem 0;
         padding: 0.5rem 2rem;
-        span{
+        img{
             width: 2rem;
             height: 2rem;
         }
-        div{
+        span{
             display: grid;
             grid-auto-flow: row;
             text-align: left;
