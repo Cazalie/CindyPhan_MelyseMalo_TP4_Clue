@@ -89,7 +89,7 @@
     --surface-primaire: var(--Raisin100);
     --surface-secondaire: var(--Raisin200);
     --surface-grande-section: var(--Neutre100);
-    --surface-boutton:var(--Raisin);
+    --surface-bouton:var(--Raisin);
     --surface-violet-pastel: var(--VioletPastel200);
     --surface-ciel: var(--Ciel200);
     --surface-lime: var(--Lime200);
@@ -114,7 +114,7 @@
 .theme-toggle:checked ~ .site{
     --surface-primaire: var(--Raisin900);
     --surface-secondaire: var(--Raisin);
-    --surface-boutton:var(--Raisin200);
+    --surface-bouton:var(--Raisin200);
     --surface-grande-section: var(--Aubergine400);
     --surface-violet-pastel: var(--VioletPastel800);
     --surface-ciel: var(--Ciel800);
@@ -208,7 +208,7 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--surface-boutton);
+    background: var(--surface-bouton);
     color: var(--texte-inversion);
     border: solid 1.5px var(--texte-primaire);
     border-radius: 20px;
@@ -230,7 +230,7 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
     border-top: 1px solid rgba(255, 255, 255, 0.4);
     border-left: 1px solid rgba(255, 255, 255, 0.3);
     box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.089);
-    width: 85vw;
+    width: 80vw;
     margin: auto;
     height: auto;
     padding: 1rem 1.5rem;
@@ -247,7 +247,7 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
         align-items: center;
         gap: 1rem;
         border-radius: 32px;
-        width: 75vw;
+        width: 70vw;
         height: auto;
         margin: 0.5rem 0;
         padding: 0.5rem 2rem;
@@ -303,6 +303,7 @@ Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la 
 car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
 .cadre-evidence{
     background-color: var(--surface-evidence);
+    color: var(--texte-inversion);
     border-radius: 32px;
     /*
     width: ;
@@ -403,6 +404,11 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
     }
     a{
         font-size: 12px;
+    }
+    main{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
     }
     /*Barre menu*/
     #menu .barre-menu{

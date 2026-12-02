@@ -1,3 +1,37 @@
+table{
+    background-color: var(--surface-secondaire);
+    border-radius: 20px;
+    /* width: 80vw; */
+    border-spacing: 0;
+    border-collapse: separate;
+    thead{
+        th{
+            padding: 0.5rem;
+            font-weight: 600;
+            font-size: 12px;
+            text-align: center;
+            width: 11.5vw;
+        }
+        #mois{
+            border-radius: 20px 20px 0 0;
+            font-size: 20px;
+        }
+    }
+    tbody{        
+        tr{
+            height: 2rem;
+            padding: 0.5rem;
+            td{
+                width: 11.5vw;
+                padding: 0.5rem;
+                font-weight: 500;
+                font-size: 14px;
+                text-align: center;
+            }
+        }
+    }
+}
+
 /**************************************** Version MOBILE ****************************************/
 @media (max-width:575px){
 }
