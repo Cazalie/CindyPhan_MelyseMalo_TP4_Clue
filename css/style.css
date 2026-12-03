@@ -99,6 +99,7 @@
     --surface-evidence: var(--Raisin);
     --surface-degrade-sombre: linear-gradient(215deg, var(--VioletPastel) 15%, var(--Aubergine) 85%);
     --surface-degrade-clair: linear-gradient(35deg,  var(--VioletPastel200) 15%, var(--Aubergine200) 85%);
+    --surface-menu: var(--Neutre50);
     --texte-primaire:var(--Aubergine);
     --texte-secondaire-neutre:var(--Neutre700);
     --texte-secondaire-violet-pastel:var(--VioletPastel900);
@@ -108,6 +109,7 @@
     --texte-secondaire-rouge:var(--Rouge900);
     --texte-secondaire-rose:var(--Rose900);
     --texte-inversion:var(--Neutre50);
+    
 }
 
 /*** Thème SOMBRE ***/
@@ -126,6 +128,7 @@ html:has(#theme-toggle:checked) {
     --surface-evidence: var(--Raisin100);
     --surface-degrade-sombre: linear-gradient(215deg, var(--VioletPastel400) 15%, var(--Aubergine400) 85%);
     --surface-degrade-clair: linear-gradient(35deg, var(--VioletPastel200) 15%, var(--Aubergine200) 85%);
+    --surface-menu: var(--Aubergine400);
     --texte-primaire:var(--Neutre50);
     --texte-secondaire-neutre:var(--Neutre200);
     --texte-secondaire-violet-pastel:var(--VioletPastel100);
@@ -265,13 +268,44 @@ html:has(#theme-toggle:checked) #boutonTheme {
         height: 1.5rem;
     }
 }
-footer #menu{
+#menu{
+    margin-top: 5rem;
     position: sticky;
     bottom: 0;
     /*nav class="barre-menu" Se trouve uniquement dans menu.html*/
     .barre-menu{
         font-weight: 300; /*Light*/
         /* background-color: ; */
+        display: flex;
+        justify-content: space-around;
+        position: relative;
+        
+        background-color: var(--surface-menu);
+        border-radius: 48px;
+        padding: 10px;
+
+
+        a{
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 0.5rem;
+            
+            img{
+                height: 48px;
+
+                &#bouton-plus{
+                    height: 108px;
+                    position: absolute;
+                    top: -50px;
+                    z-index: 2;
+                }
+
+            }
+
+        }
+
     }
 }
 .mes-rappels{
@@ -382,12 +416,12 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
     }
 }
 /* div pour les cadres avec background de couleur et les 2 boules.*/
-.cadre-evidence{
+.cadre-evidence>div{
     background-color: var(--surface-evidence);
     color: var(--texte-inversion);
     border-radius: 32px;
-    width: 80vw;
     margin: auto;
+    width: 85vw;
     height: auto;
     padding: 1rem 1.5rem;
     position: relative;

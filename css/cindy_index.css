@@ -1,3 +1,19 @@
+
+.cadre-evidence>div{
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.cadre-evidence h3{
+    line-height: 6rem;
+    font-size: 2rem;
+}
+
+.cadre-evidence img{
+    height: 250px;
+}
+
 /**************************************** Version MOBILE ****************************************/
 @media (max-width:575px){
 }

@@ -12,7 +12,7 @@
         <link rel="stylesheet" href="css/melyse_calendrier.css" type="text/css" media="all">
         
         <!--JS-->        
-        <script src="js/script.js"></script>
+        <script src="js/script.js" defer></script>
 
         <!--FONT-->
         <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -118,22 +118,4 @@
         </main>
         <footer id="menu"></footer>
     </body>
-
-    <!--Script pour la barre menu-->
-    <script>
-        fetch("menu.html")
-        .then(response => response.text())
-        .then(html => {
-            document.getElementById("menu").innerHTML = html;
-        });
-    </script>
-
-    <!--Script pour la liste des rappels-->
-    <script>
-        fetch("liste-rappels.html")
-        .then(response => response.text())
-        .then(html => {
-            document.getElementById("rappels").innerHTML = html;
-        });
-    </script>
 </html>
