@@ -209,8 +209,7 @@ h1{
 }
 h2{
     font-weight: 600; /*Semi-Bold*/
-    margin-top: 2rem;
-    margin-bottom: 0.5rem;
+    
 }
 h3{
     font-weight: 500; /*Medium*/
@@ -393,6 +392,12 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
     position: relative;
     isolation: isolate;
     overflow: hidden;
+    line-height: 1.5;
+    .legende{
+        font-weight: 300;
+        font-size: 12px;
+        line-height: 1;
+    }
     /*boule fixer en haut à droite.*/
     &::before {
         background: var(--surface-degrade-sombre);
@@ -472,18 +477,24 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
 }
 
 /**************************************** Version MOBILE ****************************************/
-@media (max-width:575px){
+@media (max-width:576px){
     h1{
         font-size: 24px;
+        margin-top: 2rem;
+        margin-bottom: 0.5rem;
     }
     h2{
         font-size: 20px;
+        margin-top: 2rem;
+        margin-bottom: 0.5rem;
     }
     h3{
         font-size: 18px;
+        margin: 0.5rem 0;
     }
     p{
         font-size: 14px;
+        margin: 0.5rem 0;
     }
     a{
         font-size: 12px;
@@ -493,7 +504,7 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
         flex-direction: column;
         align-items: center;
         section{
-            margin: 2rem auto;
+            margin: auto;
         }
     }
     /*Barre menu*/
@@ -534,6 +545,8 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
     }
     h2{
         font-size: 24px;
+        margin-top: 2.5rem;
+        margin-bottom: 1rem;
     }
     h3{
         font-size: 20px;
