@@ -391,9 +391,9 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
   border-left: 1px solid rgba(255, 255, 255, 0.3);
   box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.089);
   width: 85vw;
-  margin: auto;
   height: auto;
   padding: 1rem;
+  justify-content: center;
   /* width: ;
     height: ;
     padding: ;
@@ -407,7 +407,7 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
     align-items: center;
     gap: 1rem;
     border-radius: 32px;
-    width: 70vw;
+    width: 80vw;
     height: 3.5rem;
     margin: 0.5rem 0;
     padding: 0.5rem 2rem;
@@ -465,7 +465,6 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
   background-color: var(--surface-evidence);
   color: var(--texte-inversion);
   border-radius: 32px;
-  margin: auto;
   width: 85vw;
   height: auto;
   padding: 1rem 1.5rem;
