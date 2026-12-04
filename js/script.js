@@ -25,24 +25,44 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    //https://youtu.be/HpjW9eaFLIg?si=MtOmp-Uijx7uxTse pour le aria-current
+
+
     //BARRE DE MENU
     const menu = document.getElementById("menu");
     if (menu) {
         fetch("menu.html")
-            .then(response => response.text())
-            .then(html => {
-                menu.innerHTML = html;
-            });
+        .then(response => response.text())
+        .then(html => {
+            menu.innerHTML = html;
+
+            menu.querySelectorAll("nav.barre-menu a").forEach
+            (lien =>{
+                if(lien.href === window.location.href){
+                    lien.setAttribute("aria-current", "page");
+                    const etiquetteActive = lien.querySelector("p");
+                    const imageActive = lien.querySelector("img");
+                    if(etiquetteActive){
+                        etiquetteActive.classList.add("page-active");
+                    }
+                    if(imageActive){
+                        imageActive.classList.add("filtre-raisin-actif");
+                    }
+                }
+            })
+        });
     }
 
+    
     //LISTE DES RAPPELS
     const rappels = document.getElementById("rappels");
     if (rappels) {
         fetch("liste-rappels.html")
-            .then(response => response.text())
-            .then(html => {
-                rappels.innerHTML = html;
-            });
+        .then(response => response.text())
+        .then(html => {
+            rappels.innerHTML = html;
+        });
     }
-
+    
 });
+

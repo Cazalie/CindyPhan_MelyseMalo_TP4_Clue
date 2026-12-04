@@ -1,145 +1,171 @@
 /**************************************** VARIABLES ****************************************/
-:root{
-    /*** Couleurs ***/
-    --Raisin: #51278C;
-        --Raisin100: #DCD4E8;
-        --Raisin200: #B9A9D1;
-        --Raisin300: #977DBA;
-        --Raisin400: #7452A3;
-        --Raisin600: #411F70;
-        --Raisin700: #311754;
-        --Raisin800: #201038;
-        --Raisin900: #10081C;
-    --VioletPastel: #7070C2;
-        --VioletPastel100: #E2E2F3;
-        --VioletPastel200: #C6C6E7;
-        --VioletPastel300: #A9A9DA;
-        --VioletPastel400: #8D8DCE;
-        --VioletPastel600: #5A5A9B;
-        --VioletPastel700: #434374;
-        --VioletPastel800: #2D2D4E;
-        --VioletPastel900: #161627;
-    --Aubergine: #261F40;
-        --Aubergine100: #D4D2D9;
-        --Aubergine200: #A8A5B3;
-        --Aubergine300: #7D798C;
-        --Aubergine400: #514C66;
-        --Aubergine600: #1E1933;
-        --Aubergine700: #171326;
-        --Aubergine800: #0F0C1A;
-        --Aubergine900: #08060D;
-    --Ciel: #5DBAF2;
-        --Ciel100: #DFF1FC;
-        --Ciel200: #BFE3FA;
-        --Ciel300: #9ED6F7;
-        --Ciel400: #7EC8F5;
-        --Ciel600: #4B95C2;
-        --Ciel700: #387091;
-        --Ciel800: #264A61;
-        --Ciel900: #132530;
-    --Lime: #98D959;
-        --Lime100: #EBF7DE;
-        --Lime200: #D6F0BD;
-        --Lime300: #C2E89B;
-        --Lime400: #ADE17A;
-        --Lime600: #7AAE47;
-        --Lime700: #5C8235;
-        --Lime800: #3D5724;
-        --Lime900: #1F2B12;
-    --Orange: #F29F05;
-        --Orange100: #FCECCD;
-        --Orange200: #FAD99B;
-        --Orange300: #F7C569;
-        --Orange400: #F5B237;
-        --Orange600: #C27F04;
-        --Orange700: #915F03;
-        --Orange800: #614002;
-        --Orange900: #302001;
-    --Rouge: #E13336;
-        --Rouge100: #F9D6D7;
-        --Rouge200: #F3ADAF;
-        --Rouge300: #ED8586;
-        --Rouge400: #E75C5E;
-        --Rouge600: #B4292B;
-        --Rouge700: #871F20;
-        --Rouge800: #5A1416;
-        --Rouge900: #2D0A0B;
-    --Rose: #BE5D72;
-        --Rose100: #F2DFE3;
-        --Rose200: #E5BEC7;
-        --Rose300: #D89EAA;
-        --Rose400: #CB7D8E;
-        --Rose600: #984A5B;
-        --Rose700: #723844;
-        --Rose800: #4C252E;
-        --Rose900: #261317;
-    --Neutre: #737373;
-        --Neutre50: #FAFAFA;
-        --Neutre100: #F6F6F6;
-        --Neutre200: #E5E5E5;
-        --Neutre300: #D4D4D4;
-        --Neutre400: #A1A1A1;
-        --Neutre600: #525152;
-        --Neutre700: #404040;
-        --Neutre800: #262626;
-        --Neutre900: #171717;
-        --Neutre950: #0A0A0A;
+:root {
+  /*** Couleurs ***/
+  --Raisin: #51278c;
+  --Raisin100: #dcd4e8;
+  --Raisin200: #b9a9d1;
+  --Raisin300: #977dba;
+  --Raisin400: #7452a3;
+  --Raisin600: #411f70;
+  --Raisin700: #311754;
+  --Raisin800: #201038;
+  --Raisin900: #10081c;
+  --VioletPastel: #7070c2;
+  --VioletPastel100: #e2e2f3;
+  --VioletPastel200: #c6c6e7;
+  --VioletPastel300: #a9a9da;
+  --VioletPastel400: #8d8dce;
+  --VioletPastel600: #5a5a9b;
+  --VioletPastel700: #434374;
+  --VioletPastel800: #2d2d4e;
+  --VioletPastel900: #161627;
+  --Aubergine: #261f40;
+  --Aubergine100: #d4d2d9;
+  --Aubergine200: #a8a5b3;
+  --Aubergine300: #7d798c;
+  --Aubergine400: #514c66;
+  --Aubergine600: #1e1933;
+  --Aubergine700: #171326;
+  --Aubergine800: #0f0c1a;
+  --Aubergine900: #08060d;
+  --Ciel: #5dbaf2;
+  --Ciel100: #dff1fc;
+  --Ciel200: #bfe3fa;
+  --Ciel300: #9ed6f7;
+  --Ciel400: #7ec8f5;
+  --Ciel600: #4b95c2;
+  --Ciel700: #387091;
+  --Ciel800: #264a61;
+  --Ciel900: #132530;
+  --Lime: #98d959;
+  --Lime100: #ebf7de;
+  --Lime200: #d6f0bd;
+  --Lime300: #c2e89b;
+  --Lime400: #ade17a;
+  --Lime600: #7aae47;
+  --Lime700: #5c8235;
+  --Lime800: #3d5724;
+  --Lime900: #1f2b12;
+  --Orange: #f29f05;
+  --Orange100: #fceccd;
+  --Orange200: #fad99b;
+  --Orange300: #f7c569;
+  --Orange400: #f5b237;
+  --Orange600: #c27f04;
+  --Orange700: #915f03;
+  --Orange800: #614002;
+  --Orange900: #302001;
+  --Rouge: #e13336;
+  --Rouge100: #f9d6d7;
+  --Rouge200: #f3adaf;
+  --Rouge300: #ed8586;
+  --Rouge400: #e75c5e;
+  --Rouge600: #b4292b;
+  --Rouge700: #871f20;
+  --Rouge800: #5a1416;
+  --Rouge900: #2d0a0b;
+  --Rose: #be5d72;
+  --Rose100: #f2dfe3;
+  --Rose200: #e5bec7;
+  --Rose300: #d89eaa;
+  --Rose400: #cb7d8e;
+  --Rose600: #984a5b;
+  --Rose700: #723844;
+  --Rose800: #4c252e;
+  --Rose900: #261317;
+  --Neutre: #737373;
+  --Neutre50: #fafafa;
+  --Neutre100: #f6f6f6;
+  --Neutre200: #e5e5e5;
+  --Neutre300: #d4d4d4;
+  --Neutre400: #a1a1a1;
+  --Neutre600: #525152;
+  --Neutre700: #404040;
+  --Neutre800: #262626;
+  --Neutre900: #171717;
+  --Neutre950: #0a0a0a;
 
-    /*** Thème CLAIR ***/
-    --surface-primaire: var(--Raisin100);
-    --surface-secondaire: var(--Raisin200);
-    --surface-grande-section: var(--Neutre100);
-    --surface-bouton:var(--Raisin);
-    --surface-violet-pastel: var(--VioletPastel200);
-    --surface-ciel: var(--Ciel200);
-    --surface-lime: var(--Lime200);
-    --surface-orange: var(--Orange200);    
-    --surface-rouge: var(--Rouge200);
-    --surface-rose: var(--Rose200);
-    --surface-evidence: var(--Raisin);
-    --surface-degrade-sombre: linear-gradient(215deg, var(--VioletPastel) 15%, var(--Aubergine) 85%);
-    --surface-degrade-clair: linear-gradient(35deg,  var(--VioletPastel200) 15%, var(--Aubergine200) 85%);
-    --surface-menu: var(--Neutre50);
-    --texte-primaire:var(--Aubergine);
-    --texte-secondaire-neutre:var(--Neutre700);
-    --texte-secondaire-violet-pastel:var(--VioletPastel900);
-    --texte-secondaire-ciel:var(--Ciel900);
-    --texte-secondaire-lime:var(--Lime900);
-    --texte-secondaire-orange:var(--Orange900);
-    --texte-secondaire-rouge:var(--Rouge900);
-    --texte-secondaire-rose:var(--Rose900);
-    --texte-inversion:var(--Neutre50);
-    
+  /*** Thème CLAIR ***/
+  --surface-primaire: var(--Raisin100);
+  --surface-secondaire: var(--Raisin200);
+  --surface-grande-section: var(--Neutre100);
+  --surface-bouton: var(--Raisin);
+  --surface-violet-pastel: var(--VioletPastel200);
+  --surface-ciel: var(--Ciel200);
+  --surface-lime: var(--Lime200);
+  --surface-orange: var(--Orange200);
+  --surface-rouge: var(--Rouge200);
+  --surface-rose: var(--Rose200);
+  --surface-evidence: var(--Raisin);
+  --surface-degrade-sombre: linear-gradient(
+    215deg,
+    var(--VioletPastel) 15%,
+    var(--Aubergine) 85%
+  );
+  --surface-degrade-clair: linear-gradient(
+    35deg,
+    var(--VioletPastel200) 15%,
+    var(--Aubergine200) 85%
+  );
+  --surface-menu: var(--Neutre50);
+  --boutons-menu-normal: var(--Raisin200);
+  --boutons-menu-actif: var(--Raisin);
+  --boutons-menu-cercle: var(--Raisin100);
+  --texte-primaire: var(--Aubergine);
+  --texte-secondaire-neutre: var(--Neutre700);
+  --texte-secondaire-violet-pastel: var(--VioletPastel900);
+  --texte-secondaire-ciel: var(--Ciel900);
+  --texte-secondaire-lime: var(--Lime900);
+  --texte-secondaire-orange: var(--Orange900);
+  --texte-secondaire-rouge: var(--Rouge900);
+  --texte-secondaire-rose: var(--Rose900);
+  --texte-inversion: var(--Neutre50);
+
+  .filtre-raisin-actif {
+    filter: brightness(0) saturate(100%) invert(18%) sepia(54%) saturate(2625%)
+      hue-rotate(250deg) brightness(91%) contrast(99%);
+  }
 }
 
 /*** Thème SOMBRE ***/
 html.theme-sombre,
 html:has(#theme-toggle:checked) {
-    --surface-primaire: var(--Raisin900);
-    --surface-secondaire: var(--Raisin);
-    --surface-bouton:var(--Raisin200);
-    --surface-grande-section: var(--Aubergine400);
-    --surface-violet-pastel: var(--VioletPastel800);
-    --surface-ciel: var(--Ciel800);
-    --surface-lime: var(--Lime800);
-    --surface-orange: var(--Orange800);
-    --surface-rouge: var(--Rouge800);
-    --surface-rose: var(--Rose800);
-    --surface-evidence: var(--Raisin100);
-    --surface-degrade-sombre: linear-gradient(215deg, var(--VioletPastel400) 15%, var(--Aubergine400) 85%);
-    --surface-degrade-clair: linear-gradient(35deg, var(--VioletPastel200) 15%, var(--Aubergine200) 85%);
-    --surface-menu: var(--Aubergine400);
-    --texte-primaire:var(--Neutre50);
-    --texte-secondaire-neutre:var(--Neutre200);
-    --texte-secondaire-violet-pastel:var(--VioletPastel100);
-    --texte-secondaire-ciel:var(--Ciel100);
-    --texte-secondaire-lime:var(--Lime100);
-    --texte-secondaire-orange:var(--Orange100);
-    --texte-secondaire-rouge:var(--Rouge100);
-    --texte-secondaire-rose:var(--Rose100);
-    --texte-inversion:var(--Aubergine);
+  --surface-primaire: var(--Raisin900);
+  --surface-secondaire: var(--Raisin);
+  --surface-bouton: var(--Raisin200);
+  --surface-grande-section: var(--Aubergine400);
+  --surface-violet-pastel: var(--VioletPastel800);
+  --surface-ciel: var(--Ciel800);
+  --surface-lime: var(--Lime800);
+  --surface-orange: var(--Orange800);
+  --surface-rouge: var(--Rouge800);
+  --surface-rose: var(--Rose800);
+  --surface-evidence: var(--Raisin100);
+  --surface-degrade-sombre: linear-gradient(
+    215deg,
+    var(--VioletPastel400) 15%,
+    var(--Aubergine400) 85%
+  );
+  --surface-degrade-clair: linear-gradient(
+    35deg,
+    var(--VioletPastel200) 15%,
+    var(--Aubergine200) 85%
+  );
+  --surface-menu: var(--Aubergine400);
+  --boutons-menu-normal: var(--Raisin200);
+  --boutons-menu-actif: var(--Raisin100);
+  --boutons-menu-cercle: var(--Raisin700);
+  --texte-primaire: var(--Neutre50);
+  --texte-secondaire-neutre: var(--Neutre200);
+  --texte-secondaire-violet-pastel: var(--VioletPastel100);
+  --texte-secondaire-ciel: var(--Ciel100);
+  --texte-secondaire-lime: var(--Lime100);
+  --texte-secondaire-orange: var(--Orange100);
+  --texte-secondaire-rouge: var(--Rouge100);
+  --texte-secondaire-rose: var(--Rose100);
+  --texte-inversion: var(--Aubergine);
 
-    /*********************************** FILTRES SUR LES IMAGES ***********************************
+  /*********************************** FILTRES SUR LES IMAGES ***********************************
     Source : 
     https://stackoverflow.com/questions/22252472/how-can-i-change-the-color-of-an-svg-element
 
@@ -150,318 +176,337 @@ html:has(#theme-toggle:checked) {
     En me basant sur ce que j'ai trouvé sur Stackoverflow, je me suis aidée de Gemini pour trouver
     les filtres parfaits correspondant à la teinte 200 de chaque couleur.
     ***********************************************************************************************/
-    .filtre-raisin {
-        filter: brightness(0) saturate(100%)
-                invert(69%) sepia(14%) saturate(487%) hue-rotate(223deg)
-                brightness(103%) contrast(84%);
-    }
-    .filtre-violet-pastel {
-        filter: brightness(0) saturate(100%)
-                invert(84%) sepia(9%) saturate(535%) hue-rotate(194deg)
-                brightness(96%) contrast(93%);
-    }
-    .filtre-ciel {
-        filter: brightness(0) saturate(100%)
-                invert(82%) sepia(22%) saturate(894%) hue-rotate(184deg)
-                brightness(107%) contrast(96%);
-    }
-    .filtre-lime {
-        filter: brightness(0) saturate(100%)
-                invert(91%) sepia(7%) saturate(929%) hue-rotate(41deg)
-                brightness(100%) contrast(96%);
-    }
-    .filtre-orange {
-        filter: brightness(0) saturate(100%)
-                invert(100%) sepia(60%) saturate(1642%) hue-rotate(313deg)
-                brightness(100%) contrast(97%);
-    }
-    .filtre-rouge {
-        filter: brightness(0) saturate(100%)
-                invert(88%) sepia(100%) saturate(852%) hue-rotate(290deg)
-                brightness(99%) contrast(95%);
-    }
-    .filtre-rose {
-        filter: brightness(0) saturate(100%)
-                invert(82%) sepia(8%) saturate(671%) hue-rotate(292deg)
-                brightness(93%) contrast(95%);
-    }
+  .filtre-raisin {
+    filter: brightness(0) saturate(100%) invert(69%) sepia(14%) saturate(487%)
+      hue-rotate(223deg) brightness(103%) contrast(84%);
+  }
+  .filtre-violet-pastel {
+    filter: brightness(0) saturate(100%) invert(84%) sepia(9%) saturate(535%)
+      hue-rotate(194deg) brightness(96%) contrast(93%);
+  }
+  .filtre-ciel {
+    filter: brightness(0) saturate(100%) invert(82%) sepia(22%) saturate(894%)
+      hue-rotate(184deg) brightness(107%) contrast(96%);
+  }
+  .filtre-lime {
+    filter: brightness(0) saturate(100%) invert(91%) sepia(7%) saturate(929%)
+      hue-rotate(41deg) brightness(100%) contrast(96%);
+  }
+  .filtre-orange {
+    filter: brightness(0) saturate(100%) invert(100%) sepia(60%) saturate(1642%)
+      hue-rotate(313deg) brightness(100%) contrast(97%);
+  }
+  .filtre-rouge {
+    filter: brightness(0) saturate(100%) invert(88%) sepia(100%) saturate(852%)
+      hue-rotate(290deg) brightness(99%) contrast(95%);
+  }
+  .filtre-rose {
+    filter: brightness(0) saturate(100%) invert(82%) sepia(8%) saturate(671%)
+      hue-rotate(292deg) brightness(93%) contrast(95%);
+  }
+
+  .filtre-raisin-actif {
+    filter: brightness(0) saturate(100%) invert(97%) sepia(2%) saturate(5177%)
+      hue-rotate(191deg) brightness(94%) contrast(94%);
+  }
 }
 
 /**************************************** GLOBAL ****************************************/
-html{
-    scroll-behavior: smooth;
-    overflow-x: hidden;
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
 }
-*, ::after, ::before {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+*,
+::after,
+::before {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-body{
-    background-color: var(--surface-primaire);
-    color: var(--texte-primaire);
-    font-family: "Poppins", sans-serif;
-    
+body {
+  background-color: var(--surface-primaire);
+  color: var(--texte-primaire);
+  font-family: "Poppins", sans-serif;
 }
-header, main, footer{
-    margin: 0 auto;
-    width: 90vw;
+header,
+main,
+footer {
+  margin: 0 auto;
+  width: 90vw;
 }
-h1{
-    font-weight: 700; /*Bold*/
+h1 {
+  font-weight: 700; /*Bold*/
 }
-h2{
-    font-weight: 600; /*Semi-Bold*/
-    margin-top: 2rem;
-    margin-bottom: 0.5rem;
+h2 {
+  font-weight: 600; /*Semi-Bold*/
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
 }
-h3{
-    font-weight: 500; /*Medium*/
+h3 {
+  font-weight: 500; /*Medium*/
 }
-p{
-    font-weight: 400; /*Regular*/
+p {
+  font-weight: 400; /*Regular*/
 }
-a{
-    text-decoration: none;
+a {
+  text-decoration: none;
 }
-.cache{
-    display: none;
+.cache {
+  display: none;
 }
-#boutonTheme{
-    background-image: url(../images/icones/bouton-claire.svg);
-    margin-top: 5vh;
-    height: 2.5rem;
-    width: 2.5rem;
-    cursor: pointer;
-    display: inline-block;
-    background-size: cover;
-    transition: transform 0.6s ease-out;
-    &:hover{
-        transform: scale(1.25);
-    }
-    &:active{
-        transform: rotate(180deg);
-    }
+#boutonTheme {
+  background-image: url(../images/icones/bouton-claire.svg);
+  margin-top: 5vh;
+  height: 2.5rem;
+  width: 2.5rem;
+  cursor: pointer;
+  display: inline-block;
+  background-size: cover;
+  transition: transform 0.6s ease-out;
+  &:hover {
+    transform: scale(1.25);
+  }
+  &:active {
+    transform: rotate(180deg);
+  }
 }
 html.theme-sombre #boutonTheme,
 html:has(#theme-toggle:checked) #boutonTheme {
-    background-image: url(../images/icones/bouton-sombre.svg);
-    transition: transform 0.6s ease-out;
-    transform: rotate(-360deg);
-    &:hover{
-        transform: scale(1.25);
-    }
-    &:active{
-        transform: rotate(180deg);
-    }
+  background-image: url(../images/icones/bouton-sombre.svg);
+  transition: transform 0.6s ease-out;
+  transform: rotate(-360deg);
+  &:hover {
+    transform: scale(1.25);
+  }
+  &:active {
+    transform: rotate(180deg);
+  }
 }
-.top{
+.top {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  a {
+    font-size: 10px;
+  }
+  img {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+}
+#menu {
+  margin-top: 5rem;
+  margin-bottom: 1rem;
+  position: sticky;
+  bottom: 0;
+  /*nav class="barre-menu" Se trouve uniquement dans menu.html*/
+  .barre-menu {
+    font-weight: 300; /*Light*/
+    /* background-color: ; */
     display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    a{
-        font-size: 10px;
-    }
-    img{
-        width: 1.5rem;
-        height: 1.5rem;
-    }
-}
-#menu{
-    margin-top: 5rem;
-    position: sticky;
-    bottom: 0;
-    /*nav class="barre-menu" Se trouve uniquement dans menu.html*/
-    .barre-menu{
-        font-weight: 300; /*Light*/
-        /* background-color: ; */
-        display: flex;
-        justify-content: space-around;
-        position: relative;
-        
-        background-color: var(--surface-menu);
-        border-radius: 48px;
-        padding: 10px;
+    justify-content: space-around;
+    position: relative;
 
+    background-color: var(--surface-menu);
+    border-radius: 48px;
+    padding: 10px;
 
-        a{
-            display: flex;
-            flex-direction: column;
-            justify-content: flex-end;
-            align-items: center;
-            gap: 0.5rem;
-            
-            img{
-                height: 48px;
+    a {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 0.5rem;
 
-                &#bouton-plus{
-                    height: 108px;
-                    position: absolute;
-                    top: -50px;
-                    z-index: 2;
-                }
+      img {
+        height: 48px;
+        z-index: 2;
 
-            }
-
+        &.page-active {
         }
 
-    }
-}
-.mes-rappels{
-    .top-rappel{
-        justify-content: space-between;
-        a span{
-            display: inline-block;
-            line-height: 1;
+        &#bouton-plus {
+          height: 108px;
+          position: absolute;
+          top: -50px;
         }
+      }
+
+      &[aria-current="page"]::before {
+        position: absolute;
+        content: "";
+        width: 80px;
+        height: 55px;
+        top: 6px;
+        border-radius: 32px;
+        background-color: var(--boutons-menu-cercle);
+      }
+
+      p {
+        color: var(--boutons-menu-normal);
+
+        &.page-active {
+          color: var(--boutons-menu-actif);
+        }
+      }
     }
+  }
+}
+.mes-rappels {
+  .top-rappel {
+    justify-content: space-between;
+    a span {
+      display: inline-block;
+      line-height: 1;
+    }
+  }
 }
 /*Bouton sauvegarder
 Pour les tailles, les paddings et les margins voir plus bas.*/
-.bouton-sauvegarder{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--surface-bouton);
-    color: var(--texte-inversion);
-    border: solid 1.5px var(--texte-primaire);
-    border-radius: 20px;
-    width: 200px;
-    height: 40px;
-    /* padding: ;
+.bouton-sauvegarder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-bouton);
+  color: var(--texte-inversion);
+  border: solid 1.5px var(--texte-primaire);
+  border-radius: 20px;
+  width: 200px;
+  height: 40px;
+  /* padding: ;
     margin: ; */
-    font-weight: 700;
+  font-weight: 700;
 }
 /*div pour les cadre avec effet de verre >> Pourrais-tu faire l'effet de verre svp?
 Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
 car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
-.cadre-verre{
-    display: grid;
-    border-radius: 32px;
-    /* Effet de verre avec https://youtu.be/n77yqF5fdBE?si=cidWIkEHcLrY6Cb6&t=116 */
-    background-color: rgba(255, 255, 255, 0.027);
-    backdrop-filter: blur(8px);
-    border-top: 1px solid rgba(255, 255, 255, 0.4);
-    border-left: 1px solid rgba(255, 255, 255, 0.3);
-    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.089);
-    width: 85vw;
-    margin: auto;
-    height: auto;
-    padding: 1rem;
-    /* width: ;
+.cadre-verre {
+  display: grid;
+  border-radius: 32px;
+  /* Effet de verre avec https://youtu.be/n77yqF5fdBE?si=cidWIkEHcLrY6Cb6&t=116 */
+  background-color: rgba(255, 255, 255, 0.027);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+  border-left: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.089);
+  width: 85vw;
+  margin: auto;
+  height: auto;
+  padding: 1rem;
+  /* width: ;
     height: ;
     padding: ;
     margin: ; */
-    /*a pour les items des listes
+  /*a pour les items des listes
     Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
     car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
-    .item{
-        display: grid;
-        grid-template-columns: 1fr 2fr;
-        align-items: center;
-        gap: 1rem;
-        border-radius: 32px;
-        width: 70vw;
-        height: 3.5rem;
-        margin: 0.5rem 0;
-        padding: 0.5rem 2rem;
-        img{
-            width: 2rem;
-            height: 2rem;
-        }
-        span{
-            display: grid;
-            grid-auto-flow: row;
-            text-align: left;
-            width: 50vw;
-            font-size: 12px;
-            :first-child{
-                font-weight: 500;
-            }
-            :last-child{
-                font-weight: 300;
-            }
-        }
+  .item {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 32px;
+    width: 70vw;
+    height: 3.5rem;
+    margin: 0.5rem 0;
+    padding: 0.5rem 2rem;
+    img {
+      width: 2rem;
+      height: 2rem;
     }
-    /*a des listes violet pastel*/
-    .item-violet-pastel{
-        background-color: var(--surface-violet-pastel);
-        color: var(--texte-secondaire-rouge);
+    span {
+      display: grid;
+      grid-auto-flow: row;
+      text-align: left;
+      width: 50vw;
+      font-size: 12px;
+      :first-child {
+        font-weight: 500;
+      }
+      :last-child {
+        font-weight: 300;
+      }
     }
-    /*a des listes ciel*/
-    .item-ciel{
-        background-color: var(--surface-ciel);
-        color: var(--texte-secondaire-ciel);
-    }
-    /*a des listes lime*/
-    .item-lime{
-        background-color: var(--surface-lime);
-        color: var(--texte-secondaire-lime);
-    }
-    /*a des listes orange*/
-    .item-orange{
-        background-color: var(--surface-orange);
-        color: var(--texte-secondaire-orange);
-    }
-    /*a des listes rouge*/
-    .item-rouge{
-        background-color: var(--surface-rouge);
-        color: var(--texte-secondaire-rouge);
-    }
-    /*a des listes rose*/
-    .item-rouge{
-        background-color: var(--surface-rose);
-        color: var(--texte-secondaire-rose);
-    }
+  }
+  /*a des listes violet pastel*/
+  .item-violet-pastel {
+    background-color: var(--surface-violet-pastel);
+    color: var(--texte-secondaire-rouge);
+  }
+  /*a des listes ciel*/
+  .item-ciel {
+    background-color: var(--surface-ciel);
+    color: var(--texte-secondaire-ciel);
+  }
+  /*a des listes lime*/
+  .item-lime {
+    background-color: var(--surface-lime);
+    color: var(--texte-secondaire-lime);
+  }
+  /*a des listes orange*/
+  .item-orange {
+    background-color: var(--surface-orange);
+    color: var(--texte-secondaire-orange);
+  }
+  /*a des listes rouge*/
+  .item-rouge {
+    background-color: var(--surface-rouge);
+    color: var(--texte-secondaire-rouge);
+  }
+  /*a des listes rose*/
+  .item-rouge {
+    background-color: var(--surface-rose);
+    color: var(--texte-secondaire-rose);
+  }
 }
 /* div pour les cadres avec background de couleur et les 2 boules.*/
-.cadre-evidence>div{
-    background-color: var(--surface-evidence);
-    color: var(--texte-inversion);
-    border-radius: 32px;
-    margin: auto;
-    width: 85vw;
-    height: auto;
-    padding: 1rem 1.5rem;
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-    /*boule fixer en haut à droite.*/
-    &::before {
-        background: var(--surface-degrade-sombre);
-        content: "";
-        position: absolute;
-        width: 7.5rem;
-        height: 7.5rem;
-        border-radius: 50%;
-        top: -1.5rem;
-        right: -1.5rem;
-        z-index: -1;
-        opacity: 50%;
-    }
-    /*boule fixer en bas à gauche.*/
-    &::after {
-        background: var(--surface-degrade-sombre);
-        content: "";
-        position: absolute;
-        width: 5rem;
-        height: 5rem;
-        border-radius: 50%;
-        bottom: -2rem;
-        left: -2rem;
-        z-index: -1;
-        opacity: 50%;
-    }
+.cadre-evidence > div {
+  background-color: var(--surface-evidence);
+  color: var(--texte-inversion);
+  border-radius: 32px;
+  margin: auto;
+  width: 85vw;
+  height: auto;
+  padding: 1rem 1.5rem;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  /*boule fixer en haut à droite.*/
+  &::before {
+    background: var(--surface-degrade-sombre);
+    content: "";
+    position: absolute;
+    width: 7.5rem;
+    height: 7.5rem;
+    border-radius: 50%;
+    top: -1.5rem;
+    right: -1.5rem;
+    z-index: -1;
+    opacity: 50%;
+  }
+  /*boule fixer en bas à gauche.*/
+  &::after {
+    background: var(--surface-degrade-sombre);
+    content: "";
+    position: absolute;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    bottom: -2rem;
+    left: -2rem;
+    z-index: -1;
+    opacity: 50%;
+  }
 }
 /* div pour les cadres regulier
 Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
 car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
-.cadre-regulier{
-    background-color: var(--surface-secondaire);
-    border-radius: 20px;
-    padding: 1rem 1.5rem;
-    /*
+.cadre-regulier {
+  background-color: var(--surface-secondaire);
+  border-radius: 20px;
+  padding: 1rem 1.5rem;
+  /*
     width: ;
     height: ;
     padding: ;
@@ -471,148 +516,148 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
 /* class toggle > curseur on/off
 Pour les tailles, les paddings et les margins voir plus bas.*/
 .toggle {
-    position: relative;
-    display: inline-block;
-    input { 
-        opacity: 0;
-        width: 0;
-        height: 0;
-        &:checked + .curseur {
-            background: var(--surface-degrade-sombre);
-        }
-        &:focus + .curseur {
-            box-shadow: 0 0 5px var(--surface-degrade-sombre);
-        }
+  position: relative;
+  display: inline-block;
+  input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+    &:checked + .curseur {
+      background: var(--surface-degrade-sombre);
     }
-    .curseur {
-        position: absolute;
-        cursor: pointer;
-        top: 0;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        background: var(--surface-degrade-clair);
-        -webkit-transition: .4s;
-        transition: .4s;
-        &:before {
-            position: absolute;
-            content: "";
-            background-color: var(--Neutre50);
-            -webkit-transition: .4s;
-            transition: .4s;
-            border-radius: 50%;
-        }
+    &:focus + .curseur {
+      box-shadow: 0 0 5px var(--surface-degrade-sombre);
     }
+  }
+  .curseur {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--surface-degrade-clair);
+    -webkit-transition: 0.4s;
+    transition: 0.4s;
+    &:before {
+      position: absolute;
+      content: "";
+      background-color: var(--Neutre50);
+      -webkit-transition: 0.4s;
+      transition: 0.4s;
+      border-radius: 50%;
+    }
+  }
 }
 
 /**************************************** Version MOBILE ****************************************/
-@media (max-width:575px){
-    h1{
-        font-size: 24px;
+@media (max-width: 575px) {
+  h1 {
+    font-size: 24px;
+  }
+  h2 {
+    font-size: 20px;
+  }
+  h3 {
+    font-size: 18px;
+  }
+  p {
+    font-size: 14px;
+  }
+  a {
+    font-size: 12px;
+  }
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    section {
+      margin: 2rem auto;
     }
-    h2{
-        font-size: 20px;
-    }
-    h3{
-        font-size: 18px;
-    }
-    p{
-        font-size: 14px;
-    }
-    a{
-        font-size: 12px;
-    }
-    main{
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        section{
-            margin: 2rem auto;
-        }
-    }
-    /*Barre menu*/
-    #menu .barre-menu{
-        font-size: 10px;
-        /*
+  }
+  /*Barre menu*/
+  #menu .barre-menu {
+    font-size: 10px;
+    /*
         width: ;
         height: ;
         padding: ;
         margin: ;
         */
+  }
+  /* class toggle > curseur on/off*/
+  .toggle {
+    width: 3.1rem;
+    height: 1.3rem;
+    .curseur {
+      border-radius: 1.3rem;
+      &:before {
+        height: 1.1rem;
+        width: 1.1rem;
+        left: 0.1rem;
+        bottom: 0.1rem;
+      }
     }
-    /* class toggle > curseur on/off*/
-    .toggle {
-        width: 3.1rem;
-        height: 1.3rem;
-        .curseur {
-            border-radius: 1.3rem;
-            &:before {
-                height: 1.1rem;
-                width: 1.1rem;
-                left: 0.1rem;
-                bottom: 0.1rem;
-            }
-        }
-        input:checked + .curseur:before {
-            -webkit-transform: translateX(1.75rem);
-            -ms-transform: translateX(1.75rem);
-            transform: translateX(1.75rem);
-        }
-    }    
+    input:checked + .curseur:before {
+      -webkit-transform: translateX(1.75rem);
+      -ms-transform: translateX(1.75rem);
+      transform: translateX(1.75rem);
+    }
+  }
 }
 
 /**************************************** Version ÉCRAN ****************************************/
-@media (min-width:576px){
-    h1{
-        font-size: 28px;
+@media (min-width: 576px) {
+  h1 {
+    font-size: 28px;
+  }
+  h2 {
+    font-size: 24px;
+  }
+  h3 {
+    font-size: 20px;
+  }
+  p {
+    font-size: 16px;
+  }
+  a {
+    font-size: 14px;
+  }
+  .top {
+    a {
+      font-size: 12px;
     }
-    h2{
-        font-size: 24px;
+    img {
+      width: 2rem;
+      height: 2rem;
     }
-    h3{
-        font-size: 20px;
-    }
-    p{
-        font-size: 16px;
-    }
-    a{
-        font-size: 14px;
-    }
-    .top{
-        a{
-            font-size: 12px;
-        }
-        img{
-            width: 2rem;
-            height: 2rem;
-        }
-    }
-    /*Barre menu*/
-    #menu .barre-menu{
-        font-size: 12px;
-        /*
+  }
+  /*Barre menu*/
+  #menu .barre-menu {
+    font-size: 12px;
+    /*
         width: ;
         height: ;
         padding: ;
         margin: ;
         */
+  }
+  .toggle {
+    width: 3.7rem;
+    height: 1.6rem;
+    .curseur {
+      border-radius: 1.6rem;
+      &:before {
+        height: 1.2rem;
+        width: 1.2rem;
+        left: 0.2rem;
+        bottom: 0.2rem;
+      }
     }
-    .toggle {
-        width: 3.7rem;
-        height: 1.6rem;
-        .curseur {
-            border-radius: 1.6rem;
-            &:before {
-                height: 1.2rem;
-                width: 1.2rem;
-                left: 0.2rem;
-                bottom: 0.2rem;
-            }
-        }
-        input:checked + .curseur:before {
-            -webkit-transform: translateX(2rem);
-            -ms-transform: translateX(2rem);
-            transform: translateX(2rem);
-        }
-    }    
+    input:checked + .curseur:before {
+      -webkit-transform: translateX(2rem);
+      -ms-transform: translateX(2rem);
+      transform: translateX(2rem);
+    }
+  }
 }
