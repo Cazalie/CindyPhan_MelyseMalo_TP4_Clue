@@ -1,3 +1,5 @@
+@import url("./view-transitions.css");
+
 /**************************************** VARIABLES ****************************************/
 :root {
   /*** Couleurs ***/
@@ -91,10 +93,14 @@
   --surface-grande-section: var(--Neutre100);
   --surface-bouton: var(--Raisin);
   --surface-violet-pastel: var(--VioletPastel200);
+  --surface-violet-pastel-cliquee: var(--VioletPastel);
   --surface-ciel: var(--Ciel200);
+  --surface-ciel-cliquee: var(--Ciel);
   --surface-lime: var(--Lime200);
   --surface-orange: var(--Orange200);
+  --surface-orange-cliquee: var(--Orange);
   --surface-rouge: var(--Rouge200);
+  --surface-rouge-cliquee: var(--Rouge);
   --surface-rose: var(--Rose200);
   --surface-evidence: var(--Raisin);
   --surface-degrade-sombre: linear-gradient(
@@ -108,9 +114,11 @@
     var(--Aubergine200) 85%
   );
   --surface-menu: var(--Neutre50);
+  --surface-date-choisir: light;
   --boutons-menu-normal: var(--Raisin200);
   --boutons-menu-actif: var(--Raisin);
   --boutons-menu-cercle: var(--Raisin100);
+  --bouton-personnaliser-symptomes: var(--Raisin200);
   --texte-primaire: var(--Aubergine);
   --texte-secondaire-neutre: var(--Neutre700);
   --texte-secondaire-violet-pastel: var(--VioletPastel900);
@@ -120,10 +128,18 @@
   --texte-secondaire-rouge: var(--Rouge900);
   --texte-secondaire-rose: var(--Rose900);
   --texte-inversion: var(--Neutre50);
+  --texte-carte: var(--Neutre50);
+  --texte-rappel: var(--Raisin);
+  --effet-focus: rgba(0, 0, 0, 0.75);
 
   .filtre-raisin-actif {
     filter: brightness(0) saturate(100%) invert(18%) sepia(54%) saturate(2625%)
       hue-rotate(250deg) brightness(91%) contrast(99%);
+  }
+
+  .filtre-icone-symptome-active {
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(3232%)
+      hue-rotate(302deg) brightness(105%) contrast(107%);
   }
 }
 
@@ -135,12 +151,16 @@ html:has(#theme-toggle:checked) {
   --surface-bouton: var(--Raisin200);
   --surface-grande-section: var(--Aubergine400);
   --surface-violet-pastel: var(--VioletPastel800);
+  --surface-violet-pastel-cliquee: var(--VioletPastel);
   --surface-ciel: var(--Ciel800);
+  --surface-ciel-cliquee: var(--Ciel);
   --surface-lime: var(--Lime800);
   --surface-orange: var(--Orange800);
+  --surface-orange-cliquee: var(--Orange);
   --surface-rouge: var(--Rouge800);
+  --surface-rouge-cliquee: var(--Rouge);
   --surface-rose: var(--Rose800);
-  --surface-evidence: var(--Raisin100);
+  --surface-evidence: var(--Raisin);
   --surface-degrade-sombre: linear-gradient(
     215deg,
     var(--VioletPastel400) 15%,
@@ -152,9 +172,11 @@ html:has(#theme-toggle:checked) {
     var(--Aubergine200) 85%
   );
   --surface-menu: var(--Aubergine400);
+  --surface-date-choisir: dark;
   --boutons-menu-normal: var(--Raisin200);
   --boutons-menu-actif: var(--Raisin100);
   --boutons-menu-cercle: var(--Raisin700);
+  --bouton-personnaliser-symptomes: var(--Raisin300);
   --texte-primaire: var(--Neutre50);
   --texte-secondaire-neutre: var(--Neutre200);
   --texte-secondaire-violet-pastel: var(--VioletPastel100);
@@ -164,6 +186,9 @@ html:has(#theme-toggle:checked) {
   --texte-secondaire-rouge: var(--Rouge100);
   --texte-secondaire-rose: var(--Rose100);
   --texte-inversion: var(--Aubergine);
+  --texte-carte: var(--Neutre50);
+  --texte-rappel: var(--Raisin100);
+  --effet-focus: rgb(255, 255, 255);
 
   /*********************************** FILTRES SUR LES IMAGES ***********************************
     Source : 
@@ -209,6 +234,11 @@ html:has(#theme-toggle:checked) {
     filter: brightness(0) saturate(100%) invert(97%) sepia(2%) saturate(5177%)
       hue-rotate(191deg) brightness(94%) contrast(94%);
   }
+
+  .filtre-icone-symptome-active {
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(3232%)
+      hue-rotate(302deg) brightness(105%) contrast(107%);
+  }
 }
 
 /**************************************** GLOBAL ****************************************/
@@ -229,10 +259,15 @@ body {
   font-family: "Poppins", sans-serif;
 }
 header,
-main,
-footer {
+main {
   margin: 0 auto;
   width: 90vw;
+}
+
+footer {
+  margin: 0 auto;
+  width: 100vw;
+  z-index: 100;
 }
 h1 {
   font-weight: 700; /*Bold*/
@@ -255,7 +290,7 @@ a {
   display: none;
 }
 #boutonTheme {
-  background-image: url(../images/icones/bouton-claire.svg);
+  background-image: url(../images/icones/personnalisation/bouton-mode-clair.svg);
   margin-top: 5vh;
   height: 2.5rem;
   width: 2.5rem;
@@ -272,7 +307,7 @@ a {
 }
 html.theme-sombre #boutonTheme,
 html:has(#theme-toggle:checked) #boutonTheme {
-  background-image: url(../images/icones/bouton-sombre.svg);
+  background-image: url(../images/icones/personnalisation/bouton-mode-sombre.svg);
   transition: transform 0.6s ease-out;
   transform: rotate(-360deg);
   &:hover {
@@ -296,8 +331,7 @@ html:has(#theme-toggle:checked) #boutonTheme {
   }
 }
 #menu {
-  margin-top: 5rem;
-  margin-bottom: 1rem;
+  margin-top: 10vh;
   position: sticky;
   bottom: 0;
   /*nav class="barre-menu" Se trouve uniquement dans menu.html*/
@@ -309,7 +343,7 @@ html:has(#theme-toggle:checked) #boutonTheme {
     position: relative;
 
     background-color: var(--surface-menu);
-    border-radius: 48px;
+    /* border-radius: 48px; */
     padding: 10px;
 
     a {
@@ -323,9 +357,6 @@ html:has(#theme-toggle:checked) #boutonTheme {
         height: 48px;
         z-index: 2;
 
-        &.page-active {
-        }
-
         &#bouton-plus {
           height: 108px;
           position: absolute;
@@ -333,14 +364,18 @@ html:has(#theme-toggle:checked) #boutonTheme {
         }
       }
 
-      &[aria-current="page"]::before {
+      &[aria-current="page"] span {
         position: absolute;
         content: "";
         width: 80px;
-        height: 55px;
-        top: 6px;
+        height: 65px;
+        top: 7px;
         border-radius: 32px;
         background-color: var(--boutons-menu-cercle);
+
+        &.invisible {
+          display: none;
+        }
       }
 
       p {
@@ -354,11 +389,17 @@ html:has(#theme-toggle:checked) #boutonTheme {
   }
 }
 .mes-rappels {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
   .top-rappel {
     justify-content: space-between;
+    align-items: baseline;
     a span {
       display: inline-block;
       line-height: 1;
+      color: var(--texte-rappel);
     }
   }
 }
@@ -390,7 +431,7 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
   border-top: 1px solid rgba(255, 255, 255, 0.4);
   border-left: 1px solid rgba(255, 255, 255, 0.3);
   box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.089);
-  width: 85vw;
+  width: 90vw;
   height: auto;
   padding: 1rem;
   justify-content: center;
@@ -432,30 +473,53 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
   /*a des listes violet pastel*/
   .item-violet-pastel {
     background-color: var(--surface-violet-pastel);
-    color: var(--texte-secondaire-rouge);
+    color: var(--texte-secondaire-violet-pastel);
+    &:hover {
+      background-color: color-mix(
+        in srgb,
+        var(--surface-violet-pastel) 90%,
+        black 10%
+      );
+    }
   }
   /*a des listes ciel*/
   .item-ciel {
     background-color: var(--surface-ciel);
     color: var(--texte-secondaire-ciel);
+    &:hover {
+      background-color: color-mix(in srgb, var(--surface-ciel) 90%, black 10%);
+    }
   }
   /*a des listes lime*/
   .item-lime {
     background-color: var(--surface-lime);
     color: var(--texte-secondaire-lime);
+    &:hover {
+      background-color: color-mix(in srgb, var(--surface-lime) 90%, black 10%);
+    }
   }
   /*a des listes orange*/
   .item-orange {
     background-color: var(--surface-orange);
     color: var(--texte-secondaire-orange);
+    &:hover {
+      background-color: color-mix(
+        in srgb,
+        var(--surface-orange) 90%,
+        black 10%
+      );
+    }
   }
   /*a des listes rouge*/
   .item-rouge {
     background-color: var(--surface-rouge);
     color: var(--texte-secondaire-rouge);
+    &:hover {
+      background-color: color-mix(in srgb, var(--surface-rouge) 90%, black 10%);
+    }
   }
   /*a des listes rose*/
-  .item-rouge {
+  .item-rose {
     background-color: var(--surface-rose);
     color: var(--texte-secondaire-rose);
   }
@@ -465,7 +529,7 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
   background-color: var(--surface-evidence);
   color: var(--texte-inversion);
   border-radius: 32px;
-  width: 85vw;
+  width: 90vw;
   height: auto;
   padding: 1rem 1.5rem;
   position: relative;
@@ -517,6 +581,7 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
 .toggle {
   position: relative;
   display: inline-block;
+  margin: 0 2rem;
   input {
     opacity: 0;
     width: 0;
@@ -570,9 +635,6 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
     display: flex;
     flex-direction: column;
     align-items: center;
-    section {
-      margin: 2rem auto;
-    }
   }
   /*Barre menu*/
   #menu .barre-menu {
@@ -632,15 +694,20 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
     }
   }
   /*Barre menu*/
-  #menu .barre-menu {
-    font-size: 12px;
-    /*
+  #menu {
+    margin-top: 10vh;
+
+    .barre-menu {
+      font-size: 12px;
+      /*
         width: ;
         height: ;
         padding: ;
         margin: ;
         */
+    }
   }
+
   .toggle {
     width: 3.7rem;
     height: 1.6rem;

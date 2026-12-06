@@ -1,19 +1,19 @@
-.mes-rappels .top-rappel{
-    a {
-        display: none
-    }
+.mes-rappels .top-rappel {
+  a {
+    display: none;
+  }
 }
-.ajout-rappel{
-    div{
-        display: flex;
-        justify-content: space-between;
-        margin: 0.5rem 0;
-    }
+.ajout-rappel {
+  div {
+    display: flex;
+    justify-content: space-between;
+    margin: 0.5rem 0;
+  }
 }
 /**************************************** Version MOBILE ****************************************/
-@media (max-width:575px){
+@media (max-width: 575px) {
 }
 
 /**************************************** Version ÉCRAN ****************************************/
-@media (min-width:576px){
+@media (min-width: 576px) {
 }

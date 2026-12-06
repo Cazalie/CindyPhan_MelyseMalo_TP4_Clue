@@ -19,9 +19,12 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
+        <!-- Îcones -->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search" />
+
         <!--TITRE-->
         <title>Symptômes</title>
-        <link rel="icon" type="image/x-icon" href="images/logo.webp">
+        <link rel="icon" type="image/x-icon" href="./images/icones/marque/logo.webp">
     </head>
 
     <body>
@@ -29,15 +32,210 @@
             <h1>Symptômes</h1>
         </header>
         <main>
+            <div class="contenant-sticky">
+                <div id="entete-date">
+                    <img src="./images/icones/operations/bouton-retour.svg" alt="Flèche retour"  class="filtre-raisin-actif icone-entete" id="fleche-retour">
+                    <label for="date-selection" id="etiquette-date">Date à choisir</label>
+                    <img src="./images/icones/boutons-menu/calendrier.svg" alt="Calendrier ouvert"  class="filtre-raisin-actif icone-entete" id="date-calendrier">
+                    <input type="date" name="titre" id="date-selection" >
+                </div>
+                <section class="contenant-recherche">
+                    <div class="recherche">
+                        <span class=" recherche-icone material-symbols-outlined">search</span>
+                        <input type="search" name="" id="" placeholder="Rechercher" class="recherche-saisie">
+                    </div>
+                </section>
+                <section class="contenant-personnalisation">
+                    <div class="bouton-personnalisation">
+                        <p>Personnaliser</p>
+                        <img src="./images/icones/personnalisation/bouton-personaliser-sections.svg" class="filtre-raisin-actif icone-entete">
+                    </div>
+                </section>               
+            </div>         
             <section>
-                
+                <h2>Règles</h2>
+                <div class="cadre-verre symptomes-liste">
+                    <div class="item item-rouge">
+                        <img src="./images/icones/symptomes/regles/1-regles-legeres.svg" class="filtre-rouge">
+                        <p class="item-titre">Légères</p>
+                    </div>
+                    <div class="item item-rouge">
+                        <img src="./images/icones/symptomes/regles/2-regles-moderees.svg" class="filtre-rouge">
+                        <p class="item-titre">Modérées</p>
+                    </div>
+                    <div class="item item-rouge">
+                        <img src="./images/icones/symptomes/regles/3-regles-abondantes.svg" class="filtre-rouge">
+                        <p class="item-titre">Abondantes</p>
+                    </div>
+                    <div class="item item-rouge">
+                        <img src="./images/icones/symptomes/regles/4-regles-tres-abondantes.svg" class="filtre-rouge">
+                        <p class="item-titre">Très abondantes</p>
+                    </div>
+                </div>
             </section>
             <section>
+                <h2>Spotting</h2>
+                <div class="cadre-verre symptomes-liste">
+                    <div class="item item-rouge">
+                        <img src="./images/icones/symptomes/spotting/rouge.svg" class="filtre-rouge">
+                        <p class="item-titre">Rouge</p>
+                    </div>
+                    <div class="item item-rouge">
+                        <img src="./images/icones/symptomes/spotting/marron.svg" class="filtre-rouge">
+                        <p class="item-titre">Marron</p>
+                    </div>
             </section>
             <section>
-                <a href="" class="bouton-sauvegarder">Sauvegarder</a>
+                <h2>Émotions</h2>
+                <div class="cadre-verre symptomes-liste">
+                    <div class="item item-orange">
+                        <img src="./images/icones/symptomes/emotions/1-sautes-humeur.svg" class="filtre-orange">
+                        <p class="item-titre">Sautes d'humeur</p>
+                    </div>
+                    <div class="item item-orange">
+                        <img src="./images/icones/symptomes/emotions/2-pas-en-controle.svg" class="filtre-orange">
+                        <p class="item-titre">Pas en contrôle</p>
+                    </div>
+                    <div class="item item-orange">
+                        <img src="./images/icones/symptomes/emotions/3-bien.svg" class="filtre-orange">
+                        <p class="item-titre">Bien</p>
+                    </div>
+                    <div class="item item-orange">
+                        <img src="./images/icones/symptomes/emotions/4-heureuse.svg" class="filtre-orange">
+                        <p class="item-titre">Heureuse</p>
+                    </div>
+                    <div class="item item-orange">
+                        <img src="./images/icones/symptomes/emotions/5-triste.svg" class="filtre-orange">
+                        <p class="item-titre">Triste</p>
+                    </div>
+                    <div class="item item-orange">
+                        <img src="./images/icones/symptomes/emotions/6-sensible.svg" class="filtre-orange">
+                        <p class="item-titre">Sensible</p>
+                    </div>
+                    <div class="item item-orange">
+                        <img src="./images/icones/symptomes/emotions/7-en-colere.svg" class="filtre-orange">
+                        <p class="item-titre">En colère</p>
+                    </div>
+                    <div class="item item-orange">
+                        <img src="./images/icones/symptomes/emotions/8-confiante.svg" class="filtre-orange">
+                        <p class="item-titre">Confiante</p>
+                    </div>
+                    <div class="item item-orange">
+                        <img src="./images/icones/symptomes/emotions/9-enthousiasme.svg" class="filtre-orange">
+                        <p class="item-titre">Enthousiasme</p>
+                    </div>
+                    <div class="item item-orange">
+                        <img src="./images/icones/symptomes/emotions/10-irritabilite.svg" class="filtre-orange">
+                        <p class="item-titre">Irritabilité</p>
+                    </div>
+                    <div class="item item-orange">
+                        <img src="./images/icones/symptomes/emotions/11-anxiete.svg" class="filtre-orange">
+                        <p class="item-titre">Anxiété</p>
+                    </div>
+                    <div class="item item-orange">
+                        <img src="./images/icones/symptomes/emotions/12-insecurite.svg" class="filtre-orange">
+                        <p class="item-titre">Insécurité</p>
+                    </div>
+                    <div class="item item-orange">
+                        <img src="./images/icones/symptomes/emotions/13-gratitude.svg" class="filtre-orange">
+                        <p class="item-titre">Gratitude</p>
+                    </div>
+                    <div class="item item-orange">
+                        <img src="./images/icones/symptomes/emotions/14-indifference.svg" class="filtre-orange">
+                        <p class="item-titre">Indifférence</p>
+                    </div>
+            </section>
+            <section>
+                <h2>Douleurs</h2>
+                <div class="cadre-verre symptomes-liste">
+                    <div class="item item-ciel">
+                        <img src="./images/icones/symptomes/douleurs/1-aucune-douleur.svg" class="filtre-ciel">
+                        <p class="item-titre">Aucune douleur</p>
+                    </div>
+                    <div class="item item-ciel">
+                        <img src="./images/icones/symptomes/douleurs/2-crampes.svg" class="filtre-ciel">
+                        <p class="item-titre">Crampes</p>
+                    </div>
+                    <div class="item item-ciel">
+                        <img src="./images/icones/symptomes/douleurs/3-ovulation.svg" class="filtre-ciel">
+                        <p class="item-titre">Ovulation</p>
+                    </div>
+                    <div class="item item-ciel">
+                        <img src="./images/icones/symptomes/douleurs/4-poitrine-sensible.svg" class="filtre-ciel">
+                        <p class="item-titre">Poitrine sensible</p>
+                    </div>
+                    <div class="item item-ciel">
+                        <img src="./images/icones/symptomes/douleurs/5-mal-de-tete.svg" class="filtre-ciel">
+                        <p class="item-titre">Mal de tête</p>
+                    </div>
+                    <div class="item item-ciel">
+                        <img src="./images/icones/symptomes/douleurs/6-migraine.svg" class="filtre-ciel">
+                        <p class="item-titre">Migraine</p>
+                    </div>
+                    <div class="item item-ciel">
+                        <img src="./images/icones/symptomes/douleurs/7-migraine-avec-aura.svg" class="filtre-ciel">
+                        <p class="item-titre">Migraine avec aura</p>
+                    </div>
+                    <div class="item item-ciel">
+                        <img src="./images/icones/symptomes/douleurs/8-lombaires.svg" class="filtre-ciel">
+                        <p class="item-titre">Lombaires</p>
+                    </div>
+                    <div class="item item-ciel">
+                        <img src="./images/icones/symptomes/douleurs/9-jambes.svg" class="filtre-ciel">
+                        <p class="item-titre">Jambes</p>
+                    </div>
+                    <div class="item item-ciel">
+                        <img src="./images/icones/symptomes/douleurs/10-articulaires.svg" class="filtre-ciel">
+                        <p class="item-titre">Articulaires</p>
+                    </div>
+                    <div class="item item-ciel">
+                        <img src="./images/icones/symptomes/douleurs/11-vulvaires.svg" class="filtre-ciel">
+                        <p class="item-titre">Vulvaires</p>
+                    </div>
+            </section>
+            <section>
+                <h2>Expériences de grossesse</h2>
+                <div class="cadre-verre symptomes-liste">
+                    <div class="item item-violet-pastel">
+                        <img src="./images/icones/symptomes/grosssesse/1-nidification.svg" class="filtre-violet-pastel">
+                        <p class="item-titre">Nidification</p>
+                    </div>
+                    <div class="item item-violet-pastel">
+                        <img src="./images/icones/symptomes/grosssesse/2-connexion.svg" class="filtre-violet-pastel">
+                        <p class="item-titre">Connexion</p>
+                    </div>
+                    <div class="item item-violet-pastel">
+                        <img src="./images/icones/symptomes/grosssesse/3-contractions.svg" class="filtre-violet-pastel">
+                        <p class="item-titre">Contractions</p>
+                    </div>
+                    <div class="item item-violet-pastel">
+                        <img src="./images/icones/symptomes/grosssesse/4-nez-bouche.svg" class="filtre-violet-pastel">
+                        <p class="item-titre">Nez bouché</p>
+                    </div>
+                    <div class="item item-violet-pastel">
+                        <img src="./images/icones/symptomes/grosssesse/5-saignements-de-nez.svg" class="filtre-violet-pastel">
+                        <p class="item-titre">Saignements de nez</p>
+                    </div>
+                    <div class="item item-violet-pastel">
+                        <img src="./images/icones/symptomes/grosssesse/6-vertige.svg" class="filtre-violet-pastel">
+                        <p class="item-titre">Vertige</p>
+                    </div>
+                    <div class="item item-violet-pastel">
+                        <img src="./images/icones/symptomes/grosssesse/7-pieds-gonfles.svg" class="filtre-violet-pastel">
+                        <p class="item-titre">Pieds gonflés</p>
+                    </div>
+                    <div class="item item-violet-pastel">
+                        <img src="./images/icones/symptomes/grosssesse/8-crampes-aux-jambes.svg" class="filtre-violet-pastel">
+                        <p class="item-titre">Crampes aux jambes</p>
+                    </div>
+                    <div class="item item-violet-pastel">
+                        <img src="./images/icones/symptomes/grosssesse/9-palpitations-cardiaques.svg" class="filtre-violet-pastel">
+                        <p class="item-titre">Palpitations cardiaques</p>
+                    </div>
+            </section>
+            <section class="section-sauvegarde">
+                <a class="bouton-sauvegarder">Sauvegarder</a>
             </section>
         </main>
-        <footer id="menu"></footer>
     </body>
 </html>

@@ -1,7 +1,179 @@
+.contenant-sticky {
+  margin: 0 auto;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: var(--surface-primaire);
+  padding: 1rem 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#entete-date {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+
+  label {
+    font-size: clamp(2rem, -1.5rem + 6vw, 3rem);
+  }
+
+  img {
+    width: clamp(30px, 4vw, 50px);
+  }
+
+  input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+    color-scheme: var(--surface-date-choisir);
+  }
+}
+
+.contenant-recherche,
+.contenant-personnalisation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.recherche {
+  display: flex;
+  align-items: center;
+  padding: 14px;
+  border-radius: 28px;
+  background-color: var(--surface-grande-section);
+  width: clamp(100px, 70vw, 800px);
+  transition: box-shadow 250ms;
+
+  &:focus-within {
+    box-shadow: 0 0 4px var(--effet-focus);
+  }
+
+  &:hover {
+    background-color: color-mix(
+      in srgb,
+      var(--surface-grande-section) 90%,
+      black 10%
+    );
+  }
+
+  .recherche-icone {
+    color: var(--texte-secondaire-neutre);
+  }
+
+  .recherche-saisie {
+    font-size: 1rem;
+    margin-left: 14px;
+    border: none;
+    outline: none;
+    background: transparent;
+    flex: 1;
+    color: var(--texte-secondaire-neutre);
+
+    &::placeholder {
+      color: var(--texte-secondaire-neutre);
+    }
+  }
+}
+
+.cadre-verre {
+  width: 89.5vw;
+}
+
+.bouton-personnalisation {
+  display: flex;
+  gap: 2vw;
+  justify-content: center;
+  align-items: center;
+  width: max-content;
+  height: max-content;
+  padding: 1rem 2rem;
+  border-radius: 40px;
+  cursor: pointer;
+  background-color: var(--bouton-personnaliser-symptomes);
+
+  p {
+    font-size: clamp(1rem, 10vw, 1.2rem);
+  }
+}
+
+/* Hover inspiré de cela : https://daverupert.com/2026/01/algorithmic-hover-states-with-contrast-color/  */
+
+div.cadre-verre.symptomes-liste {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 2vw;
+  flex-wrap: wrap;
+
+  div {
+    flex: 0 1 250px;
+    display: flex;
+    align-items: center;
+    border-radius: 32px;
+    height: 3.5rem;
+    margin: 0.5rem 0;
+    padding: 0.5rem 2rem;
+    gap: 1rem;
+    cursor: pointer;
+
+    &.item-rouge {
+      &.clique {
+        background-color: var(--surface-rouge-cliquee);
+      }
+    }
+
+    &.item-orange {
+      &.clique {
+        background-color: var(--surface-orange-cliquee);
+      }
+    }
+
+    &.item-ciel {
+      &.clique {
+        background-color: var(--surface-ciel-cliquee);
+      }
+    }
+
+    &.item-violet-pastel {
+      &.clique {
+        background-color: var(--surface-violet-pastel-cliquee);
+      }
+    }
+  }
+}
+
+.section-sauvegarde {
+  margin-top: 3vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: sticky;
+  bottom: 25px;
+
+  a.bouton-sauvegarder {
+    width: max-content;
+    height: max-content;
+    padding: 1rem 2rem;
+    border-radius: 40px;
+    font-size: clamp(1rem, 10vw, 2rem);
+    cursor: pointer;
+  }
+}
+
 /**************************************** Version MOBILE ****************************************/
-@media (max-width:575px){
+@media (max-width: 575px) {
 }
 
 /**************************************** Version ÉCRAN ****************************************/
-@media (min-width:576px){
+@media (min-width: 576px) {
 }
