@@ -1,0 +1,199 @@
+{
+  "sections": [
+    {
+      "titre": "Règles",
+      "itemClass": "item-rouge",
+      "imgClass": "filtre-rouge",
+      "items": [
+        {
+          "titre": "Légères",
+          "icone": "./images/icones/symptomes/regles/1-regles-legeres.svg"
+        },
+        {
+          "titre": "Modérées",
+          "icone": "./images/icones/symptomes/regles/2-regles-moderees.svg"
+        },
+        {
+          "titre": "Abondantes",
+          "icone": "./images/icones/symptomes/regles/3-regles-abondantes.svg"
+        },
+        {
+          "titre": "Très abondantes",
+          "icone": "./images/icones/symptomes/regles/4-regles-tres-abondantes.svg"
+        }
+      ]
+    },
+    {
+      "titre": "Spotting",
+      "itemClass": "item-rouge",
+      "imgClass": "filtre-rouge",
+      "items": [
+        {
+          "titre": "Rouge",
+          "icone": "./images/icones/symptomes/spotting/rouge.svg"
+        },
+        {
+          "titre": "Marron",
+          "icone": "./images/icones/symptomes/spotting/marron.svg"
+        }
+      ]
+    },
+    {
+      "titre": "Émotions",
+      "itemClass": "item-orange",
+      "imgClass": "filtre-orange",
+      "items": [
+        {
+          "titre": "Sautes d'humeur",
+          "icone": "./images/icones/symptomes/emotions/1-sautes-humeur.svg"
+        },
+        {
+          "titre": "Pas en contrôle",
+          "icone": "./images/icones/symptomes/emotions/2-pas-en-controle.svg"
+        },
+        {
+          "titre": "Bien",
+          "icone": "./images/icones/symptomes/emotions/3-bien.svg"
+        },
+        {
+          "titre": "Heureuse",
+          "icone": "./images/icones/symptomes/emotions/4-heureuse.svg"
+        },
+        {
+          "titre": "Triste",
+          "icone": "./images/icones/symptomes/emotions/5-triste.svg"
+        },
+        {
+          "titre": "Sensible",
+          "icone": "./images/icones/symptomes/emotions/6-sensible.svg"
+        },
+        {
+          "titre": "En colère",
+          "icone": "./images/icones/symptomes/emotions/7-en-colere.svg"
+        },
+        {
+          "titre": "Confiante",
+          "icone": "./images/icones/symptomes/emotions/8-confiante.svg"
+        },
+        {
+          "titre": "Enthousiasme",
+          "icone": "./images/icones/symptomes/emotions/9-enthousiasme.svg"
+        },
+        {
+          "titre": "Irritabilité",
+          "icone": "./images/icones/symptomes/emotions/10-irritabilite.svg"
+        },
+        {
+          "titre": "Anxiété",
+          "icone": "./images/icones/symptomes/emotions/11-anxiete.svg"
+        },
+        {
+          "titre": "Insécurité",
+          "icone": "./images/icones/symptomes/emotions/12-insecurite.svg"
+        },
+        {
+          "titre": "Gratitude",
+          "icone": "./images/icones/symptomes/emotions/13-gratitude.svg"
+        },
+        {
+          "titre": "Indifférence",
+          "icone": "./images/icones/symptomes/emotions/14-indifference.svg"
+        }
+      ]
+    },
+    {
+      "titre": "Douleurs",
+      "itemClass": "item-ciel",
+      "imgClass": "filtre-ciel",
+      "items": [
+        {
+          "titre": "Aucune douleur",
+          "icone": "./images/icones/symptomes/douleurs/1-aucune-douleur.svg"
+        },
+        {
+          "titre": "Crampes",
+          "icone": "./images/icones/symptomes/douleurs/2-crampes.svg"
+        },
+        {
+          "titre": "Ovulation",
+          "icone": "./images/icones/symptomes/douleurs/3-ovulation.svg"
+        },
+        {
+          "titre": "Poitrine sensible",
+          "icone": "./images/icones/symptomes/douleurs/4-poitrine-sensible.svg"
+        },
+        {
+          "titre": "Mal de tête",
+          "icone": "./images/icones/symptomes/douleurs/5-mal-de-tete.svg"
+        },
+        {
+          "titre": "Migraine",
+          "icone": "./images/icones/symptomes/douleurs/6-migraine.svg"
+        },
+        {
+          "titre": "Migraine avec aura",
+          "icone": "./images/icones/symptomes/douleurs/7-migraine-avec-aura.svg"
+        },
+        {
+          "titre": "Lombaires",
+          "icone": "./images/icones/symptomes/douleurs/8-lombaires.svg"
+        },
+        {
+          "titre": "Jambes",
+          "icone": "./images/icones/symptomes/douleurs/9-jambes.svg"
+        },
+        {
+          "titre": "Articulaires",
+          "icone": "./images/icones/symptomes/douleurs/10-articulaires.svg"
+        },
+        {
+          "titre": "Vulvaires",
+          "icone": "./images/icones/symptomes/douleurs/11-vulvaires.svg"
+        }
+      ]
+    },
+    {
+      "titre": "Expériences de grossesse",
+      "itemClass": "item-violet-pastel",
+      "imgClass": "filtre-violet-pastel",
+      "items": [
+        {
+          "titre": "Nidification",
+          "icone": "./images/icones/symptomes/grosssesse/1-nidification.svg"
+        },
+        {
+          "titre": "Connexion",
+          "icone": "./images/icones/symptomes/grosssesse/2-connexion.svg"
+        },
+        {
+          "titre": "Contractions",
+          "icone": "./images/icones/symptomes/grosssesse/3-contractions.svg"
+        },
+        {
+          "titre": "Nez bouché",
+          "icone": "./images/icones/symptomes/grosssesse/4-nez-bouche.svg"
+        },
+        {
+          "titre": "Saignements de nez",
+          "icone": "./images/icones/symptomes/grosssesse/5-saignements-de-nez.svg"
+        },
+        {
+          "titre": "Vertige",
+          "icone": "./images/icones/symptomes/grosssesse/6-vertige.svg"
+        },
+        {
+          "titre": "Pieds gonflés",
+          "icone": "./images/icones/symptomes/grosssesse/7-pieds-gonfles.svg"
+        },
+        {
+          "titre": "Crampes aux jambes",
+          "icone": "./images/icones/symptomes/grosssesse/8-crampes-aux-jambes.svg"
+        },
+        {
+          "titre": "Palpitations cardiaques",
+          "icone": "./images/icones/symptomes/grosssesse/9-palpitations-cardiaques.svg"
+        }
+      ]
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+/* Importation du stylesheet view-transition */
 @import url("./view-transitions.css");
 
 /**************************************** VARIABLES ****************************************/
@@ -103,16 +104,12 @@
   --surface-rouge-cliquee: var(--Rouge);
   --surface-rose: var(--Rose200);
   --surface-evidence: var(--Raisin);
-  --surface-degrade-sombre: linear-gradient(
-    215deg,
-    var(--VioletPastel) 15%,
-    var(--Aubergine) 85%
-  );
-  --surface-degrade-clair: linear-gradient(
-    35deg,
-    var(--VioletPastel200) 15%,
-    var(--Aubergine200) 85%
-  );
+  --surface-degrade-sombre: linear-gradient(215deg,
+      var(--VioletPastel) 15%,
+      var(--Aubergine) 85%);
+  --surface-degrade-clair: linear-gradient(35deg,
+      var(--VioletPastel200) 15%,
+      var(--Aubergine200) 85%);
   --surface-menu: var(--Neutre50);
   --surface-date-choisir: light;
   --boutons-menu-normal: var(--Raisin200);
@@ -133,13 +130,11 @@
   --effet-focus: rgba(0, 0, 0, 0.75);
 
   .filtre-raisin-actif {
-    filter: brightness(0) saturate(100%) invert(18%) sepia(54%) saturate(2625%)
-      hue-rotate(250deg) brightness(91%) contrast(99%);
+    filter: brightness(0) saturate(100%) invert(18%) sepia(54%) saturate(2625%) hue-rotate(250deg) brightness(91%) contrast(99%);
   }
 
   .filtre-icone-symptome-active {
-    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(3232%)
-      hue-rotate(302deg) brightness(105%) contrast(107%);
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(3232%) hue-rotate(302deg) brightness(105%) contrast(107%);
   }
 }
 
@@ -161,16 +156,12 @@ html:has(#theme-toggle:checked) {
   --surface-rouge-cliquee: var(--Rouge);
   --surface-rose: var(--Rose800);
   --surface-evidence: var(--Raisin);
-  --surface-degrade-sombre: linear-gradient(
-    215deg,
-    var(--VioletPastel400) 15%,
-    var(--Aubergine400) 85%
-  );
-  --surface-degrade-clair: linear-gradient(
-    35deg,
-    var(--VioletPastel200) 15%,
-    var(--Aubergine200) 85%
-  );
+  --surface-degrade-sombre: linear-gradient(215deg,
+      var(--VioletPastel400) 15%,
+      var(--Aubergine400) 85%);
+  --surface-degrade-clair: linear-gradient(35deg,
+      var(--VioletPastel200) 15%,
+      var(--Aubergine200) 85%);
   --surface-menu: var(--Aubergine400);
   --surface-date-choisir: dark;
   --boutons-menu-normal: var(--Raisin200);
@@ -202,42 +193,39 @@ html:has(#theme-toggle:checked) {
     les filtres parfaits correspondant à la teinte 200 de chaque couleur.
     ***********************************************************************************************/
   .filtre-raisin {
-    filter: brightness(0) saturate(100%) invert(69%) sepia(14%) saturate(487%)
-      hue-rotate(223deg) brightness(103%) contrast(84%);
+    filter: brightness(0) saturate(100%) invert(69%) sepia(14%) saturate(487%) hue-rotate(223deg) brightness(103%) contrast(84%);
   }
+
   .filtre-violet-pastel {
-    filter: brightness(0) saturate(100%) invert(84%) sepia(9%) saturate(535%)
-      hue-rotate(194deg) brightness(96%) contrast(93%);
+    filter: brightness(0) saturate(100%) invert(84%) sepia(9%) saturate(535%) hue-rotate(194deg) brightness(96%) contrast(93%);
   }
+
   .filtre-ciel {
-    filter: brightness(0) saturate(100%) invert(82%) sepia(22%) saturate(894%)
-      hue-rotate(184deg) brightness(107%) contrast(96%);
+    filter: brightness(0) saturate(100%) invert(82%) sepia(22%) saturate(894%) hue-rotate(184deg) brightness(107%) contrast(96%);
   }
+
   .filtre-lime {
-    filter: brightness(0) saturate(100%) invert(91%) sepia(7%) saturate(929%)
-      hue-rotate(41deg) brightness(100%) contrast(96%);
+    filter: brightness(0) saturate(100%) invert(91%) sepia(7%) saturate(929%) hue-rotate(41deg) brightness(100%) contrast(96%);
   }
+
   .filtre-orange {
-    filter: brightness(0) saturate(100%) invert(100%) sepia(60%) saturate(1642%)
-      hue-rotate(313deg) brightness(100%) contrast(97%);
+    filter: brightness(0) saturate(100%) invert(100%) sepia(60%) saturate(1642%) hue-rotate(313deg) brightness(100%) contrast(97%);
   }
+
   .filtre-rouge {
-    filter: brightness(0) saturate(100%) invert(88%) sepia(100%) saturate(852%)
-      hue-rotate(290deg) brightness(99%) contrast(95%);
+    filter: brightness(0) saturate(100%) invert(88%) sepia(100%) saturate(852%) hue-rotate(290deg) brightness(99%) contrast(95%);
   }
+
   .filtre-rose {
-    filter: brightness(0) saturate(100%) invert(82%) sepia(8%) saturate(671%)
-      hue-rotate(292deg) brightness(93%) contrast(95%);
+    filter: brightness(0) saturate(100%) invert(82%) sepia(8%) saturate(671%) hue-rotate(292deg) brightness(93%) contrast(95%);
   }
 
   .filtre-raisin-actif {
-    filter: brightness(0) saturate(100%) invert(97%) sepia(2%) saturate(5177%)
-      hue-rotate(191deg) brightness(94%) contrast(94%);
+    filter: brightness(0) saturate(100%) invert(97%) sepia(2%) saturate(5177%) hue-rotate(191deg) brightness(94%) contrast(94%);
   }
 
   .filtre-icone-symptome-active {
-    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(3232%)
-      hue-rotate(302deg) brightness(105%) contrast(107%);
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(3232%) hue-rotate(302deg) brightness(105%) contrast(107%);
   }
 }
 
@@ -246,6 +234,7 @@ html {
   scroll-behavior: smooth;
   overflow-x: hidden;
 }
+
 *,
 ::after,
 ::before {
@@ -253,11 +242,13 @@ html {
   margin: 0;
   padding: 0;
 }
+
 body {
   background-color: var(--surface-primaire);
   color: var(--texte-primaire);
   font-family: "Poppins", sans-serif;
 }
+
 header,
 main {
   margin: 0 auto;
@@ -269,26 +260,37 @@ footer {
   width: 100vw;
   z-index: 100;
 }
+
 h1 {
-  font-weight: 700; /*Bold*/
+  font-weight: 700;
+  /*Bold*/
 }
+
 h2 {
-  font-weight: 600; /*Semi-Bold*/
+  font-weight: 600;
+  /*Semi-Bold*/
   margin-top: 2rem;
   margin-bottom: 0.5rem;
 }
+
 h3 {
-  font-weight: 500; /*Medium*/
+  font-weight: 500;
+  /*Medium*/
 }
+
 p {
-  font-weight: 400; /*Regular*/
+  font-weight: 400;
+  /*Regular*/
 }
+
 a {
   text-decoration: none;
 }
+
 .cache {
   display: none;
 }
+
 #boutonTheme {
   background-image: url(../images/icones/personnalisation/bouton-mode-clair.svg);
   margin-top: 5vh;
@@ -298,45 +300,56 @@ a {
   display: inline-block;
   background-size: cover;
   transition: transform 0.6s ease-out;
+
   &:hover {
     transform: scale(1.25);
   }
+
   &:active {
     transform: rotate(180deg);
   }
 }
+
 html.theme-sombre #boutonTheme,
 html:has(#theme-toggle:checked) #boutonTheme {
   background-image: url(../images/icones/personnalisation/bouton-mode-sombre.svg);
   transition: transform 0.6s ease-out;
   transform: rotate(-360deg);
+
   &:hover {
     transform: scale(1.25);
   }
+
   &:active {
     transform: rotate(180deg);
   }
 }
+
 .top {
   display: flex;
   flex-direction: row;
   justify-content: center;
   align-items: center;
+
   a {
     font-size: 10px;
   }
+
   img {
     width: 1.5rem;
     height: 1.5rem;
   }
 }
+
 #menu {
   margin-top: 10vh;
   position: sticky;
   bottom: 0;
+
   /*nav class="barre-menu" Se trouve uniquement dans menu.html*/
   .barre-menu {
-    font-weight: 300; /*Light*/
+    font-weight: 300;
+    /*Light*/
     /* background-color: ; */
     display: flex;
     justify-content: space-around;
@@ -388,6 +401,7 @@ html:has(#theme-toggle:checked) #boutonTheme {
     }
   }
 }
+
 .mes-rappels {
   display: flex;
   flex-direction: column;
@@ -396,6 +410,7 @@ html:has(#theme-toggle:checked) #boutonTheme {
   .top-rappel {
     justify-content: space-between;
     align-items: baseline;
+
     a span {
       display: inline-block;
       line-height: 1;
@@ -403,6 +418,7 @@ html:has(#theme-toggle:checked) #boutonTheme {
     }
   }
 }
+
 /*Bouton sauvegarder
 Pour les tailles, les paddings et les margins voir plus bas.*/
 .bouton-sauvegarder {
@@ -419,6 +435,7 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
     margin: ; */
   font-weight: 700;
 }
+
 /*div pour les cadre avec effet de verre >> Pourrais-tu faire l'effet de verre svp?
 Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
 car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
@@ -435,6 +452,7 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
   height: auto;
   padding: 1rem;
   justify-content: center;
+
   /* width: ;
     height: ;
     padding: ;
@@ -452,80 +470,100 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
     height: 3.5rem;
     margin: 0.5rem 0;
     padding: 0.5rem 2rem;
+
     img {
       width: 2rem;
       height: 2rem;
     }
+
     span {
       display: grid;
       grid-auto-flow: row;
       text-align: left;
       width: 50vw;
       font-size: 12px;
+
       :first-child {
         font-weight: 500;
       }
+
       :last-child {
         font-weight: 300;
       }
     }
   }
+
   /*a des listes violet pastel*/
   .item-violet-pastel {
     background-color: var(--surface-violet-pastel);
     color: var(--texte-secondaire-violet-pastel);
+    transition: background 300ms ease;
+
     &:hover {
-      background-color: color-mix(
-        in srgb,
-        var(--surface-violet-pastel) 90%,
-        black 10%
-      );
+      background-color: color-mix(in srgb,
+          var(--surface-violet-pastel) 90%,
+          black 10%);
+      transition: background 300ms ease;
     }
   }
+
   /*a des listes ciel*/
   .item-ciel {
     background-color: var(--surface-ciel);
     color: var(--texte-secondaire-ciel);
+    transition: background 300ms ease;
+
     &:hover {
       background-color: color-mix(in srgb, var(--surface-ciel) 90%, black 10%);
+      transition: background 300ms ease;
     }
   }
+
   /*a des listes lime*/
   .item-lime {
     background-color: var(--surface-lime);
     color: var(--texte-secondaire-lime);
+    transition: background 300ms ease;
+
     &:hover {
       background-color: color-mix(in srgb, var(--surface-lime) 90%, black 10%);
+      transition: background 300ms ease;
     }
   }
+
   /*a des listes orange*/
   .item-orange {
     background-color: var(--surface-orange);
     color: var(--texte-secondaire-orange);
+    transition: background 300ms ease;
+
     &:hover {
-      background-color: color-mix(
-        in srgb,
-        var(--surface-orange) 90%,
-        black 10%
-      );
+      background-color: color-mix(in srgb, var(--surface-orange) 90%, black 10%);
+      transition: background 300ms ease;
     }
   }
+
   /*a des listes rouge*/
   .item-rouge {
     background-color: var(--surface-rouge);
     color: var(--texte-secondaire-rouge);
+    transition: background 300ms ease;
+
     &:hover {
       background-color: color-mix(in srgb, var(--surface-rouge) 90%, black 10%);
+      transition: background 300ms ease;
     }
   }
+
   /*a des listes rose*/
   .item-rose {
     background-color: var(--surface-rose);
     color: var(--texte-secondaire-rose);
   }
 }
+
 /* div pour les cadres avec background de couleur et les 2 boules.*/
-.cadre-evidence > div {
+.cadre-evidence>div {
   background-color: var(--surface-evidence);
   color: var(--texte-inversion);
   border-radius: 32px;
@@ -535,6 +573,7 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
   position: relative;
   isolation: isolate;
   overflow: hidden;
+
   /*boule fixer en haut à droite.*/
   &::before {
     background: var(--surface-degrade-sombre);
@@ -548,6 +587,7 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
     z-index: -1;
     opacity: 50%;
   }
+
   /*boule fixer en bas à gauche.*/
   &::after {
     background: var(--surface-degrade-sombre);
@@ -562,6 +602,7 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
     opacity: 50%;
   }
 }
+
 /* div pour les cadres regulier
 Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
 car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
@@ -576,23 +617,28 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
     margin: ;
     */
 }
+
 /* class toggle > curseur on/off
 Pour les tailles, les paddings et les margins voir plus bas.*/
 .toggle {
   position: relative;
   display: inline-block;
   margin: 0 2rem;
+
   input {
     opacity: 0;
     width: 0;
     height: 0;
-    &:checked + .curseur {
+
+    &:checked+.curseur {
       background: var(--surface-degrade-sombre);
     }
-    &:focus + .curseur {
+
+    &:focus+.curseur {
       box-shadow: 0 0 5px var(--surface-degrade-sombre);
     }
   }
+
   .curseur {
     position: absolute;
     cursor: pointer;
@@ -603,6 +649,7 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
     background: var(--surface-degrade-clair);
     -webkit-transition: 0.4s;
     transition: 0.4s;
+
     &:before {
       position: absolute;
       content: "";
@@ -619,23 +666,29 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
   h1 {
     font-size: 24px;
   }
+
   h2 {
     font-size: 20px;
   }
+
   h3 {
     font-size: 18px;
   }
+
   p {
     font-size: 14px;
   }
+
   a {
     font-size: 12px;
   }
+
   main {
     display: flex;
     flex-direction: column;
     align-items: center;
   }
+
   /*Barre menu*/
   #menu .barre-menu {
     font-size: 10px;
@@ -646,12 +699,15 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
         margin: ;
         */
   }
+
   /* class toggle > curseur on/off*/
   .toggle {
     width: 3.1rem;
     height: 1.3rem;
+
     .curseur {
       border-radius: 1.3rem;
+
       &:before {
         height: 1.1rem;
         width: 1.1rem;
@@ -659,7 +715,8 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
         bottom: 0.1rem;
       }
     }
-    input:checked + .curseur:before {
+
+    input:checked+.curseur:before {
       -webkit-transform: translateX(1.75rem);
       -ms-transform: translateX(1.75rem);
       transform: translateX(1.75rem);
@@ -672,27 +729,34 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
   h1 {
     font-size: 28px;
   }
+
   h2 {
     font-size: 24px;
   }
+
   h3 {
     font-size: 20px;
   }
+
   p {
     font-size: 16px;
   }
+
   a {
     font-size: 14px;
   }
+
   .top {
     a {
       font-size: 12px;
     }
+
     img {
       width: 2rem;
       height: 2rem;
     }
   }
+
   /*Barre menu*/
   #menu {
     margin-top: 10vh;
@@ -711,8 +775,10 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
   .toggle {
     width: 3.7rem;
     height: 1.6rem;
+
     .curseur {
       border-radius: 1.6rem;
+
       &:before {
         height: 1.2rem;
         width: 1.2rem;
@@ -720,7 +786,8 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
         bottom: 0.2rem;
       }
     }
-    input:checked + .curseur:before {
+
+    input:checked+.curseur:before {
       -webkit-transform: translateX(2rem);
       -ms-transform: translateX(2rem);
       transform: translateX(2rem);
