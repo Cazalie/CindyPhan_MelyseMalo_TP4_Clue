@@ -104,12 +104,16 @@
   --surface-rouge-cliquee: var(--Rouge);
   --surface-rose: var(--Rose200);
   --surface-evidence: var(--Raisin);
-  --surface-degrade-sombre: linear-gradient(215deg,
-      var(--VioletPastel) 15%,
-      var(--Aubergine) 85%);
-  --surface-degrade-clair: linear-gradient(35deg,
-      var(--VioletPastel200) 15%,
-      var(--Aubergine200) 85%);
+  --surface-degrade-sombre: linear-gradient(
+    215deg,
+    var(--VioletPastel) 15%,
+    var(--Aubergine) 85%
+  );
+  --surface-degrade-clair: linear-gradient(
+    35deg,
+    var(--VioletPastel200) 15%,
+    var(--Aubergine200) 85%
+  );
   --surface-menu: var(--Neutre50);
   --surface-date-choisir: light;
   --boutons-menu-normal: var(--Raisin200);
@@ -130,11 +134,13 @@
   --effet-focus: rgba(0, 0, 0, 0.75);
 
   .filtre-raisin-actif {
-    filter: brightness(0) saturate(100%) invert(18%) sepia(54%) saturate(2625%) hue-rotate(250deg) brightness(91%) contrast(99%);
+    filter: brightness(0) saturate(100%) invert(18%) sepia(54%) saturate(2625%)
+      hue-rotate(250deg) brightness(91%) contrast(99%);
   }
 
   .filtre-icone-symptome-active {
-    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(3232%) hue-rotate(302deg) brightness(105%) contrast(107%);
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(3232%)
+      hue-rotate(302deg) brightness(105%) contrast(107%);
   }
 }
 
@@ -156,12 +162,16 @@ html:has(#theme-toggle:checked) {
   --surface-rouge-cliquee: var(--Rouge);
   --surface-rose: var(--Rose800);
   --surface-evidence: var(--Raisin);
-  --surface-degrade-sombre: linear-gradient(215deg,
-      var(--VioletPastel400) 15%,
-      var(--Aubergine400) 85%);
-  --surface-degrade-clair: linear-gradient(35deg,
-      var(--VioletPastel200) 15%,
-      var(--Aubergine200) 85%);
+  --surface-degrade-sombre: linear-gradient(
+    215deg,
+    var(--VioletPastel400) 15%,
+    var(--Aubergine400) 85%
+  );
+  --surface-degrade-clair: linear-gradient(
+    35deg,
+    var(--VioletPastel200) 15%,
+    var(--Aubergine200) 85%
+  );
   --surface-menu: var(--Aubergine400);
   --surface-date-choisir: dark;
   --boutons-menu-normal: var(--Raisin200);
@@ -193,39 +203,48 @@ html:has(#theme-toggle:checked) {
     les filtres parfaits correspondant à la teinte 200 de chaque couleur.
     ***********************************************************************************************/
   .filtre-raisin {
-    filter: brightness(0) saturate(100%) invert(69%) sepia(14%) saturate(487%) hue-rotate(223deg) brightness(103%) contrast(84%);
+    filter: brightness(0) saturate(100%) invert(69%) sepia(14%) saturate(487%)
+      hue-rotate(223deg) brightness(103%) contrast(84%);
   }
 
   .filtre-violet-pastel {
-    filter: brightness(0) saturate(100%) invert(84%) sepia(9%) saturate(535%) hue-rotate(194deg) brightness(96%) contrast(93%);
+    filter: brightness(0) saturate(100%) invert(84%) sepia(9%) saturate(535%)
+      hue-rotate(194deg) brightness(96%) contrast(93%);
   }
 
   .filtre-ciel {
-    filter: brightness(0) saturate(100%) invert(82%) sepia(22%) saturate(894%) hue-rotate(184deg) brightness(107%) contrast(96%);
+    filter: brightness(0) saturate(100%) invert(82%) sepia(22%) saturate(894%)
+      hue-rotate(184deg) brightness(107%) contrast(96%);
   }
 
   .filtre-lime {
-    filter: brightness(0) saturate(100%) invert(91%) sepia(7%) saturate(929%) hue-rotate(41deg) brightness(100%) contrast(96%);
+    filter: brightness(0) saturate(100%) invert(91%) sepia(7%) saturate(929%)
+      hue-rotate(41deg) brightness(100%) contrast(96%);
   }
 
   .filtre-orange {
-    filter: brightness(0) saturate(100%) invert(100%) sepia(60%) saturate(1642%) hue-rotate(313deg) brightness(100%) contrast(97%);
+    filter: brightness(0) saturate(100%) invert(100%) sepia(60%) saturate(1642%)
+      hue-rotate(313deg) brightness(100%) contrast(97%);
   }
 
   .filtre-rouge {
-    filter: brightness(0) saturate(100%) invert(88%) sepia(100%) saturate(852%) hue-rotate(290deg) brightness(99%) contrast(95%);
+    filter: brightness(0) saturate(100%) invert(88%) sepia(100%) saturate(852%)
+      hue-rotate(290deg) brightness(99%) contrast(95%);
   }
 
   .filtre-rose {
-    filter: brightness(0) saturate(100%) invert(82%) sepia(8%) saturate(671%) hue-rotate(292deg) brightness(93%) contrast(95%);
+    filter: brightness(0) saturate(100%) invert(82%) sepia(8%) saturate(671%)
+      hue-rotate(292deg) brightness(93%) contrast(95%);
   }
 
   .filtre-raisin-actif {
-    filter: brightness(0) saturate(100%) invert(97%) sepia(2%) saturate(5177%) hue-rotate(191deg) brightness(94%) contrast(94%);
+    filter: brightness(0) saturate(100%) invert(97%) sepia(2%) saturate(5177%)
+      hue-rotate(191deg) brightness(94%) contrast(94%);
   }
 
   .filtre-icone-symptome-active {
-    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(3232%) hue-rotate(302deg) brightness(105%) contrast(107%);
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(3232%)
+      hue-rotate(302deg) brightness(105%) contrast(107%);
   }
 }
 
@@ -247,6 +266,7 @@ body {
   background-color: var(--surface-primaire);
   color: var(--texte-primaire);
   font-family: "Poppins", sans-serif;
+  position: relative;
 }
 
 header,
@@ -500,9 +520,11 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
     transition: background 300ms ease;
 
     &:hover {
-      background-color: color-mix(in srgb,
-          var(--surface-violet-pastel) 90%,
-          black 10%);
+      background-color: color-mix(
+        in srgb,
+        var(--surface-violet-pastel) 90%,
+        black 10%
+      );
       transition: background 300ms ease;
     }
   }
@@ -538,7 +560,11 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
     transition: background 300ms ease;
 
     &:hover {
-      background-color: color-mix(in srgb, var(--surface-orange) 90%, black 10%);
+      background-color: color-mix(
+        in srgb,
+        var(--surface-orange) 90%,
+        black 10%
+      );
       transition: background 300ms ease;
     }
   }
@@ -563,7 +589,7 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
 }
 
 /* div pour les cadres avec background de couleur et les 2 boules.*/
-.cadre-evidence>div {
+.cadre-evidence > div {
   background-color: var(--surface-evidence);
   color: var(--texte-inversion);
   border-radius: 32px;
@@ -630,11 +656,11 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
     width: 0;
     height: 0;
 
-    &:checked+.curseur {
+    &:checked + .curseur {
       background: var(--surface-degrade-sombre);
     }
 
-    &:focus+.curseur {
+    &:focus + .curseur {
       box-shadow: 0 0 5px var(--surface-degrade-sombre);
     }
   }
@@ -658,6 +684,116 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
       transition: 0.4s;
       border-radius: 50%;
     }
+  }
+}
+
+/* Source pour les bulles : https://www.youtube.com/watch?v=7c6SlQwnIGM&t=17s */
+
+#emplacement-bulles {
+  .conteneur-bulles {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -10;
+
+    .bulles {
+      position: absolute;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: rgba(25, 49, 207, 0.2);
+      border: 1px solid rgba(25, 49, 207, 0.2);
+      backdrop-filter: blur(2px);
+      -webkit-backdrop-filter: blur(2px);
+      box-shadow:
+        rgba(0, 0, 0, 0.09) 0 -20px 25px 0 inset,
+        rgba(0, 0, 0, 0.09) 0 -40px 30px 0 inset,
+        rgba(0, 0, 0, 0.09) 0 -80px 40px 0 inset,
+        rgba(0, 0, 0, 0.09) 0 2px 1px,
+        rgba(0, 0, 0, 0.09) 0 4px 2px,
+        rgba(0, 0, 0, 0.09) 0 8px 4px,
+        rgba(0, 0, 0, 0.09) 0 16px 8px,
+        rgba(0, 0, 0, 0.09) 0 32px 16px;
+
+      bottom: -150px;
+      animation: flottement 20s cubic-bezier(0.6, 0.8, 0.9, 0.35) infinite;
+
+      &:nth-child(1) {
+        left: 30%;
+        width: 80px;
+      }
+
+      &:nth-child(2) {
+        left: 5%;
+        width: 90px;
+        animation-delay: 4s;
+        animation-duration: 16s;
+      }
+
+      &:nth-child(3) {
+        left: 70%;
+        width: 70px;
+        animation-delay: 4s;
+      }
+
+      &:nth-child(4) {
+        left: 40%;
+        width: 60px;
+        z-index: 0;
+      }
+
+      &:nth-child(5) {
+        left: 65%;
+        width: 80px;
+        animation-delay: 12s;
+        z-index: 0;
+      }
+
+      &:nth-child(6) {
+        left: 75%;
+        width: 110px;
+        animation-delay: 12s;
+        z-index: 0;
+      }
+
+      &:nth-child(7) {
+        left: 10%;
+        width: 150px;
+        animation-delay: 8s;
+        z-index: 0;
+      }
+
+      &:nth-child(8) {
+        left: 50%;
+        width: 100px;
+        animation-delay: 6s;
+        animation-duration: 24s;
+        z-index: 0;
+      }
+
+      &:nth-child(9) {
+        left: 20%;
+        width: 80px;
+        animation-delay: 22s;
+      }
+
+      &:nth-child(10) {
+        left: 65%;
+        width: 80px;
+        animation-duration: 14s;
+        z-index: 0;
+      }
+    }
+  }
+}
+
+@keyframes flottement {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  100% {
+    transform: translateY(-2000px) rotate(360deg);
   }
 }
 
@@ -716,7 +852,7 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
       }
     }
 
-    input:checked+.curseur:before {
+    input:checked + .curseur:before {
       -webkit-transform: translateX(1.75rem);
       -ms-transform: translateX(1.75rem);
       transform: translateX(1.75rem);
@@ -787,7 +923,7 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
       }
     }
 
-    input:checked+.curseur:before {
+    input:checked + .curseur:before {
       -webkit-transform: translateX(2rem);
       -ms-transform: translateX(2rem);
       transform: translateX(2rem);

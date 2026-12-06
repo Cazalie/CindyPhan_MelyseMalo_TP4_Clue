@@ -1,3 +1,9 @@
+/* Sources pour les transitions :
+- https://youtu.be/XH1G58QqPIM?si=7M1jOTaQ0nHmIqSP
+- https://youtu.be/caXbgH-cZGQ?si=MZqM0sxbWQ4kCtee */
+
+/* Effets en commentaires pour des transitions de "glisser horizontalement la page" */
+
 @media (prefers-reduced-motion: no-preference) {
   @view-transition {
     navigation: auto;

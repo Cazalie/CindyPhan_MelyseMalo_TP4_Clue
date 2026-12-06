@@ -45,14 +45,17 @@
   margin-bottom: 0.5rem;
 }
 
-.recherche {
+/* Source pour l'effet de hover : 
+https://daverupert.com/2026/01/algorithmic-hover-states-with-contrast-color/  */
+
+#filtre-symptomes {
   display: flex;
   align-items: center;
   padding: 14px;
   border-radius: 28px;
   background-color: var(--surface-grande-section);
   width: clamp(100px, 70vw, 800px);
-  transition: box-shadow 250ms;
+  transition: box-shadow 300ms ease;
 
   &:focus-within {
     box-shadow: 0 0 4px var(--effet-focus);
@@ -61,9 +64,10 @@
   &:hover {
     background-color: color-mix(
       in srgb,
-      var(--surface-grande-section) 90%,
-      black 10%
+      var(--surface-grande-section) 95%,
+      black 5%
     );
+    transition: box-shadow 300ms ease;
   }
 
   .recherche-icone {
@@ -105,8 +109,6 @@
     font-size: clamp(1rem, 10vw, 1.2rem);
   }
 }
-
-/* Hover inspiré de cela : https://daverupert.com/2026/01/algorithmic-hover-states-with-contrast-color/  */
 
 div.cadre-verre.symptomes-liste {
   display: flex;

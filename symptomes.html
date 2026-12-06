@@ -70,18 +70,17 @@
           <input type="date" name="titre" id="date-selection" />
         </div>
         <section class="contenant-recherche">
-          <div class="recherche">
+          <form method="get" id="filtre-symptomes">
             <span class="recherche-icone material-symbols-outlined"
               >search</span
             >
             <input
               type="search"
-              name=""
-              id=""
+              name="mc"
               placeholder="Rechercher"
               class="recherche-saisie"
             />
-          </div>
+          </form>
         </section>
         <section class="contenant-personnalisation">
           <div class="bouton-personnalisation">
@@ -94,21 +93,22 @@
         </section>
       </div>
       <!-- Endroit pour rajouter les sections avec javascript -->
-
+      <section class="section-liste-complete-symptomes"></section>
       <section class="section-sauvegarde">
         <a class="bouton-sauvegarder">Sauvegarder</a>
       </section>
     </main>
-    <template id="template-section-symptome">
+    <section id="emplacement-bulles"></section>
+    <template id="gabarit-section-symptome">
       <section>
         <h2></h2>
         <div class="cadre-verre symptomes-liste"></div>
       </section>
     </template>
-    <template id="template-item-symptome">
+    <template id="gabarit-item-symptome">
       <div class="item">
         <img src="" alt="" />
-        <p class="item-titre"></p>
+        <p class="item-nom"></p>
       </div>
     </template>
   </body>
