@@ -40,4 +40,27 @@ section {
 
 /**************************************** Version ÉCRAN ****************************************/
 @media (min-width: 576px) {
+  main {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+    div.cadre-verre {
+      width: 40vw;
+
+      .item {
+        width: 30vw;
+
+        span {
+          width: 30vw;
+        }
+      }
+    }
+  }
+
+  section:nth-child(2),
+  section:nth-child(3) {
+    width: max-content;
+  }
 }
