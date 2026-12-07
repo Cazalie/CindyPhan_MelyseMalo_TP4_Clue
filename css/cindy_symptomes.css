@@ -21,7 +21,8 @@
   margin-bottom: 0.5rem;
 
   label {
-    font-size: clamp(2rem, -1.5rem + 6vw, 3rem);
+    font-size: clamp(1.5rem, -1.5rem + 6vw, 3rem);
+    text-align: center;
   }
 
   img {
