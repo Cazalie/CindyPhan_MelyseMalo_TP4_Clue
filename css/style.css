@@ -288,15 +288,29 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--surface-bouton);
+    background-color: var(--surface-bouton);
     color: var(--texte-inversion);
     border: solid 1.5px var(--texte-primaire);
     border-radius: 20px;
     width: 200px;
     height: 40px;
-    /* padding: ;
-    margin: ; */
     font-weight: 700;
+    transition: background 300ms ease;
+    &:hover {
+      background-color: color-mix(
+        in srgb,
+        var(--surface-bouton) 80%,black 10%);
+      transition: background 300ms ease;
+    }
+    &:active {
+      background-color: color-mix(
+        in srgb,
+        var(--surface-secondaire) 80%,black 10%);
+    color: color-mix(
+        in srgb,
+        var(--texte-secondaire-neutre) 90%,black 10%);
+      transition: background 300ms ease;
+    }
 }
 /*div pour les cadre avec effet de verre >> Pourrais-tu faire l'effet de verre svp?
 Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,

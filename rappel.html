@@ -29,32 +29,41 @@
             <h1>Rappels</h1>
         </header>
         <main>
-            <section>
-
-            </section>
             <section id="rappels"></section>
             <section>
                 <h2>Ajouter un rappel</h2>
-                <div class="cadre-verre ajout-rappel">
-                    <div>
-                        <h3>Titre</h3>
+                <form class="cadre-verre ajout-rappel">
+                    <div class="nom-rappel">
+                        <label for="nom-rappel">Nom : </label>
+                        <input type="text" id="nomRappel" name="nom-rappel" required>
                     </div>
-                    <div>
-                        <h3>Toute la journée</h3>
-                        <label class="toggle">
+                    <div class="date-rappel">
+                        <label for="date-rappel">Date : </label>
+                        <input type="date" id="dateRappel" name="date-rappel" required>
+                    </div>
+                    <div class="duree-rappel">
+                        <label for="duree-rappel">Toute la journée : </label>
+                        <label class="toggle" id="journeeRappel">
                             <input type="checkbox" checked>
                             <span class="curseur"></span>
                         </label>
                     </div>
-                    <div>
-                        <h3>Repétition</h3>
-                        <label class="toggle">
-                            <input type="checkbox" checked>
-                            <span class="curseur"></span>
-                        </label>
+                    <div class="heure-rappel">
+                        <label for="heure-rappel">Heure : </label>
+                        <input type="time" id="heureRappel" name="heure_rappel">
                     </div>
-                <a href="" class="bouton-sauvegarder">Sauvegarder</a>
-                </div>
+                    <div class="repetition-rappel">
+                        <label for="repetition-rappel">Repétition : </label>
+                        <select id="repetitionRappel" name="repetition-rappel">
+                            <option value="aucun" selected>Aucun</option>
+                            <option value="semaine">Semaine</option>
+                            <option value="mois">Mois</option>
+                            <option value="annee">Année</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="bouton-sauvegarder">Sauvegarder</button>
+                </form>
             </section>
         </main>
         <footer id="menu"></footer>
