@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="fr-CA">
-  <head>
-    <!--META-->
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="author" content="Cindy Phan & Melyse Malo" />
+    <head>
+        <!--META-->
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="author" content="Cindy Phan & Melyse Malo" />
 
         <!--CSS-->        
         <link rel="stylesheet" href="css/normalize.css" type="text/css" media="all">
@@ -14,16 +14,19 @@
         <!--JS-->        
         <script src="js/script.js" defer></script>
 
-    <!--JS-->
-    <script src="js/script.js"></script>
+        <!--FONT-->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
 
         <!--TITRE-->
         <title>Rappels</title>
-        <link rel="icon" type="image/x-icon" href="images/logo.webp">
+        <link rel="icon" type="image/x-icon" href="./images/logo.webp">
     </head>
+
     <body>
         <header class="top">
-            <a href="calendrier.html"><img src="images/icones/bouton-retour.svg" alt="Retour" class="filtre-raisin"></a>
+            <a><img src="./images/icones/operations/bouton-retour.svg" alt="Retour" class="filtre-raisin"></a>
             <h1>Rappels</h1>
         </header>
         <main>
@@ -33,11 +36,11 @@
                 <form class="cadre-verre ajout-rappel">
                     <div class="nom-rappel">
                         <label for="nom-rappel">Nom : </label>
-                        <input type="text" id="nomRappel" name="nom-rappel" required>
+                        <input type="text" id="nomRappel" class ="espace-input" name="nom-rappel" required>
                     </div>
                     <div class="date-rappel">
                         <label for="date-rappel">Date : </label>
-                        <input type="date" id="dateRappel" name="date-rappel" required>
+                        <input type="date" id="dateRappel" class ="espace-input" name="date-rappel" required>
                     </div>
                     <div class="duree-rappel">
                         <label for="duree-rappel">Toute la journée : </label>
@@ -48,11 +51,11 @@
                     </div>
                     <div class="heure-rappel">
                         <label for="heure-rappel">Heure : </label>
-                        <input type="time" id="heureRappel" name="heure_rappel">
+                        <input type="time" id="heureRappel" class ="espace-input" name="heure_rappel">
                     </div>
                     <div class="repetition-rappel">
                         <label for="repetition-rappel">Repétition : </label>
-                        <select id="repetitionRappel" name="repetition-rappel">
+                        <select id="repetitionRappel" class ="espace-input" name="repetition-rappel">
                             <option value="aucun" selected>Aucun</option>
                             <option value="semaine">Semaine</option>
                             <option value="mois">Mois</option>
@@ -64,6 +67,7 @@
                 </form>
             </section>
         </main>
+        <section id="emplacement-bulles"></section>
         <footer id="menu"></footer>
     </body>
 </html>

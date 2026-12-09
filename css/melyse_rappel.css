@@ -17,7 +17,7 @@
             font-size: 16px;
             margin-right: 1rem;
         }
-        select, input{
+        .espace-input{
             height: 2rem;
             padding: 0.25rem;
             background-color: var(--surface-secondaire);
@@ -48,10 +48,6 @@ html:has(#theme-toggle:checked) #heureRappel{
     color-scheme: dark;
 }
 
-/**************************************** Version MOBILE ****************************************/
-@media (max-width: 575px) {
-}
-
 /**************************************** Version ÉCRAN ****************************************/
 @media (min-width:576px){
     .ajout-rappel{
@@ -62,7 +58,7 @@ html:has(#theme-toggle:checked) #heureRappel{
             label{
                 font-size: 18px;
             }
-            select, input{
+            .espace-input{
                 font-size: 14px;
                 border: 1px solid var(--surface-bouton);
                 min-width: 200px;

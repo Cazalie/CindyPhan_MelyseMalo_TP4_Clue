@@ -26,7 +26,6 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   //Source pour le aria-current https://youtu.be/HpjW9eaFLIg?si=MtOmp-Uijx7uxTse
-
   //INTÉGRER LA BARRE DE MENU
   const menu = document.getElementById("menu");
   if (menu) {
@@ -106,7 +105,6 @@ if (dateCalendrier && dateAffichage && dateCachee) {
 
 // GÉNÉRER INITIALEMENT LE CONTENU DE LA PAGE SUIVI (SYMPTÔMES) ET
 // GÉNÉRER DYNAMIQUEMENT LE CONTENU SELON CE QUI EST ÉCRIT DANS LA BARRE DE RECHERCHE
-
 async function initialiserSymptomes() {
   const reponse = await fetch("./data/symptomes.json");
   const reponseJson = await reponse.json();

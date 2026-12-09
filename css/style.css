@@ -5,88 +5,79 @@
 :root {
   /*** Couleurs ***/
   --Raisin: #51278c;
-  --Raisin100: #dcd4e8;
-  --Raisin200: #b9a9d1;
-  --Raisin300: #977dba;
-  --Raisin400: #7452a3;
-  --Raisin600: #411f70;
-  --Raisin700: #311754;
-  --Raisin800: #201038;
-  --Raisin900: #10081c;
+    --Raisin100: #dcd4e8;
+    --Raisin200: #b9a9d1;
+    --Raisin300: #977dba;
+    --Raisin400: #7452a3;
+    --Raisin600: #411f70;
+    --Raisin700: #311754;
+    --Raisin800: #201038;
+    --Raisin900: #10081c;
   --VioletPastel: #7070c2;
-  --VioletPastel100: #e2e2f3;
-  --VioletPastel200: #c6c6e7;
-  --VioletPastel300: #a9a9da;
-  --VioletPastel400: #8d8dce;
-  --VioletPastel600: #5a5a9b;
-  --VioletPastel700: #434374;
-  --VioletPastel800: #2d2d4e;
-  --VioletPastel900: #161627;
+    --VioletPastel100: #e2e2f3;
+    --VioletPastel200: #c6c6e7;
+    --VioletPastel300: #a9a9da;
+    --VioletPastel400: #8d8dce;
+    --VioletPastel600: #5a5a9b;
+    --VioletPastel700: #434374;
+    --VioletPastel800: #2d2d4e;
+    --VioletPastel900: #161627;
   --Aubergine: #261f40;
-  --Aubergine100: #d4d2d9;
-  --Aubergine200: #a8a5b3;
-  --Aubergine300: #7d798c;
-  --Aubergine400: #514c66;
-  --Aubergine600: #1e1933;
-  --Aubergine700: #171326;
-  --Aubergine800: #0f0c1a;
-  --Aubergine900: #08060d;
+    --Aubergine100: #d4d2d9;
+    --Aubergine200: #a8a5b3;
+    --Aubergine300: #7d798c;
+    --Aubergine400: #514c66;
+    --Aubergine600: #1e1933;
+    --Aubergine700: #171326;
+    --Aubergine800: #0f0c1a;
+    --Aubergine900: #08060d;
   --Ciel: #5dbaf2;
-  --Ciel100: #dff1fc;
-  --Ciel200: #bfe3fa;
-  --Ciel300: #9ed6f7;
-  --Ciel400: #7ec8f5;
-  --Ciel600: #4b95c2;
-  --Ciel700: #387091;
-  --Ciel800: #264a61;
-  --Ciel900: #132530;
+    --Ciel100: #dff1fc;
+    --Ciel200: #bfe3fa;
+    --Ciel300: #9ed6f7;
+    --Ciel400: #7ec8f5;
+    --Ciel600: #4b95c2;
+    --Ciel700: #387091;
+    --Ciel800: #264a61;
+    --Ciel900: #132530;
   --Lime: #98d959;
-  --Lime100: #ebf7de;
-  --Lime200: #d6f0bd;
-  --Lime300: #c2e89b;
-  --Lime400: #ade17a;
-  --Lime600: #7aae47;
-  --Lime700: #5c8235;
-  --Lime800: #3d5724;
-  --Lime900: #1f2b12;
+    --Lime100: #ebf7de;
+    --Lime200: #d6f0bd;
+    --Lime300: #c2e89b;
+    --Lime400: #ade17a;
+    --Lime600: #7aae47;
+    --Lime700: #5c8235;
+    --Lime800: #3d5724;
+    --Lime900: #1f2b12;
   --Orange: #f29f05;
-  --Orange100: #fceccd;
-  --Orange200: #fad99b;
-  --Orange300: #f7c569;
-  --Orange400: #f5b237;
-  --Orange600: #c27f04;
-  --Orange700: #915f03;
-  --Orange800: #614002;
-  --Orange900: #302001;
+    --Orange100: #fceccd;
+    --Orange200: #fad99b;
+    --Orange300: #f7c569;
+    --Orange400: #f5b237;
+    --Orange600: #c27f04;
+    --Orange700: #915f03;
+    --Orange800: #614002;
+    --Orange900: #302001;
   --Rouge: #e13336;
-  --Rouge100: #f9d6d7;
-  --Rouge200: #f3adaf;
-  --Rouge300: #ed8586;
-  --Rouge400: #e75c5e;
-  --Rouge600: #b4292b;
-  --Rouge700: #871f20;
-  --Rouge800: #5a1416;
-  --Rouge900: #2d0a0b;
-  --Rose: #be5d72;
-  --Rose100: #f2dfe3;
-  --Rose200: #e5bec7;
-  --Rose300: #d89eaa;
-  --Rose400: #cb7d8e;
-  --Rose600: #984a5b;
-  --Rose700: #723844;
-  --Rose800: #4c252e;
-  --Rose900: #261317;
+    --Rouge100: #f9d6d7;
+    --Rouge200: #f3adaf;
+    --Rouge300: #ed8586;
+    --Rouge400: #e75c5e;
+    --Rouge600: #b4292b;
+    --Rouge700: #871f20;
+    --Rouge800: #5a1416;
+    --Rouge900: #2d0a0b;
   --Neutre: #737373;
-  --Neutre50: #fafafa;
-  --Neutre100: #f6f6f6;
-  --Neutre200: #e5e5e5;
-  --Neutre300: #d4d4d4;
-  --Neutre400: #a1a1a1;
-  --Neutre600: #525152;
-  --Neutre700: #404040;
-  --Neutre800: #262626;
-  --Neutre900: #171717;
-  --Neutre950: #0a0a0a;
+    --Neutre50: #fafafa;
+    --Neutre100: #f6f6f6;
+    --Neutre200: #e5e5e5;
+    --Neutre300: #d4d4d4;
+    --Neutre400: #a1a1a1;
+    --Neutre600: #525152;
+    --Neutre700: #404040;
+    --Neutre800: #262626;
+    --Neutre900: #171717;
+    --Neutre950: #0a0a0a;
 
   /*** Thème CLAIR ***/
   --surface-primaire: var(--Raisin100);
@@ -102,7 +93,6 @@
   --surface-orange-cliquee: var(--Orange);
   --surface-rouge: var(--Rouge200);
   --surface-rouge-cliquee: var(--Rouge);
-  --surface-rose: var(--Rose200);
   --surface-evidence: var(--Raisin);
   --surface-degrade-sombre: linear-gradient(
     215deg,
@@ -128,9 +118,7 @@
   --texte-secondaire-lime: var(--Lime900);
   --texte-secondaire-orange: var(--Orange900);
   --texte-secondaire-rouge: var(--Rouge900);
-  --texte-secondaire-rose: var(--Rose900);
   --texte-inversion: var(--Neutre50);
-  --texte-carte: var(--Neutre50);
   --texte-rappel: var(--Raisin);
   --effet-focus: rgba(0, 0, 0, 0.75);
 
@@ -161,8 +149,7 @@ html:has(#theme-toggle:checked) {
   --surface-orange-cliquee: var(--Orange);
   --surface-rouge: var(--Rouge800);
   --surface-rouge-cliquee: var(--Rouge);
-  --surface-rose: var(--Rose800);
-  --surface-evidence: var(--Raisin);
+  --surface-evidence: var(--Raisin200);
   --surface-degrade-sombre: linear-gradient(
     215deg,
     var(--VioletPastel400) 15%,
@@ -187,9 +174,7 @@ html:has(#theme-toggle:checked) {
   --texte-secondaire-lime: var(--Lime100);
   --texte-secondaire-orange: var(--Orange100);
   --texte-secondaire-rouge: var(--Rouge100);
-  --texte-secondaire-rose: var(--Rose100);
   --texte-inversion: var(--Aubergine);
-  --texte-carte: var(--Neutre50);
   --texte-rappel: var(--Raisin100);
   --effet-focus: rgb(255, 255, 255);
 
@@ -232,11 +217,6 @@ html:has(#theme-toggle:checked) {
   .filtre-rouge {
     filter: brightness(0) saturate(100%) invert(88%) sepia(100%) saturate(852%)
       hue-rotate(290deg) brightness(99%) contrast(95%);
-  }
-
-  .filtre-rose {
-    filter: brightness(0) saturate(100%) invert(82%) sepia(8%) saturate(671%)
-      hue-rotate(292deg) brightness(93%) contrast(95%);
   }
 
   .filtre-raisin-actif {
@@ -284,25 +264,21 @@ footer {
 }
 
 h1 {
-  font-weight: 700;
-  /*Bold*/
+  font-weight: 700;/*Bold*/
 }
 
 h2 {
-  font-weight: 600;
-  /*Semi-Bold*/
+  font-weight: 600;/*Semi-Bold*/
   margin-top: 2rem;
   margin-bottom: 0.5rem;
 }
 
 h3 {
-  font-weight: 500;
-  /*Medium*/
+  font-weight: 500;/*Medium*/
 }
 
 p {
-  font-weight: 400;
-  /*Regular*/
+  font-weight: 400;/*Regular*/
 }
 
 a {
@@ -352,11 +328,9 @@ html:has(#theme-toggle:checked) #boutonTheme {
   flex-direction: row;
   justify-content: center;
   align-items: center;
-
   a {
     font-size: 10px;
   }
-
   img {
     width: 1.5rem;
     height: 1.5rem;
@@ -367,38 +341,29 @@ html:has(#theme-toggle:checked) #boutonTheme {
   margin-top: 10vh;
   position: sticky;
   bottom: 0;
-
   /*nav class="barre-menu" Se trouve uniquement dans menu.html*/
   .barre-menu {
     font-weight: 300;
-    /*Light*/
-    /* background-color: ; */
     display: flex;
     justify-content: space-around;
     position: relative;
-
     background-color: var(--surface-menu);
-    /* border-radius: 48px; */
     padding: 10px;
-
     a {
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
       align-items: center;
       gap: 0.5rem;
-
       img {
         height: 48px;
         z-index: 2;
-
         &#bouton-plus {
           height: 108px;
           position: absolute;
           top: -50px;
         }
       }
-
       &[aria-current="page"] span {
         position: absolute;
         content: "";
@@ -407,15 +372,12 @@ html:has(#theme-toggle:checked) #boutonTheme {
         top: 7px;
         border-radius: 32px;
         background-color: var(--boutons-menu-cercle);
-
         &.invisible {
           display: none;
         }
       }
-
       p {
         color: var(--boutons-menu-normal);
-
         &.page-active {
           color: var(--boutons-menu-actif);
         }
@@ -441,8 +403,7 @@ html:has(#theme-toggle:checked) #boutonTheme {
   }
 }
 
-/*Bouton sauvegarder
-Pour les tailles, les paddings et les margins voir plus bas.*/
+/*Bouton sauvegarder*/
 .bouton-sauvegarder{
     display: flex;
     align-items: center;
@@ -472,9 +433,7 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
     }
 }
 
-/*div pour les cadre avec effet de verre >> Pourrais-tu faire l'effet de verre svp?
-Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
-car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
+/*div pour les cadre avec effet de verre */
 .cadre-verre {
   display: grid;
   border-radius: 32px;
@@ -488,14 +447,9 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
   height: auto;
   padding: 1rem;
   justify-content: center;
+  gap:1rem;
 
-  /* width: ;
-    height: ;
-    padding: ;
-    margin: ; */
-  /*a pour les items des listes
-    Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
-    car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
+  /*a pour les items des listes*/
   .item {
     display: grid;
     grid-template-columns: 1fr 2fr;
@@ -515,20 +469,6 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
         font-size: 12px;
         line-height: 1;
     }
-    /*boule fixer en haut à droite.*/
-    &::before {
-        background: var(--surface-degrade-sombre);
-        content: "";
-        position: absolute;
-        width: 7.5rem;
-        height: 7.5rem;
-        border-radius: 50%;
-        top: -1.5rem;
-        right: -1.5rem;
-        z-index: -1;
-        opacity: 50%;
-    }
-
     span {
       display: grid;
       grid-auto-flow: row;
@@ -613,16 +553,10 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
       transition: background 300ms ease;
     }
   }
-
-  /*a des listes rose*/
-  .item-rose {
-    background-color: var(--surface-rose);
-    color: var(--texte-secondaire-rose);
-  }
 }
 
 /* div pour les cadres avec background de couleur et les 2 boules.*/
-.cadre-evidence > div {
+.cadre-evidence {
   background-color: var(--surface-evidence);
   color: var(--texte-inversion);
   border-radius: 32px;
@@ -662,23 +596,14 @@ car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans
   }
 }
 
-/* div pour les cadres regulier
-Donner la taille (+ margin et padding) de la version mobile ici, mais pas de la version tablette,
-car celle-ci va changer selon la page. Donc, ne pas oublier de les rajouter dans les css associés.*/
+/* div pour les cadres regulier*/
 .cadre-regulier {
   background-color: var(--surface-secondaire);
   border-radius: 20px;
   padding: 1rem 1.5rem;
-  /*
-    width: ;
-    height: ;
-    padding: ;
-    margin: ;
-    */
 }
 
-/* class toggle > curseur on/off
-Pour les tailles, les paddings et les margins voir plus bas.*/
+/* class toggle > curseur on/off*/
 .toggle {
   position: relative;
   display: inline-block;
@@ -720,7 +645,6 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
 }
 
 /* Source pour les bulles : https://www.youtube.com/watch?v=7c6SlQwnIGM&t=17s */
-
 #emplacement-bulles {
   .conteneur-bulles {
     position: absolute;
@@ -860,12 +784,6 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
   /*Barre menu*/
   #menu .barre-menu {
     font-size: 10px;
-    /*
-        width: ;
-        height: ;
-        padding: ;
-        margin: ;
-        */
   }
 
   /* class toggle > curseur on/off*/
@@ -918,13 +836,13 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
     a {
       font-size: 12px;
     }
-
     img {
       width: 2rem;
       height: 2rem;
+    }
     h2{
-        margin-top: 2.5rem;
-        margin-bottom: 1rem;
+      margin-top: 2.5rem;
+      margin-bottom: 1rem;
     }
   }
 
@@ -934,12 +852,6 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
 
     .barre-menu {
       font-size: 12px;
-      /*
-        width: ;
-        height: ;
-        padding: ;
-        margin: ;
-        */
     }
   }
 
@@ -964,5 +876,4 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
       transform: translateX(2rem);
     }
   }
-}
 }

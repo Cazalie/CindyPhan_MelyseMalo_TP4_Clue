@@ -4,15 +4,15 @@ section {
   gap: 1rem;
 }
 
-.cadre-evidence > div {
+.cadre-evidence {
   display: flex;
-  justify-content: space-around;
-  align-items: start;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 .cadre-evidence h3 {
   line-height: 3.5;
-  color: var(--texte-carte);
   font-size: clamp(1rem, -1.5rem + 6vw, 3rem);
 }
 
@@ -26,7 +26,6 @@ section {
     position: absolute;
     text-align: center;
     font-size: clamp(0.7rem, -1rem + 4vw, 2rem);
-    color: var(--texte-carte);
   }
 }
 
@@ -35,7 +34,13 @@ section {
 }
 
 /**************************************** Version MOBILE ****************************************/
-@media (max-width: 575px) {
+@media (min-width: 575px) {
+  .cadre-evidence {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-around;
+      align-items: start;
+    }
 }
 
 /**************************************** Version ÉCRAN ****************************************/
