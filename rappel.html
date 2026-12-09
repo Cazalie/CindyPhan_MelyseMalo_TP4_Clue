@@ -35,26 +35,29 @@
                 <h2>Ajouter un rappel</h2>
                 <form class="cadre-verre ajout-rappel">
                     <div class="nom-rappel">
-                        <label for="nom-rappel">Nom : </label>
+                        <label for="nom-rappel">Nom</label>
                         <input type="text" id="nomRappel" class ="espace-input" name="nom-rappel" required>
                     </div>
                     <div class="date-rappel">
-                        <label for="date-rappel">Date : </label>
+                        <label for="date-rappel">Date</label>
                         <input type="date" id="dateRappel" class ="espace-input" name="date-rappel" required>
                     </div>
                     <div class="duree-rappel">
-                        <label for="duree-rappel">Toute la journée : </label>
-                        <label class="toggle" id="journeeRappel">
-                            <input type="checkbox" checked>
-                            <span class="curseur"></span>
-                        </label>
+                        <div class="journee-rappel">
+                            <label for="duree-rappel">Toute la journée</label>
+                            <label class="toggle" id="journeeRappel">
+                                <input type="checkbox" checked>
+                                <span class="curseur"></span>
+                            </label>
+                        </div>
+                        <div class="heure-rappel">
+                            <label for="heure-rappel">Heure</label>
+                            <input type="time" id="heureRappel" class ="espace-input" name="heure_rappel">
+                        </div>
                     </div>
-                    <div class="heure-rappel">
-                        <label for="heure-rappel">Heure : </label>
-                        <input type="time" id="heureRappel" class ="espace-input" name="heure_rappel">
-                    </div>
+                    
                     <div class="repetition-rappel">
-                        <label for="repetition-rappel">Repétition : </label>
+                        <label for="repetition-rappel">Repétition</label>
                         <select id="repetitionRappel" class ="espace-input" name="repetition-rappel">
                             <option value="aucun" selected>Aucun</option>
                             <option value="semaine">Semaine</option>
@@ -63,7 +66,9 @@
                             <option value="autre">Autre</option>
                         </select>
                     </div>
-                    <button type="submit" class="bouton-sauvegarder">Sauvegarder</button>
+                    <div class="soumettre-rappel">
+                        <button type="submit" class="bouton-sauvegarder">Sauvegarder</button>
+                    </div>
                 </form>
             </section>
         </main>

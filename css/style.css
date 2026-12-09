@@ -233,7 +233,6 @@ html:has(#theme-toggle:checked) {
 /**************************************** GLOBAL ****************************************/
 html {
   scroll-behavior: smooth;
-  overflow-x: hidden;
 }
 
 *,
@@ -259,6 +258,7 @@ main {
 
 footer {
   margin: 0 auto;
+  min-width: 400px;
   width: 100vw;
   z-index: 100;
 }
@@ -811,7 +811,7 @@ html:has(#theme-toggle:checked) #boutonTheme {
 }
 
 /**************************************** Version ÉCRAN ****************************************/
-@media (min-width: 576px) {
+@media (min-width: 575px) {
   h1 {
     font-size: 28px;
   }

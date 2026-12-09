@@ -3,42 +3,55 @@
     display: none;
   }
 }
+
+form > div{
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem;
+    width: 70vw;
+    margin-bottom: 1rem;
+    label{
+        font-size: 16px;
+        margin-right: 1rem;
+    }
+    .espace-input{
+        height: 2rem;
+        padding: 0.25rem;
+        background-color: var(--surface-secondaire);
+        color: var(--surface-bouton);
+        font-size: 12px;
+        border: 0.5px solid var(--surface-bouton);
+        border-radius: 0.75rem;
+    }
+}
+
 .ajout-rappel{
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    div{
-        display: flex;
-        flex-direction: column;
-        padding: 0.5rem;
-        width: 70vw;
-        margin-bottom: 1rem;
-        label{
-            font-size: 16px;
-            margin-right: 1rem;
-        }
-        .espace-input{
-            height: 2rem;
-            padding: 0.25rem;
-            background-color: var(--surface-secondaire);
-            color: var(--surface-bouton);
-            font-size: 12px;
-            border: 0.5px solid var(--surface-bouton);
-            border-radius: 0.75rem;
-        }
-    }
     .duree-rappel{
         display: flex;
-        flex-direction: row;
+        flex-direction: column;
+        .journee-rappel{
+            display: flex;
+            flex-direction: row;
+            padding-bottom: 0.75rem;
+        }
+        .heure-rappel{
+            display: flex;
+            flex-direction: row;
+        }
+        &:has(#journeeRappel input:checked) .heure-rappel {
+            display: none;
+        }
     }
-    .heure-rappel{
+    .soumettre-rappel{
         display: flex;
-        flex-direction: row;
-    }
-    &:has(#journeeRappel input:checked) .heure-rappel {
-        display: none;
+        justify-content: center;
+        align-items: center;
     }
 }
+
 html.theme-sombre #dateRappel,
 html:has(#theme-toggle:checked) #dateRappel{
     color-scheme: dark;
@@ -48,29 +61,92 @@ html:has(#theme-toggle:checked) #heureRappel{
     color-scheme: dark;
 }
 
-/**************************************** Version ÉCRAN ****************************************/
+/**************************************** Version TABLETTE ****************************************/
 @media (min-width:576px){
-    .ajout-rappel{
-        div{
-            display: flex;
-            flex-direction: row;
-            justify-content: space-between;
-            label{
-                font-size: 18px;
-            }
-            .espace-input{
-                font-size: 14px;
-                border: 1px solid var(--surface-bouton);
-                min-width: 200px;
-                width: 45vw;
-            }
+    form>div{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        label{
+            font-size: 18px;
         }
+        .espace-input{
+            font-size: 14px;
+            border: 1px solid var(--surface-bouton);
+            min-width: 200px;
+            width: 45vw;
+        }
+    }
+    .ajout-rappel{
         .nom-rappel input{
             min-width: 300px;
             width: 55vw;
         }
         .duree-rappel{
+            display: flex;
+            flex-direction: row;
             justify-content: flex-start;
+            .heure-rappel input{
+                min-width: 30px;
+                width: auto;
+            }
+        }
+    }
+}
+
+/**************************************** Version GRAND ÉCRAN ****************************************/
+@media (min-width: 992px) {
+    form>div{
+        width: 100%;
+        margin-bottom: 0;
+        justify-content: flex-start;
+        align-items: center;
+        label{
+            margin-right: 1rem;
+            white-space: nowrap;
+        }
+        .espace-input{
+            width: 100%;
+            min-width: 100px;
+            max-width: 400px;
+        }
+    }
+    .ajout-rappel {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 3rem;
+        row-gap: 1.5rem;
+        align-items: start;
+        /*1e colone 1e ligne*/
+        .nom-rappel {
+            grid-column: 1;
+            grid-row: 1;
+            input {
+                width: 100%;
+                min-width: 0;
+            }
+        }
+        /*1e colone 2e ligne*/
+        .date-rappel {
+            grid-column: 1;
+            grid-row: 2;
+        }
+        /*2e colone 1e ligne*/
+        .duree-rappel {
+            grid-column: 2;
+            grid-row: 1;
+        }
+        /*2e colone 2e ligne*/
+        .repetition-rappel {
+            grid-column: 2;
+            grid-row: 2;
+        }
+        /*3e colone centrée*/
+        .soumettre-rappel {
+            grid-column: 1 / -1;
+            grid-row: 3;
+            justify-content: center;
+            margin-top: 1rem;
         }
     }
 }
