@@ -25,43 +25,93 @@
     </head>
 
     <body>
-        <input type="checkbox" id="theme-toggle" class="theme-toggle cache" />
-        <label for="theme-toggle" class="bouton-theme">
-            <span id="boutonTheme"></span>
-        </label>
         <header>
             <h1>Éloïse Bouché</h1>
         </header>
         <main>
             <section>
+                <div class="modif-theme">
+                    <h2>Modifer le thème</h2>
+                    <input type="checkbox" id="theme-toggle" class="theme-toggle cache" />
+                    <label for="theme-toggle" class="bouton-theme">
+                        <span id="boutonTheme"></span>
+                    </label>
+                </div>
                 <h2>Modifier les informations</h2>
                 <form class="cadre-verre">
-
-                    <button type="submit" class="bouton-sauvegarder">Sauvegarder</button>
+                    <div>
+                        <label for="nom-compte">Nom</label>
+                        <input type="text" id="nomCompte" class="espace-input" name="nom-compte" placeholder="Éloïse Bouché">
+                    </div>
+                    <div>
+                        <label for="email-compte">Email</label>
+                        <input type="email" id="emailcompte" class="espace-input" name="email-compte" placeholder="elobouche@cmaisonneuve.qc.ca">
+                    </div>
+                    <div>
+                        <label for="ancien-pass-compte">Ancien mot de passe</label>
+                        <input type="password" id="ancienPasscompte" class="espace-input" name="ancien-pass-compte">
+                    </div>
+                    <div>
+                        <label for="nouveau-pass-compte">Nouveau mot de passe</label>
+                        <input type="password" id="nouveauPasscompte" class="espace-input" name="nouveau-pass-compte">
+                    </div>
+                    <button type="submit" href="parametre.html" class="bouton-sauvegarder">Sauvegarder</button>
                 </form>
             </section>
             <section>
-                <h2>titre</h2>
+                <h2>Paramètres et préférences</h2>
                 <div class="cadre-regulier">
-                    <label class="toggle">
-                    <input type="checkbox" checked />
-                    <span class="curseur"></span>
-                    </label>
-                    <label class="toggle">
-                    <input type="checkbox" checked />
-                    <span class="curseur"></span>
-                    </label>
-                    <label class="toggle">
-                    <input type="checkbox" checked />
-                    <span class="curseur"></span>
-                    </label>
+                    <div>
+                        <p>Notifications</p>
+                        <label class="toggle">
+                            <input type="checkbox" checked />
+                            <span class="curseur"></span>
+                        </label>
+                    </div>
+                    <div class="milieu">
+                        <p>Langue par défaut</p>
+                        <label class="toggle">
+                            <input type="checkbox" checked />
+                            <span class="curseur"></span>
+                        </label>
+                    </div>
+                    <div>
+                        <p>Effets visuels</p>
+                        <label class="toggle">
+                            <input type="checkbox" checked />
+                            <span class="curseur"></span>
+                        </label>
+                    </div>
                 </div>
-                <h2>titre</h2>
+                <h2>Profil médical</h2>
                 <div class="cadre-regulier">
-
+                    <div>
+                        <p>Catégorie d’utilisation</p>
+                        <a href=""><img src="./images/icones/operations/bouton-retour.svg" alt="Retour" class="filtre-raisin"></a>
+                    </div>
+                    <div class="milieu">
+                        <p>Informations médicales</p>
+                        <a href=""><img src="./images/icones/operations/bouton-retour.svg" alt="Retour" class="filtre-raisin"></a>
+                    </div>
+                    <div>
+                        <p>Exporter en pdf</p>
+                        <a href=""><img src="./images/icones/operations/bouton-retour.svg" alt="Retour" class="filtre-raisin"></a>
+                    </div>
                 </div>
-                <h2>titre</h2>
+                <h2>Ressources et mentions légales</h2>
                 <div class="cadre-regulier">
+                    <div>
+                        <p>Documentation</p>
+                        <a href=""><img src="./images/icones/operations/bouton-retour.svg" alt="Retour" class="filtre-raisin"></a>
+                    </div>
+                    <div class="milieu">
+                        <p>Ressources</p>
+                        <a href=""><img src="./images/icones/operations/bouton-retour.svg" alt="Retour" class="filtre-raisin"></a>
+                    </div>
+                    <div>
+                        <p>Mentions légales</p>
+                        <a href=""><img src="./images/icones/operations/bouton-retour.svg" alt="Retour" class="filtre-raisin"></a>
+                    </div>
                     
                 </div>
             </section>

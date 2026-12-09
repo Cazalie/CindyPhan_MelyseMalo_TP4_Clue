@@ -14,15 +14,6 @@ form > div{
         font-size: 16px;
         margin-right: 1rem;
     }
-    .espace-input{
-        height: 2rem;
-        padding: 0.25rem;
-        background-color: var(--surface-secondaire);
-        color: var(--surface-bouton);
-        font-size: 12px;
-        border: 0.5px solid var(--surface-bouton);
-        border-radius: 0.75rem;
-    }
 }
 
 .ajout-rappel{
@@ -43,6 +34,16 @@ form > div{
         }
         &:has(#journeeRappel input:checked) .heure-rappel {
             display: none;
+        }
+    }
+    .repetition-rappel{
+        select{
+            option{
+                color: var(--surface-bouton);
+            }
+            &:checked{
+                color: var(--texte-principal);
+            }
         }
     }
     .soumettre-rappel{
@@ -71,8 +72,6 @@ html:has(#theme-toggle:checked) #heureRappel{
             font-size: 18px;
         }
         .espace-input{
-            font-size: 14px;
-            border: 1px solid var(--surface-bouton);
             min-width: 200px;
             width: 45vw;
         }

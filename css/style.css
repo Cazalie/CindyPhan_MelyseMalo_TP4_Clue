@@ -269,8 +269,7 @@ h1 {
 
 h2 {
   font-weight: 600;/*Semi-Bold*/
-  margin-top: 2rem;
-  margin-bottom: 0.5rem;
+  margin: 2rem 2rem 0.5rem 0;
 }
 
 h3 {
@@ -402,6 +401,18 @@ html:has(#theme-toggle:checked) #boutonTheme {
     }
   }
 }
+.espace-input{
+  height: 2rem;
+  padding: 0.25rem;
+  background-color: var(--surface-secondaire);
+  color: var(--texte-primaire);
+  font-size: 12px;
+  border: 0.5px solid var(--surface-bouton);
+  border-radius: 0.75rem;
+  &::placeholder{
+      color: var(--surface-bouton);
+  }
+}
 
 /*Bouton sauvegarder*/
 .bouton-sauvegarder{
@@ -443,7 +454,7 @@ html:has(#theme-toggle:checked) #boutonTheme {
   border-top: 1px solid rgba(255, 255, 255, 0.4);
   border-left: 1px solid rgba(255, 255, 255, 0.3);
   box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.089);
-  width: 90vw;
+  width: 85vw;
   height: auto;
   padding: 1rem;
   justify-content: center;
@@ -456,7 +467,7 @@ html:has(#theme-toggle:checked) #boutonTheme {
     align-items: center;
     gap: 1rem;
     border-radius: 32px;
-    width: 80vw;
+    width: 75vw;
     margin: auto;
     height: auto;
     padding: 1rem 1.5rem;
@@ -560,7 +571,7 @@ html:has(#theme-toggle:checked) #boutonTheme {
   background-color: var(--surface-evidence);
   color: var(--texte-inversion);
   border-radius: 32px;
-  width: 90vw;
+  width: 85vw;
   height: auto;
   padding: 1rem 1.5rem;
   position: relative;
@@ -594,13 +605,6 @@ html:has(#theme-toggle:checked) #boutonTheme {
     z-index: -1;
     opacity: 50%;
   }
-}
-
-/* div pour les cadres regulier*/
-.cadre-regulier {
-  background-color: var(--surface-secondaire);
-  border-radius: 20px;
-  padding: 1rem 1.5rem;
 }
 
 /* class toggle > curseur on/off*/
@@ -845,7 +849,10 @@ html:has(#theme-toggle:checked) #boutonTheme {
       margin-bottom: 1rem;
     }
   }
-
+  .espace-input{
+      font-size: 14px;
+      border: 1px solid var(--surface-bouton);
+  }
   /*Barre menu*/
   #menu {
     margin-top: 10vh;
