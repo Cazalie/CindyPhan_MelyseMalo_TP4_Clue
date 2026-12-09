@@ -5,6 +5,9 @@
     background-color: var(--surface-rouge);
     border-top: 0.25rem solid var(--surface-secondaire);
     border-bottom: 0.25rem solid var(--surface-secondaire);
+    &:hover{
+        color: var(--texte-secondaire-rouge);
+    }
 }
 .premier-jour{
     border-radius: 20px 0px 0px 20px;
@@ -70,10 +73,10 @@ table{
     }
 }
 /**************************************** Version MOBILE ****************************************/
-@media (max-width:576px){
-    #rappels{
+@media (max-width:575px){
+    /* #rappels{
         display: none;
-    }
+    } */
 }
 
 /**************************************** Version ÉCRAN ****************************************/

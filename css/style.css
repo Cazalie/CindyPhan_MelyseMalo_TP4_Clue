@@ -477,7 +477,7 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
 }
 
 /**************************************** Version MOBILE ****************************************/
-@media (max-width:576px){
+@media (max-width:575px){
     h1{
         font-size: 24px;
         margin-top: 2rem;
