@@ -116,6 +116,7 @@
   );
   --surface-menu: var(--Neutre50);
   --surface-date-choisir: light;
+  --surface-bulles-volantes: rgba(25, 49, 207, 0.2);
   --boutons-menu-normal: var(--Raisin200);
   --boutons-menu-actif: var(--Raisin);
   --boutons-menu-cercle: var(--Raisin100);
@@ -174,6 +175,7 @@ html:has(#theme-toggle:checked) {
   );
   --surface-menu: var(--Aubergine400);
   --surface-date-choisir: dark;
+  --surface-bulles-volantes: rgba(81, 76, 102, 0.5);
   --boutons-menu-normal: var(--Raisin200);
   --boutons-menu-actif: var(--Raisin100);
   --boutons-menu-cercle: var(--Raisin700);
@@ -701,8 +703,8 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
       position: absolute;
       aspect-ratio: 1;
       border-radius: 50%;
-      background: rgba(25, 49, 207, 0.2);
-      border: 1px solid rgba(25, 49, 207, 0.2);
+      background: var(--surface-bulles-volantes);
+      border: 1px solid var(--surface-bulles-volantes);
       backdrop-filter: blur(2px);
       -webkit-backdrop-filter: blur(2px);
       box-shadow:
