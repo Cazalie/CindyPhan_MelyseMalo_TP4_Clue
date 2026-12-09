@@ -3,17 +3,78 @@
     display: none;
   }
 }
-.ajout-rappel {
-  div {
+.ajout-rappel{
     display: flex;
+    flex-direction: column;
     justify-content: space-between;
-    margin: 0.5rem 0;
-  }
+    div{
+        display: flex;
+        flex-direction: column;
+        padding: 0.5rem;
+        width: 70vw;
+        margin-bottom: 1rem;
+        label{
+            font-size: 16px;
+            margin-right: 1rem;
+        }
+        select, input{
+            height: 2rem;
+            padding: 0.25rem;
+            background-color: var(--surface-secondaire);
+            color: var(--surface-bouton);
+            font-size: 12px;
+            border: 0.5px solid var(--surface-bouton);
+            border-radius: 0.75rem;
+        }
+    }
+    .duree-rappel{
+        display: flex;
+        flex-direction: row;
+    }
+    .heure-rappel{
+        display: flex;
+        flex-direction: row;
+    }
+    &:has(#journeeRappel input:checked) .heure-rappel {
+        display: none;
+    }
 }
+html.theme-sombre #dateRappel,
+html:has(#theme-toggle:checked) #dateRappel{
+    color-scheme: dark;
+}
+html.theme-sombre #heureRappel,
+html:has(#theme-toggle:checked) #heureRappel{
+    color-scheme: dark;
+}
+
 /**************************************** Version MOBILE ****************************************/
 @media (max-width: 575px) {
 }
 
 /**************************************** Version ÉCRAN ****************************************/
-@media (min-width: 576px) {
+@media (min-width:576px){
+    .ajout-rappel{
+        div{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            label{
+                font-size: 18px;
+            }
+            select, input{
+                font-size: 14px;
+                border: 1px solid var(--surface-bouton);
+                min-width: 200px;
+                width: 45vw;
+            }
+        }
+        .nom-rappel input{
+            min-width: 300px;
+            width: 55vw;
+        }
+        .duree-rappel{
+            justify-content: flex-start;
+        }
+    }
 }

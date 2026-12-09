@@ -1,35 +1,28 @@
-table {
-  width: 90vw;
-  background-color: var(--surface-secondaire);
-  border-radius: 20px;
-  padding: 0.25rem;
-  border-spacing: 0;
-  border-collapse: separate;
-  tr,
-  th,
-  td {
-    padding: 0.5rem;
-  }
-  .cadre-evidence {
-    clip-path: inset(0);
-    &::before {
-      width: 5rem;
-      height: 5rem;
-      top: -1.5rem;
-      right: -1.5rem;
+.autre-mois{
+    color: var(--surface-primaire);
+}
+.jour-menstrue{
+    background-color: var(--surface-rouge);
+    border-top: 0.25rem solid var(--surface-secondaire);
+    border-bottom: 0.25rem solid var(--surface-secondaire);
+    &:hover{
+        color: var(--texte-secondaire-rouge);
     }
-    &::after {
-      width: 3.5rem;
-      height: 3.5rem;
-      bottom: -1rem;
-      left: -1rem;
-    }
-  }
-  thead {
+}
+.premier-jour{
+    border-radius: 20px 0px 0px 20px;
+}
+.dernier-jour{
+    border-radius: 0px 20px 20px 0px;
+}
+table{
+    background-color: var(--surface-secondaire);
     border-radius: 20px;
-    tr:first-child th {
-      border-radius: 20px 20px 0 0;
-      font-size: 20px;
+    padding: 0.25rem;
+    border-spacing: 0;
+    border-collapse: separate;
+    tr, th, td{
+        padding: 0.75rem;
     }
     tr th {
       font-weight: 600;
@@ -37,45 +30,107 @@ table {
       text-align: center;
       width: 11.5vw;
     }
-  }
-  tbody {
-    tr {
-      height: 2rem;
-      td {
-        width: 11.5vw;
-        font-weight: 500;
-        font-size: 14px;
-        text-align: center;
+    thead{
+        border-radius: 20px;
+        tr:first-child th{
+            border-radius: 20px 20px 0 0;
+            font-size: 20px;
+            &:hover{
+                font-weight: 400;
+            }
+        }
+        tr th{
+            font-weight: 600;
+            font-size: 12px;
+            text-align: center;
+            width: 11.5vw;
         }
       }
     }
-  }
-  tfoot {
-    border-radius: 20px;
-    tr:first-child td {
-      border-radius: 20px 20px 0 0;
-      font-weight: 500;
-      font-size: 18px;
+    tbody{
+        tr{
+            height: 3rem;
+            td{
+                width: 11.5vw;
+                font-weight: 500;
+                font-size: 14px;
+                text-align: center;
+                transition: transform 0.25s ease-in-out;
+                &:hover{
+                    font-weight: 700;
+                    font-size: 15px;
+                }
+            }
+        }
     }
-    tr:nth-child(2) td {
-      font-weight: 500;
-      font-size: 14px;
-    }
-    tr:last-child td {
-      border-radius: 0 0 20px 20px;
-      font-weight: 300;
-      font-size: 10px;
-    }
-  }
 }
-
 /**************************************** Version MOBILE ****************************************/
-@media (max-width: 575px) {
-  #rappels {
-    display: none;
-  }
+@media (max-width:575px){
+    /* #rappels{
+        display: none;
+    } */
 }
 
 /**************************************** Version ÉCRAN ****************************************/
-@media (min-width: 576px) {
+@media (min-width:576px){
+    main{
+        width: 90vw;
+        margin: 0 auto;
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 2rem;
+        align-items: start;
+        section{
+            min-width: 0;
+            table{
+                width: 100% !important;
+                padding: 0.5rem;
+                tr, th, td{
+                    padding: 0.5rem;
+                }
+                thead{
+                    border-radius: 15px;
+                    tr:first-child th{
+                        border-radius: 15px 15px 0 0;
+                        font-size: 20px;
+                    }
+                    tr th{
+                        width: 6vw;
+                    }
+                }
+                tbody tr td{
+                    width: 6vw;
+                }
+            }
+            &:nth-child(2){
+                margin-top: -2.5rem;
+            }
+            .cadre-evidence{
+                width: 100% !important;
+            }
+            .mes-rappels {
+                width: 45vw !important;
+                .cadre-verre{
+                    width: 100% !important;
+                    box-sizing: border-box;
+                    .item{
+                        width: 100% !important;
+                        box-sizing: border-box;
+                        grid-template-columns: auto 1fr;
+                        gap: 0.5rem;
+                        border-radius: 20px;
+                        margin: 0.25rem 0;
+                        padding: 0.25rem 1rem;
+                        img{
+                            width: 2rem;
+                            height: 2rem;
+                        }
+                        span{
+                            width: 100%;
+                        }
+                    }
+                }
+            }
+        }
+    }
 }
