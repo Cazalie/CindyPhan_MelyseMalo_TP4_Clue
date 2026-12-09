@@ -46,13 +46,6 @@ table {
         font-weight: 500;
         font-size: 14px;
         text-align: center;
-
-        &:hover {
-          background-color: color-mix(
-            in srgb,
-            var(--surface-secondaire) 90%,
-            black 10%
-          );
         }
       }
     }

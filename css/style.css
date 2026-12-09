@@ -649,7 +649,6 @@ Pour les tailles, les paddings et les margins voir plus bas.*/
 .toggle {
   position: relative;
   display: inline-block;
-  margin: 0 2rem;
 
   input {
     opacity: 0;
