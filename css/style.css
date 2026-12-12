@@ -258,7 +258,6 @@ main {
 
 footer {
   margin: 0 auto;
-  min-width: 400px;
   width: 100vw;
   z-index: 100;
 }
@@ -355,10 +354,10 @@ html:has(#theme-toggle:checked) #boutonTheme {
       align-items: center;
       gap: 0.5rem;
       img {
-        height: 48px;
+        height: clamp(2rem, 1rem + 3.2vw, 3rem);
         z-index: 2;
         &#bouton-plus {
-          height: 108px;
+          height: clamp(5.938rem, 5.125rem + 2.6vw, 6.75rem);
           position: absolute;
           top: -50px;
         }
@@ -366,8 +365,8 @@ html:has(#theme-toggle:checked) #boutonTheme {
       &[aria-current="page"] span {
         position: absolute;
         content: "";
-        width: 80px;
-        height: 65px;
+        width: clamp(3.6rem, 1.25rem + 6vw, 5rem);
+        height: clamp(3rem, 2.188rem + 3vw, 4.063rem);
         top: 7px;
         border-radius: 32px;
         background-color: var(--boutons-menu-cercle);
@@ -814,8 +813,8 @@ html:has(#theme-toggle:checked) #boutonTheme {
   }
 }
 
-/**************************************** Version ÉCRAN ****************************************/
-@media (min-width: 575px) {
+/**************************************** Version TABLETTE ET ÉCRAN ****************************************/
+@media (min-width: 576px) {
   h1 {
     font-size: 28px;
     text-align: center;

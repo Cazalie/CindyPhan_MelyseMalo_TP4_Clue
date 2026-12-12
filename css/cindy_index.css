@@ -25,7 +25,7 @@ section {
   figcaption {
     position: absolute;
     text-align: center;
-    font-size: clamp(0.7rem, -1rem + 4vw, 2rem);
+    font-size: clamp(0.6rem, -1rem + 4vw, 2rem);
   }
 }
 
@@ -34,7 +34,14 @@ section {
 }
 
 /**************************************** Version MOBILE ****************************************/
-@media (min-width: 575px) {
+@media (max-width: 575px) {
+  div.cadre-evidence {
+    padding-bottom: 2rem;
+    }
+}
+
+/**************************************** Version TABLETTE ****************************************/
+@media (min-width: 576px) {
   .cadre-evidence {
       display: flex;
       flex-direction: row;

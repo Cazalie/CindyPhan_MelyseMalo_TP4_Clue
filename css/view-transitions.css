@@ -2,7 +2,6 @@
 - https://youtu.be/XH1G58QqPIM?si=7M1jOTaQ0nHmIqSP
 - https://youtu.be/caXbgH-cZGQ?si=MZqM0sxbWQ4kCtee */
 
-/* Effets en commentaires pour des transitions de "glisser horizontalement la page" */
 
 @media (prefers-reduced-motion: no-preference) {
   @view-transition {
@@ -25,11 +24,6 @@
     view-transition-name: contenu;
   }
 
-  /* @keyframes sortie {
-    to {
-      translate: -100vw;
-    }
-  } */
   @keyframes sortie {
     to {
       opacity: 0;
@@ -37,11 +31,6 @@
     }
   }
 
-  /* @keyframes entree {
-    from {
-      translate: 100vw;
-    }
-  } */
   @keyframes entree {
     from {
       opacity: 0;
